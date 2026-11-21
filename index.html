@@ -1,0 +1,1082 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Phố Tùng Dinh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
+<style>
+/* Layout concept: a street of storefronts. Full-bleed colour bands (sky, shopfronts, community wall)
+   with roof-line shapes between them, editorial grids inside each band. */
+:root{
+  --f-d:'Baloo 2','BD Street Sign','Arial Rounded MT Bold','Trebuchet MS',sans-serif; /* swap first name for BD Street Sign once its Vietnamese glyphs are verified */
+  --f-b:'Helvetica Neue',Helvetica,Arial,sans-serif;
+  --bg:#FFFCF6;--surface:#FFFFFF;--cream:#FFF2D9;--beige:#F4E7CC;
+  --fg:#172A50;--mu:#4d5875;--line:#E4D9BF;--hdr:#FFFCF6;
+  --red:#E7473D;--red-d:#C93630;--blue:#2588CF;--blue-d:#206FA9;--yel:#F7C928;--grn:#299B65;
+  --red-l:#FFF0ED;--red-t:#A52C29;--blue-l:#EDF7FF;--blue-t:#195782;--yel-l:#FFF9DF;--yel-t:#806006;--grn-l:#EAF8F0;--grn-t:#196641;
+  --navy:#172A50;--on-navy:#FFF2D9;--ftr:#172A50;--focus:#2588CF;--shadow:0 6px 20px rgba(23,42,80,.10);
+  --link:#206FA9;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1730;--surface:#162447;--cream:#1B2C57;--beige:#223566;--fg:#FFF2D9;--mu:#B8C2DC;--line:#2D4377;--hdr:#0E1730;
+  --red-l:#4A2227;--red-t:#FFB1A5;--blue-l:#14304F;--blue-t:#ACD9F5;--yel-l:#3F3711;--yel-t:#FFE68A;--grn-l:#15392B;--grn-t:#A6DDBD;
+  --ftr:#0A1226;--shadow:0 6px 20px rgba(0,0,0,.4);--link:#73B9E8;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1730;--surface:#162447;--cream:#1B2C57;--beige:#223566;--fg:#FFF2D9;--mu:#B8C2DC;--line:#2D4377;--hdr:#0E1730;
+  --red-l:#4A2227;--red-t:#FFB1A5;--blue-l:#14304F;--blue-t:#ACD9F5;--yel-l:#3F3711;--yel-t:#FFE68A;--grn-l:#15392B;--grn-t:#A6DDBD;
+  --ftr:#0A1226;--shadow:0 6px 20px rgba(0,0,0,.4);--link:#73B9E8;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-b);font-size:16px;line-height:1.55;padding-block:0;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--hdr)}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--f-d);font-weight:800;line-height:1.08;text-wrap:balance;letter-spacing:-.005em}
+p{margin:0}
+.in{max-width:1264px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mu{color:var(--mu)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+/* type scale */
+.t-disp{font-size:clamp(44px,9vw,64px)}.t-h1{font-size:clamp(34px,6vw,48px)}.t-h2{font-size:clamp(28px,4.5vw,36px)}.t-h3{font-size:28px}.t-h4{font-size:22px}
+.lead{font-size:18px;max-width:58ch}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;border:2px solid transparent;font:700 15px var(--f-b);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s,color .2s;background:var(--red);color:#fff;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.btn:active{transform:translateY(0);filter:brightness(.92)}
+.btn-blue{background:var(--blue)}.btn-blue:hover{background:var(--blue-d)}
+.btn:not(.btn-blue):not(.btn-o):not(.btn-y):not(.btn-ol):hover{background:var(--red-d)}
+.btn-o{background:transparent;color:var(--fg);border-color:var(--fg)}.btn-o:hover{background:var(--fg);color:var(--bg)}
+.btn-ol{background:transparent;color:#FFF2D9;border-color:#FFF2D9}.btn-ol:hover{background:#FFF2D9;color:#172A50}
+.btn-y{background:var(--yel);color:#172A50}.btn-y:hover{background:#FBD956}
+.btn.sm{min-height:36px;padding:0 14px;font-size:13px}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none;pointer-events:none}
+.btn.full{width:100%}
+.ib{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;border:0;background:transparent;color:var(--fg);cursor:pointer;position:relative;transition:background .2s}
+.ib:hover{background:var(--cream)}
+.bdg{position:absolute;top:2px;right:0;min-width:18px;height:18px;border-radius:9px;background:var(--red);color:#fff;font:700 11px/18px var(--f-b);text-align:center;padding:0 5px}
+/* badge/pill */
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}
+.p-red{background:var(--red-l);color:var(--red-t)}.p-blue{background:var(--blue-l);color:var(--blue-t)}.p-yel{background:var(--yel-l);color:var(--yel-t)}.p-grn{background:var(--grn-l);color:var(--grn-t)}.p-gry{background:var(--cream);color:var(--mu)}
+/* header */
+#hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--hdr);border-bottom:2px solid var(--fg)}
+.hd{display:flex;align-items:center;gap:12px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px/1 var(--f-d);letter-spacing:.02em;white-space:nowrap}
+.logo svg{width:40px;height:40px;flex:none}
+.nav{display:none;margin-inline:auto;gap:4px}
+.nav a{padding:8px 14px;border-radius:99px;text-decoration:none;font:800 17px var(--f-d);transition:background .2s}
+.nav a:hover{background:var(--cream)}.nav a[aria-current="page"]{background:var(--fg);color:var(--bg)}
+.hd-r{display:flex;align-items:center;margin-left:auto}
+.th{font-size:12px}
+@media(min-width:1024px){.nav{display:flex}.mbtn{display:none}.hd-r{margin-left:0}}
+/* overlay: drawer, modal, search */
+#ov:empty{display:none}
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(14,23,48,.6);display:grid;place-items:center;padding:16px}
+.mod{background:var(--surface);color:var(--fg);border-radius:16px;max-width:520px;width:100%;max-height:calc(100dvh - 32px);overflow:auto;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.35);position:relative;animation:pop .25s}
+.mod h3{font-size:24px;margin-bottom:8px;padding-right:44px}
+.mod .x{position:absolute;top:12px;right:12px}
+.mod .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:20px}
+.drawer{position:fixed;inset:0;z-index:80;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);animation:fadein .25s}
+.drawer .top{display:flex;justify-content:space-between;align-items:center;min-height:68px;border-bottom:2px solid var(--fg)}
+.drawer nav{display:grid;gap:10px;padding-block:20px;overflow:auto}
+.drawer nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;padding:16px 18px;border-radius:12px;font:800 26px var(--f-d);border:2px solid var(--fg)}
+.drawer nav a:nth-child(1){background:var(--yel);color:#172A50}.drawer nav a:nth-child(2){background:var(--blue);color:#fff}.drawer nav a:nth-child(3){background:var(--red);color:#fff}.drawer nav a:nth-child(4){background:var(--grn);color:#fff}.drawer nav a:nth-child(5){background:var(--surface)}
+.srch{align-items:start;padding-top:max(16px,env(safe-area-inset-top,0px))}
+.srch .mod{max-width:680px;margin-top:4vh}
+/* form */
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label{font-weight:700;font-size:14px}
+.inp{width:100%;min-height:48px;border:2px solid var(--line);border-radius:8px;padding:10px 14px;font:16px var(--f-b);background:var(--surface);color:var(--fg);transition:border-color .2s}
+textarea.inp{min-height:96px;resize:vertical}
+.inp:hover{border-color:var(--mu)}.inp:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,136,207,.25)}
+.inp.bad{border-color:var(--red)}
+.err{color:var(--red-t);font-size:13px;font-weight:600}
+.hint{font-size:13px;color:var(--mu)}
+.sbox{position:relative}.sbox svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--mu)}.sbox .inp{padding-left:44px}
+.otp{font:800 32px var(--f-d);letter-spacing:.5em;text-align:center;padding-left:.5em}
+/* chips + toolbar */
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-block:16px}
+.bar .sbox{flex:1 1 240px;max-width:420px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:4px;scrollbar-width:none;max-width:100%}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:99px;border:2px solid var(--fg);background:transparent;color:var(--fg);font:700 14px var(--f-b);cursor:pointer;transition:background .2s,color .2s}
+.chip:hover{background:var(--cream)}.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--fg);color:var(--bg)}
+.sel{min-height:40px;border:2px solid var(--fg);border-radius:8px;background:var(--surface);color:var(--fg);padding:0 10px;font:600 14px var(--f-b)}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--red)}
+.fbtn{display:inline-flex}
+@media(min-width:640px){.fbtn{display:none}}
+.fpanel{display:contents}
+@media(max-width:639px){.fpanel.closed{display:none}.fpanel{display:flex;flex-direction:column;align-items:stretch;gap:12px;width:100%}}
+/* bands & hero */
+.band{padding-block:56px}
+.band.c-cream{background:var(--cream)}.band.c-blue{background:var(--blue);color:#fff}.band.c-yel{background:var(--yel);color:#172A50}.band.c-grn{background:var(--grn);color:#fff}.band.c-red{background:var(--red);color:#fff}.band.c-navy{background:var(--navy);color:var(--on-navy)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.hero{position:relative;background:var(--navy);color:#FFF2D9;overflow:hidden;padding-top:56px}
+.hero-in{position:relative;z-index:2;padding-bottom:210px}
+.hero-t{font-size:clamp(56px,15vw,132px);line-height:.9;margin:14px 0 20px;color:#FFF2D9}
+.hero-t span{color:var(--yel)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.moon{position:absolute;right:-60px;top:20px;width:clamp(220px,38vw,440px);aspect-ratio:1;border-radius:50%;background:var(--yel);animation:moonin 1.2s ease-out both;box-shadow:0 0 0 18px rgba(247,201,40,.14),0 0 0 44px rgba(247,201,40,.07)}
+.hl{position:absolute;top:0;z-index:1;transform-origin:50% 0;animation:sway 4s ease-in-out infinite alternate}
+.hl svg{display:block;width:100%}
+.hstar{position:absolute;animation:twinkle 4s ease-in-out infinite}
+.roofs{position:absolute;left:0;right:0;bottom:-1px;z-index:1;line-height:0}
+.roofs svg{width:100%;height:auto;display:block;min-width:900px}
+.marq{background:var(--yel);color:#172A50;overflow:hidden;border-block:2px solid var(--fg);white-space:nowrap}
+.marq div{display:inline-flex;animation:marq 38s linear infinite;padding-block:10px}
+.marq:hover div{animation-play-state:paused}
+.marq span{font:800 20px var(--f-d);padding-inline:22px;display:inline-flex;align-items:center;gap:44px}
+.page-h{position:relative;overflow:hidden;border-bottom:2px solid var(--fg)}
+.page-h .in{position:relative;z-index:1;padding-block:44px 36px}
+.page-h .deco{position:absolute;right:max(16px,3vw);bottom:0;width:clamp(110px,22vw,260px);opacity:.95;pointer-events:none}
+.crumb{font-size:13px;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;color:var(--mu)}.crumb a{color:var(--link)}
+/* storefronts */
+.stf-grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:640px){.stf-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.stf-grid{grid-template-columns:repeat(4,1fr);align-items:start}.stf:nth-child(2){margin-top:36px}.stf:nth-child(3){margin-top:12px}.stf:nth-child(4){margin-top:48px}}
+.stf{display:block;text-decoration:none;border:2px solid var(--fg);border-radius:12px;overflow:hidden;background:var(--surface);transition:transform .25s,box-shadow .25s}
+.stf:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.awn{height:34px;background:repeating-linear-gradient(90deg,var(--c) 0 28px,#FFFCF6 28px 56px);border-bottom:2px solid var(--fg)}
+.stf-b{padding:20px;display:grid;gap:10px;min-height:250px;align-content:start}
+.stf-b .ln{width:64px;height:auto;transform-origin:50% 0;transition:transform .3s}.stf:hover .ln{animation:sway 1.6s ease-in-out infinite alternate}
+.stf h3{font-size:26px}
+.stf .go{margin-top:auto;font-weight:700;display:inline-flex;gap:6px;align-items:center;color:var(--link)}
+/* cards: plate (archive), product, artwork */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.grid.g4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:380px){.grid{gap:12px}}
+.card{background:var(--surface);border:2px solid var(--fg);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .25s,box-shadow .25s;min-width:0}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tile{display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden;position:relative}
+.tile svg.ln{width:48%;height:auto;transform-origin:50% 0;transition:transform .25s;animation:sway 5s ease-in-out infinite alternate}
+.card:hover .tile svg.ln{transform:scale(1.08)}
+.tile .no{position:absolute;top:10px;left:12px;font:800 14px var(--f-d);color:#172A50;background:#FFFCF6;border-radius:6px;padding:0 8px}
+.card-b{padding:14px 16px 16px;display:grid;gap:6px;align-content:start;flex:1}
+.card-b h3{font-size:20px}.card-b .row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.price{font:800 20px var(--f-d)}.price s{font:400 13px var(--f-b);color:var(--mu)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.strip .card{flex:0 0 min(70vw,260px);scroll-snap-align:start}
+.masonry{columns:1;column-gap:20px}
+@media(min-width:560px){.masonry{columns:2}}@media(min-width:1024px){.masonry{columns:3}}
+.ac{display:block;break-inside:avoid;margin-bottom:24px;text-decoration:none}
+.ac-img{position:relative;overflow:hidden;border:2px solid var(--fg);border-radius:12px;aspect-ratio:var(--ar);background:var(--cream)}
+.ac-img>svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s}
+.ac:hover .ac-img>svg{transform:scale(1.05)}
+.ac-rv{position:absolute;inset:auto 0 0;padding:16px;background:linear-gradient(transparent,rgba(23,42,80,.92) 38%);color:#FFF2D9;display:grid;gap:10px;transform:translateY(60%);opacity:0;transition:transform .25s,opacity .25s}
+.ac:hover .ac-rv,.ac:focus-visible .ac-rv{transform:none;opacity:1}
+@media(hover:none){.ac-rv{display:none}}
+.ac-meta{padding:10px 2px 0;display:grid;gap:3px}.ac-meta h3{font-size:21px}
+/* split detail */
+.split{display:grid;gap:28px;padding-block:28px 56px}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px}.split .stick{position:sticky;top:96px;align-self:start}}
+.plate{border:2px solid var(--fg);border-radius:16px;overflow:hidden;display:grid;place-items:center;aspect-ratio:4/5;position:relative}
+.plate.sq{aspect-ratio:1}.plate>svg.ln{width:46%;height:auto;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}
+.plate>svg.sc{position:absolute;inset:0;width:100%;height:100%}
+.spec{display:grid;grid-template-columns:minmax(96px,150px) 1fr;border-top:2px solid var(--fg);margin-top:20px}
+.spec dt,.spec dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}.spec dt{font-weight:700;color:var(--mu);font-size:14px;padding-right:12px}
+.box{background:var(--surface);border:2px solid var(--fg);border-radius:12px;padding:20px}
+.box.c-cream{background:var(--cream)}.box.dash{border-style:dashed;background:transparent}
+.note{border-radius:10px;padding:12px 14px;font-size:14px;display:flex;gap:10px;align-items:start}
+.n-yel{background:var(--yel-l);color:var(--yel-t)}.n-red{background:var(--red-l);color:var(--red-t)}.n-grn{background:var(--grn-l);color:var(--grn-t)}.n-blue{background:var(--blue-l);color:var(--blue-t)}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--fg);border-radius:8px;overflow:hidden}
+.qty button{width:40px;height:44px;border:0;background:transparent;color:var(--fg);font:700 20px var(--f-b);cursor:pointer}.qty button:hover{background:var(--cream)}.qty output{min-width:36px;text-align:center;font-weight:700}
+/* tabs */
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--fg);overflow-x:auto}
+.tab{padding:12px 20px;border:2px solid transparent;border-bottom:0;border-radius:10px 10px 0 0;background:transparent;color:var(--fg);font:800 20px var(--f-d);cursor:pointer;margin-bottom:-2px;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--fg);color:var(--bg)}.tab:hover:not([aria-selected="true"]){background:var(--cream)}
+/* rows */
+.rowl{display:grid;grid-template-columns:72px 1fr auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.rowl .th2{width:72px;aspect-ratio:1;border-radius:8px;border:2px solid var(--fg);overflow:hidden;display:grid;place-items:center}.th2 svg{width:60%;height:auto}.th2 svg.sc{width:100%;height:100%}
+.news{display:grid;grid-template-columns:76px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.news .dt{font:800 15px var(--f-d);text-align:center;background:var(--cream);border:2px solid var(--fg);border-radius:10px;padding:8px 4px;line-height:1.1;align-self:start}
+.news .dt b{display:block;font-size:30px}
+.news:hover h3{text-decoration:underline}
+.lay2{display:grid;gap:28px;padding-block:28px 64px}
+@media(min-width:900px){.lay2{grid-template-columns:minmax(0,1fr) 360px;align-items:start}.lay2 aside{position:sticky;top:96px}}
+.acc-l{display:grid;gap:28px;padding-block:28px 64px}
+@media(min-width:900px){.acc-l{grid-template-columns:260px 1fr}}
+.acc-nav{display:flex;gap:6px;overflow-x:auto}.acc-nav a{white-space:nowrap}
+@media(min-width:900px){.acc-nav{flex-direction:column;overflow:visible}}
+.acc-nav a{padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700;border:2px solid transparent}.acc-nav a[aria-current="true"]{background:var(--fg);color:var(--bg)}.acc-nav a:hover:not([aria-current="true"]){background:var(--cream)}
+/* progress */
+.prog{height:12px;border-radius:6px;background:var(--cream);border:2px solid var(--fg);overflow:hidden}.prog i{display:block;height:100%;background:var(--yel);transition:width .5s}
+.steps{display:flex;gap:6px;margin-bottom:24px;overflow-x:auto}
+.stp{flex:1 0 auto;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--mu);padding:8px 12px;border-radius:99px;border:2px solid var(--line)}
+.stp b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cream);font-size:12px}
+.stp.on{color:var(--fg);border-color:var(--fg)}.stp.on b{background:var(--yel);color:#172A50}.stp.done b{background:var(--grn);color:#fff}
+.tl{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.tl li{position:relative;padding:0 0 22px 36px;color:var(--mu)}
+.tl li::before{content:"";position:absolute;left:8px;top:22px;bottom:-2px;width:3px;background:var(--line)}.tl li:last-child::before{display:none}
+.tl li i{position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;border:3px solid var(--line);background:var(--bg)}
+.tl li.done{color:var(--fg)}.tl li.done i{background:var(--grn);border-color:var(--grn)}.tl li.now{color:var(--fg);font-weight:800}.tl li.now i{background:var(--yel);border-color:var(--fg)}
+.tl li.bad i{background:var(--red);border-color:var(--red)}
+.tbl{width:100%;border-collapse:collapse}.tbl th,.tbl td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}.tbl th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.rank{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--cream);font:800 17px var(--f-d)}.rank.r1{background:var(--yel);color:#172A50}
+.empty{text-align:center;padding:56px 16px;display:grid;justify-items:center;gap:14px}.empty svg.ln{width:84px;height:auto}
+.copy{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.copy span.v{font-weight:700;word-break:break-all}
+/* footer */
+#ftr{background:var(--ftr);color:#FFF2D9;margin-top:0}
+.ft{display:grid;gap:32px;padding-block:48px 24px}
+@media(min-width:760px){.ft{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.ft h4{font-size:18px;margin-bottom:12px;color:var(--yel)}.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ft a{text-decoration:none;opacity:.9}.ft a:hover{text-decoration:underline;opacity:1}
+.ft-b{border-top:1px solid rgba(255,242,217,.25);padding-block:16px 24px;font-size:13px;opacity:.8}
+/* toasts + sim */
+#toasts{position:fixed;left:0;right:0;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:90;display:grid;gap:8px;justify-items:center;padding-inline:16px;pointer-events:none}
+.toast{background:var(--navy);color:#FFF2D9;border:2px solid #FFF2D9;border-radius:10px;padding:12px 16px;max-width:460px;box-shadow:var(--shadow);animation:pop .25s;pointer-events:auto;display:flex;gap:10px;align-items:center}
+.toast.ok{border-color:var(--grn)}.toast.er{border-color:var(--red)}
+#simb{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:70}
+.simp{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 52px);z-index:70;width:min(340px,calc(100vw - 24px));max-height:70dvh;overflow:auto;background:var(--surface);border:2px dashed var(--fg);border-radius:12px;padding:16px;box-shadow:var(--shadow);display:grid;gap:10px}
+.simp h4{font-size:18px}.simp .chk{font-weight:600}
+.spin{width:16px;height:16px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--blue);animation:rot 1s linear infinite;display:inline-block}
+/* motion */
+@keyframes sway{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.1) rotate(20deg)}}
+@keyframes moonin{from{opacity:.25;transform:scale(.88)}to{opacity:1;transform:none}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes par{to{transform:translateY(70px)}}
+@supports (animation-timeline:view()){
+  .rv{animation:fadeup linear forwards;animation-timeline:view();animation-range:entry 0% entry 40%}
+  .par{animation:par linear both;animation-timeline:scroll(root);animation-range:0 700px}
+}
+@media(max-width:639px){.btn{min-height:44px;padding:0 18px}.hl.h-opt{display:none}.moon{right:-90px}.hero-in{padding-bottom:150px}.tab{font-size:17px;padding:10px 14px}.page-h .deco{opacity:.35}.rowl{grid-template-columns:56px 1fr;}.rowl .th2{width:56px}.rowl>:last-child{grid-column:1/-1}.news{grid-template-columns:60px 1fr}}
+@media(max-width:479px){.logo{font-size:15px;gap:7px}.logo svg{width:34px;height:34px}.hd{gap:6px}.ib{width:40px;height:40px}.hd-r{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== Redesign v2: editorial x festival street. Graphic language comes from the logo: roof (triangle), moon (circle), star lantern, joined blocks. ===== */
+:root{--stars:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Ccircle cx='169' cy='81' r='1.4' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='41' cy='278' r='0.7' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='302' cy='33' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='48' cy='226' r='1.4' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='127' cy='50' r='1.4' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='293' cy='67' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='299' cy='303' r='1.4' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='117' cy='27' r='0.9' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='218' cy='77' r='0.7' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='290' cy='353' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='301' cy='296' r='0.9' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='53' cy='284' r='0.7' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='320' cy='109' r='1.4' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='164' cy='242' r='1.4' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='157' cy='131' r='0.9' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='45' cy='298' r='1.1' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='179' cy='233' r='1.1' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='64' cy='266' r='1.4' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='179' cy='81' r='1.4' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='24' cy='346' r='0.7' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='178' cy='183' r='1.4' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='39' cy='51' r='1.1' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='344' cy='37' r='0.7' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='335' cy='299' r='1.4' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='201' cy='346' r='1.1' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='240' cy='185' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='256' cy='34' r='0.9' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='70' cy='130' r='1.4' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='258' cy='45' r='0.9' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='209' cy='285' r='1.1' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='224' cy='285' r='1.1' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='187' cy='353' r='1.4' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='81' cy='46' r='0.9' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='122' cy='341' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='252' cy='305' r='0.9' fill='%23FFF2D9' fill-opacity='0.60'/%3E%3Ccircle cx='148' cy='6' r='0.9' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='277' cy='193' r='1.1' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='267' cy='320' r='0.7' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='352' cy='290' r='1.4' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='208' cy='205' r='0.7' fill='%23FFF2D9' fill-opacity='0.80'/%3E%3Ccircle cx='328' cy='209' r='0.7' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='38' cy='110' r='1.4' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3Ccircle cx='60' cy='178' r='0.7' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='4' cy='294' r='0.9' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='190' cy='318' r='0.7' fill='%23FFF2D9' fill-opacity='0.25'/%3E%3Ccircle cx='110' cy='318' r='1.4' fill='%23FFF2D9' fill-opacity='0.40'/%3E%3C/svg%3E")}
+body.night{--bg:#0B1430;--surface:#14224A;--cream:#101C40;--beige:#1A2A57;--fg:#FFF2D9;--mu:#B8C2DC;--line:#2A3E72;--red-l:#4A2227;--red-t:#FFB1A5;--blue-l:#14304F;--blue-t:#ACD9F5;--yel-l:#3F3711;--yel-t:#FFE68A;--grn-l:#15392B;--grn-t:#A6DDBD;--link:#73B9E8;--shadow:0 8px 28px rgba(0,0,0,.45);color-scheme:dark;background-color:#0B1430;background-image:var(--stars);background-attachment:fixed}
+body.night #view,body.night #ftr{position:relative;z-index:1}
+.zone-day{--bg:#FFFCF6;--surface:#FFFFFF;--cream:#FFF2D9;--beige:#F4E7CC;--fg:#172A50;--mu:#4d5875;--line:#E4D9BF;--red-l:#FFF0ED;--red-t:#A52C29;--blue-l:#EDF7FF;--blue-t:#195782;--yel-l:#FFF9DF;--yel-t:#806006;--grn-l:#EAF8F0;--grn-t:#196641;--link:#206FA9;--shadow:0 6px 20px rgba(23,42,80,.10);background:var(--bg);color:var(--fg)}
+/* header: one slim bar on every page */
+#hdr{background:#0B1430;color:#FFF2D9;border-bottom:1px solid rgba(255,242,217,.22)}
+body::before{background:#0B1430}
+#hdr .logo{color:#FFF2D9}#hdr .ib{color:#FFF2D9}#hdr .ib:hover{background:rgba(255,242,217,.14)}
+.nav a{background:none!important;color:#FFF2D9;border-radius:0;padding:8px 12px;font:700 13px var(--f-b);letter-spacing:.1em;text-transform:uppercase;position:relative}
+.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;background:var(--yel);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1)}
+.nav a[aria-current="page"]{color:var(--yel)}
+.cdchip{display:none}
+/* lantern glow */
+.lit{display:none}
+body.night .lit{display:block;mix-blend-mode:screen}.zone-day .lit{display:none!important}
+body.night svg.ln{filter:drop-shadow(0 0 7px rgba(247,201,40,.7)) drop-shadow(0 0 20px rgba(231,71,61,.32))}
+.zone-day svg.ln{filter:none}
+body.night .tile,body.night .plate{background:radial-gradient(circle at 50% 42%,rgba(247,201,40,.36),rgba(247,201,40,0) 64%),#122049!important}
+body.night .tile .no{background:#FFF2D9}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 6px rgba(247,201,40,.6)) drop-shadow(0 0 16px rgba(231,71,61,.25))}50%{filter:drop-shadow(0 0 12px rgba(255,230,138,.95)) drop-shadow(0 0 30px rgba(231,71,61,.45))}}
+.hl svg.ln,.glow svg.ln{animation:glow 3.6s ease-in-out infinite alternate}
+/* big type */
+.xl{font:800 clamp(48px,12vw,168px)/.88 var(--f-d);letter-spacing:-.025em}
+.xl2{font:800 clamp(36px,7vw,96px)/.92 var(--f-d);letter-spacing:-.02em}
+.lc{text-transform:lowercase}
+.lab{font:700 12px var(--f-b);letter-spacing:.16em;text-transform:uppercase}
+.pull{font:800 clamp(28px,4.4vw,60px)/1 var(--f-d);text-transform:lowercase;letter-spacing:-.015em;color:var(--yel)}
+.stmt{font:700 clamp(24px,3.5vw,46px)/1.28 var(--f-d);letter-spacing:-.01em;text-wrap:pretty}
+/* inline shapes inside running text, scale with the font size */
+.inl{display:inline-block;position:relative;width:1.25em;height:.82em;vertical-align:-.04em;margin-inline:.08em;overflow:hidden;background:var(--c,#2588CF)}
+.inl svg.ln{position:absolute;left:50%;top:50%;width:62%;height:auto;transform:translate(-50%,-48%);animation:none!important}
+.inl.mn{width:.82em;border-radius:50%}.inl.arch{width:.8em;height:.95em;border-radius:50% 50% 0 0;vertical-align:-.1em}
+.inl.roof{clip-path:polygon(50% 0,100% 40%,100% 100%,0 100%,0 40%);height:.95em;width:1em;vertical-align:-.08em}
+.inl.star{clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);width:.95em;height:.95em;vertical-align:-.1em}
+img[data-ph]{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}img[data-ph].ok{opacity:1}
+/* photo frames cut like the logo: house, moon, arch */
+.frm{margin:0;display:grid;gap:10px}
+.frm-in{position:relative;aspect-ratio:var(--ar,4/5);overflow:hidden;display:grid;place-items:center;background:var(--c,#2588CF)}
+.frm.roof .frm-in{clip-path:polygon(50% 0,100% 22%,100% 100%,0 100%,0 22%)}
+.frm.mn .frm-in{border-radius:50%}.frm.arch .frm-in{border-radius:999px 999px 0 0}
+.frm.star .frm-in{clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.frm.blk .frm-in{border-radius:0 40% 0 40%}
+.frm svg.ln{width:46%;height:auto}
+.frm figcaption{font-size:12.5px;color:var(--mu);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ph-tag{display:none;font:700 10.5px var(--f-b);letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px dashed currentColor;border-radius:99px;color:var(--yel)}
+.noimg .ph-tag{display:inline-block}
+/* hero */
+.h-hero{position:relative;overflow:hidden;padding-top:clamp(24px,4vw,56px);background:linear-gradient(#0B1430,#11224D 70%,#162B5E)}
+.h-in{position:relative;z-index:2}
+.h-top{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;color:var(--yel)}
+.h-grid{display:grid;gap:28px;margin-top:clamp(12px,2.4vw,32px)}
+@media(min-width:1000px){.h-grid{grid-template-columns:minmax(0,1fr) 300px;align-items:end}}
+.h-title{margin:0;color:#FFF2D9;text-transform:uppercase}
+.h-title span.r{display:block;white-space:nowrap}
+.h-title .r2{padding-left:clamp(24px,10vw,150px)}.h-title .r3{padding-left:clamp(8px,4vw,60px)}
+.h-title em{font-style:normal;color:var(--yel)}
+.h-aside{display:grid;gap:18px;padding-bottom:clamp(20px,3vw,40px)}
+.cd{display:flex;gap:8px;flex-wrap:wrap}
+.cd>div{min-width:62px;text-align:center;border:2px solid var(--yel);border-radius:10px;padding:8px 6px 6px;background:rgba(247,201,40,.08)}
+.cd b{display:block;font:800 clamp(26px,3.4vw,38px)/1 var(--f-d);color:var(--yel);font-variant-numeric:tabular-nums}.cd span{font:700 10.5px var(--f-b);letter-spacing:.1em;text-transform:uppercase;color:#FFF2D9}
+.cd-msg{font:800 22px var(--f-d);color:var(--yel)}
+.h-moon{position:absolute;right:clamp(-120px,-6vw,-40px);top:clamp(30px,6vw,90px);width:clamp(220px,34vw,460px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 36%,#FFE68A,#F7C928 62%,#DDAE13);box-shadow:0 0 0 22px rgba(247,201,40,.10),0 0 0 56px rgba(247,201,40,.05),0 0 120px 30px rgba(247,201,40,.25);animation:moonin 1.4s ease-out both}
+.h-cloud{position:absolute;z-index:1;opacity:.9;animation:drift 40s linear infinite alternate}
+@keyframes drift{from{transform:translateX(-30px)}to{transform:translateX(50px)}}
+.h-sky{position:absolute;left:0;right:0;bottom:-1px;z-index:1;line-height:0}.h-sky svg{width:100%;height:auto;display:block;min-width:820px}
+.win{animation:twinkle 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+/* section rhythm */
+.sec{padding-block:clamp(56px,9vw,128px)}
+.sec.alt{background:var(--cream)}
+.g12{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:repeat(12,minmax(0,1fr))}
+.g12>*{grid-column:1/-1}
+.side{position:relative}
+.side .lab{color:var(--yel)}
+@media(min-width:900px){.s-l{grid-column:1/4}.s-r{grid-column:4/-1}.s-a{grid-column:1/6}.s-b{grid-column:7/-1}}
+.sticky-l{align-self:start}@media(min-width:900px){.sticky-l{position:sticky;top:96px}}
+.story-cols{display:grid;gap:24px;font-size:17px}@media(min-width:760px){.story-cols{grid-template-columns:1fr 1fr}}
+.collage{display:grid;gap:clamp(16px,3vw,40px);grid-template-columns:repeat(6,minmax(0,1fr));align-items:end}
+.collage>*:nth-child(1){grid-column:1/5}.collage>*:nth-child(2){grid-column:5/-1;margin-bottom:12%}.collage>*:nth-child(3){grid-column:2/5}.collage>*:nth-child(4){grid-column:5/-1}
+@media(max-width:640px){.collage>*:nth-child(n){grid-column:1/-1;margin-bottom:0}.collage>*:nth-child(2),.collage>*:nth-child(4){grid-column:2/-1}}
+/* the stalls */
+.stalls{display:grid;gap:clamp(14px,2vw,24px);grid-template-columns:1fr}
+@media(min-width:760px){.stalls{grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}.stall:nth-child(1){grid-column:1/8}.stall:nth-child(2){grid-column:8/-1;margin-top:60px}.stall:nth-child(3){grid-column:1/6;margin-top:-20px}.stall:nth-child(4){grid-column:6/-1;margin-top:40px}}
+.stall{display:grid;gap:12px;padding:clamp(20px,3vw,36px);text-decoration:none;background:var(--c);color:var(--k,#fff);position:relative;overflow:hidden;transition:transform .3s}
+.stall:hover{transform:translateY(-6px) rotate(-.4deg)}
+.stall h3{font:800 clamp(34px,5vw,68px)/.92 var(--f-d);text-transform:lowercase;letter-spacing:-.02em}
+.stall p{max-width:36ch;font-size:16px}.stall .go{font:700 14px var(--f-b);display:inline-flex;gap:8px;align-items:center;border-bottom:2px solid currentColor;justify-self:start;padding-bottom:2px}
+.stall .deco{position:absolute;right:-6px;bottom:-6px;width:clamp(90px,18vw,180px);opacity:.95;pointer-events:none}
+.st-1{border-radius:999px 999px 14px 14px;padding-top:clamp(56px,9vw,110px)}
+.st-2{border-radius:0 0 14px 14px;padding-top:clamp(56px,6vw,80px);--k:#fff}
+.st-2::before{content:"";position:absolute;left:0;right:0;top:0;height:34px;background:radial-gradient(circle at 17px 0,#FFFCF6 17px,transparent 18px) 0 0/34px 34px repeat-x;transform:scaleY(-1);transform-origin:center;top:0}
+.st-3{border-radius:14px 14px 14px 80px}.st-4{border-radius:14px 14px 80px 14px}
+.pin{display:inline-block;background:#FFF9DF;color:#172A50;padding:8px 12px;font:700 13px/1.3 var(--f-b);box-shadow:0 4px 0 rgba(23,42,80,.35);transform:rotate(var(--r,-2deg));max-width:200px}
+/* index of lanterns */
+.idx{display:grid;gap:clamp(24px,4vw,56px)}@media(min-width:900px){.idx{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.idx-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;align-items:baseline;transition:padding .25s,color .25s}
+.idx-row:last-child{border-bottom:1px solid var(--line)}
+.idx-row h3{font:800 clamp(28px,4.2vw,56px)/1 var(--f-d);text-transform:lowercase;letter-spacing:-.02em}
+.idx-row:hover,.idx-row.on{padding-left:14px;color:var(--yel)}
+.idx-row .m{font-size:13px;color:var(--mu);grid-column:1/-1}
+.idx-plate{position:sticky;top:96px;align-self:start;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#FFE68A,#F7C928 55%,#DDAE13);box-shadow:0 0 90px 20px rgba(247,201,40,.3)}
+.idx-plate svg.ln{width:40%;height:auto;animation:sway 5s ease-in-out infinite alternate}
+@media(max-width:899px){.idx-plate{display:none}}
+/* makers */
+.mk{display:grid;gap:18px 32px;padding-block:28px;border-top:1px solid var(--line);align-items:start}
+@media(min-width:760px){.mk{grid-template-columns:150px minmax(0,1fr) 200px}}
+.mk .rg{font:800 22px var(--f-d);color:var(--yel)}
+.mk h3{font:800 clamp(26px,3.4vw,40px)/1.05 var(--f-d);margin-bottom:8px}
+.mk dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin:12px 0 0}.mk dt{color:var(--mu)}.mk dd{margin:0}
+.fill{border-bottom:1px dashed var(--yel);color:var(--yel-t)}
+.steps4{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:760px){.steps4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.steps4>div{display:grid;gap:8px;justify-items:start}
+.steps4 svg{width:56px;height:56px}.steps4 h4{font-size:22px;text-transform:lowercase}
+/* dividers: shutter, garland, cloud */
+.cloud{display:block;width:100%;height:clamp(34px,5vw,64px);margin-bottom:-1px}
+.garl{display:block;width:100%;height:auto;min-width:700px}.garl-w{overflow:hidden;line-height:0}
+.bulb{animation:twinkle 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.shut{height:clamp(70px,9vw,120px);display:grid;place-items:center;background:repeating-linear-gradient(#C9CFD8 0 9px,#9AA3B4 9px 11px);color:#172A50;font:800 clamp(18px,2.4vw,28px) var(--f-d);text-transform:lowercase;letter-spacing:.04em;border-block:3px solid #172A50;transform-origin:top;position:relative;z-index:2}
+.shut span{background:#FFFCF6;border:2px solid #172A50;padding:2px 18px;border-radius:99px}
+@supports (animation-timeline:view()){.shut{animation:roll linear both;animation-timeline:view();animation-range:entry 30% cover 55%}}
+@keyframes roll{from{transform:scaleY(1)}to{transform:scaleY(.12)}}
+.stall-day{padding-block:clamp(48px,7vw,96px)}
+.stall-day .sec-h h2{font:800 clamp(36px,6vw,80px)/.95 var(--f-d);text-transform:lowercase;letter-spacing:-.02em}
+/* vote */
+.vgrid{display:grid;gap:clamp(14px,2vw,28px);grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:900px){.vgrid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}.vgrid>*:nth-child(2){margin-top:48px}.vgrid>*:nth-child(3){margin-top:16px}.vgrid>*:nth-child(4){margin-top:64px}}
+.vcard{display:grid;gap:10px;text-decoration:none}.vcard .im{aspect-ratio:4/5;overflow:hidden;border:2px solid var(--fg);position:relative;border-radius:999px 999px 10px 10px}.vcard .im svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s}.vcard:hover .im svg{transform:scale(1.06)}
+.vcard:nth-child(even) .im{border-radius:10px 10px 999px 999px}
+.vcard h3{font:800 22px var(--f-d)}
+/* editorial page head */
+.eh{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.eh .in{padding-block:clamp(36px,6vw,88px) clamp(28px,4vw,56px);display:grid;gap:24px}
+@media(min-width:900px){.eh .in{grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end}}
+.eh h1{margin:0}.eh .lead{color:var(--fg)}
+.eh .deco{position:absolute;right:max(16px,4vw);top:20px;width:clamp(80px,14vw,170px);pointer-events:none}
+/* grid rhythm for the archive */
+@media(min-width:1024px){.grid.rhythm{grid-auto-flow:dense}.grid.rhythm .card:nth-child(7n+1){grid-column:span 2;grid-row:span 2}.grid.rhythm .card:nth-child(7n+1) .tile{aspect-ratio:auto;flex:1}.grid.rhythm .card:nth-child(7n+1) svg.ln{width:34%}}
+/* board tabs as big words */
+.tabs.big{border-bottom:1px solid var(--line);gap:clamp(12px,3vw,40px)}
+.tabs.big .tab{font:800 clamp(24px,4vw,48px)/1 var(--f-d);text-transform:lowercase;border:0;border-radius:0;padding:10px 0;background:none!important;color:var(--mu);position:relative;margin-bottom:-1px}
+.tabs.big .tab[aria-selected="true"]{color:var(--yel)}
+.tabs.big .tab[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--yel)}
+/* footer */
+.ft-big{padding-top:clamp(40px,6vw,80px);display:grid;gap:18px}
+.ft-big h2{font:800 clamp(44px,11vw,150px)/.88 var(--f-d);text-transform:lowercase;letter-spacing:-.025em;color:#FFF2D9}.ft-big h2 em{font-style:normal;color:var(--yel)}
+.news{border-bottom:1px solid var(--line)}.news h3{font-size:clamp(22px,2.6vw,32px)}
+@media(max-width:639px){.h-title .r2,.h-title .r3{padding-left:0}.xl{font-size:clamp(44px,15vw,120px)}.stall:nth-child(n){margin-top:0}}
+
+[id].sec,[id].stall-day{scroll-margin-top:72px}
+
+/* hero v2.1 */
+.h-hero{padding-top:clamp(110px,12vw,150px)}
+.h-in{padding-bottom:clamp(120px,17vw,250px)}
+.h-moon{right:clamp(16px,7vw,130px);top:clamp(70px,7vw,100px);width:clamp(190px,21vw,300px)}
+.h-cdrow{display:flex;gap:16px 32px;flex-wrap:wrap;align-items:center;margin-top:clamp(22px,3vw,40px)}
+.h-anc{display:flex;flex-wrap:wrap;gap:8px 8px;margin-top:clamp(20px,2.4vw,32px)}
+.h-anc button{background:transparent;border:1.5px solid rgba(255,242,217,.35);color:#FFF2D9;border-radius:99px;padding:8px 14px;cursor:pointer;font-size:11.5px;min-height:36px}
+.h-anc button:hover,.h-anc button:focus-visible{background:var(--yel);color:#172A50;border-color:var(--yel)}
+@media(max-width:999px){.h-moon{animation:none;opacity:.28;width:210px;right:-50px;top:96px}.h-in{padding-bottom:150px}}
+.collage>*,.frm{min-width:0}.frm-in{width:100%}
+.collage>*:nth-child(1){grid-column:1/4}.collage>*:nth-child(2){grid-column:5/-1;margin-bottom:18%}.collage>*:nth-child(3){grid-column:2/4}.collage>*:nth-child(4){grid-column:4/-1}
+@media(max-width:640px){.collage>*:nth-child(n){grid-column:1/-1;margin-bottom:0}.collage>*:nth-child(2),.collage>*:nth-child(4){grid-column:2/-1}}
+.eh .deco{width:clamp(64px,8vw,104px);top:18px}.eh .lead{position:relative;z-index:2;max-width:40ch}
+@media(max-width:759px){.stall .deco{width:70px;right:10px;bottom:auto;top:14px;opacity:.9}.stall p{padding-right:64px}.st-1{border-radius:160px 160px 14px 14px;padding-top:88px}.st-1 .lab{padding-left:0}}
+
+</style>
+<div id="hdr"><div class="in hd" id="hdi"></div></div>
+<main id="view" tabindex="-1"></main>
+<footer id="ftr"></footer>
+<div id="ov"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="simb"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><radialGradient id="litg"><stop offset="0" stop-color="#FFE68A" stop-opacity=".8"/><stop offset=".55" stop-color="#F7C928" stop-opacity=".28"/><stop offset="1" stop-color="#F7C928" stop-opacity="0"/></radialGradient></defs></svg>
+<script>
+/* ===== Art: every shape derives from the logo language (roof, moon, star, lantern geometry) ===== */
+const NAVY='#172A50',RED='#E7473D',BLUE='#2588CF',YEL='#F7C928',GRN='#299B65',CRM='#FFF2D9',WW='#FFFCF6';
+const starPts=(cx,cy,ro,ri,n=5)=>{const p=[];for(let i=0;i<n*2;i++){const r=i%2?ri:ro,a=-Math.PI/2+i*Math.PI/n;p.push((cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1))}return p.join(' ')};
+const K=(c=NAVY,w=2.5)=>`stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+function lanternInner(kind,c){
+  const[a,b,d]=c||[RED,YEL,BLUE];
+  const str=y=>`<line x1="60" y1="0" x2="60" y2="${y}" ${K()}/>`;
+  const tas=y=>`<line x1="60" y1="${y}" x2="60" y2="${y+20}" ${K()}/><polygon points="54,${y+20} 66,${y+20} 60,${y+34}" fill="${b}" ${K()}/>`;
+  switch(kind){
+    case 'ca':return str(52)+`<path d="M22 86 C22 60 60 50 90 80 L90 92 C60 120 22 112 22 86Z" fill="${a}" ${K()}/><polygon points="88,86 116,60 112,86 116,112" fill="${b}" ${K()}/><polygon points="46,60 62,42 74,62" fill="${b}" ${K()}/><path d="M50 72 q10 14 0 28 M64 70 q10 16 0 32" fill="none" ${K(d)}/><circle cx="36" cy="80" r="3.5" fill="${NAVY}"/>`;
+    case 'tron':return str(42)+`<rect x="48" y="40" width="24" height="10" rx="2" fill="${d}" ${K()}/><circle cx="60" cy="88" r="38" fill="${a}" ${K()}/><ellipse cx="60" cy="88" rx="16" ry="38" fill="${b}" ${K()}/><line x1="22" y1="88" x2="98" y2="88" ${K()}/><rect x="48" y="124" width="24" height="8" rx="2" fill="${d}" ${K()}/>`+tas(132);
+    case 'vuong':return str(36)+`<polygon points="26,56 60,34 94,56" fill="${d}" ${K()}/><rect x="32" y="56" width="56" height="62" fill="${a}" ${K()}/><rect x="48" y="56" width="24" height="62" fill="${b}" ${K()}/><line x1="32" y1="87" x2="88" y2="87" ${K()}/><rect x="28" y="118" width="64" height="8" fill="${d}" ${K()}/>`+tas(126);
+    case 'sen':return str(50)+`<g ${K()}><path d="M60 124 C34 112 24 84 30 66 C48 74 58 96 60 124Z" fill="${d}" transform="rotate(-24 60 124)"/><path d="M60 124 C34 112 24 84 30 66 C48 74 58 96 60 124Z" fill="${d}" transform="translate(120 0) scale(-1 1) rotate(-24 60 124)"/><path d="M60 124 C40 108 38 82 60 56 C82 82 80 108 60 124Z" fill="${a}"/><path d="M60 124 C50 108 52 88 60 70 C68 88 70 108 60 124Z" fill="${b}"/><path d="M34 124 H86 L78 138 H42Z" fill="${NAVY}"/></g>`;
+    case 'tho':return str(52)+`<ellipse cx="48" cy="46" rx="7" ry="20" transform="rotate(-12 48 46)" fill="${b}" ${K()}/><ellipse cx="72" cy="46" rx="7" ry="20" transform="rotate(12 72 46)" fill="${b}" ${K()}/><circle cx="60" cy="112" r="30" fill="${a}" ${K()}/><circle cx="60" cy="76" r="22" fill="${a}" ${K()}/><circle cx="52" cy="74" r="2.8" fill="${NAVY}"/><circle cx="68" cy="74" r="2.8" fill="${NAVY}"/><circle cx="60" cy="82" r="3.4" fill="${d}"/><circle cx="94" cy="124" r="9" fill="${WW}" ${K()}/>`;
+    case 'nen':return `<rect x="22" y="70" width="22" height="64" fill="${CRM}" ${K()}/><rect x="49" y="50" width="22" height="84" fill="${CRM}" ${K()}/><rect x="76" y="80" width="22" height="54" fill="${CRM}" ${K()}/><path d="M33 68 q-8 -14 0 -26 q8 12 0 26Z M60 48 q-8 -14 0 -26 q8 12 0 26Z M87 78 q-8 -14 0 -26 q8 12 0 26Z" fill="${b}" ${K()}/><rect x="14" y="134" width="92" height="8" fill="${a}" ${K()}/>`;
+    case 'kit':return `<polygon points="${starPts(60,80,50,22)}" fill="none" ${K()} stroke-dasharray="6 6"/><polygon points="${starPts(60,80,30,13)}" fill="${b}" ${K()}/><line x1="12" y1="140" x2="108" y2="140" ${K(a,4)}/><line x1="24" y1="132" x2="24" y2="148" ${K()}/><line x1="96" y1="132" x2="96" y2="148" ${K()}/>`;
+    default:return str(30)+`<polygon points="${starPts(60,78,50,22)}" fill="${a}" ${K()}/><polygon points="${starPts(60,78,30,13)}" fill="${b}" ${K()}/><circle cx="60" cy="78" r="7" fill="${d}" ${K()}/>`+tas(128);
+  }
+}
+const lanternSvg=(kind,c,label='Đèn lồng minh họa')=>`<svg class="ln" viewBox="0 0 120 170" role="img" aria-label="${label}">${lanternInner(kind,c)}<circle class="lit" cx="60" cy="88" r="54" fill="url(#litg)"/></svg>`;
+const PAL=[[BLUE,YEL,RED,GRN],[RED,YEL,CRM,BLUE],[GRN,CRM,YEL,RED],[NAVY,YEL,RED,GRN],[YEL,RED,BLUE,GRN],[CRM,RED,BLUE,YEL],[BLUE,CRM,YEL,RED],[RED,CRM,BLUE,YEL],[GRN,YEL,CRM,NAVY],[NAVY,CRM,YEL,BLUE],[YEL,NAVY,RED,BLUE],[CRM,GRN,RED,BLUE]];
+const KINDS=['sao','ca','tron','vuong','sen','tho'];
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function scene(i,label='Tác phẩm minh họa mẫu'){
+  const P=PAL[i%PAL.length],r=rng(i*97+13),mx=90+r()*220,my=100+r()*90,mr=58+r()*34;
+  let s=`<svg class="sc" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}"><rect width="400" height="500" fill="${P[0]}"/>`;
+  s+=`<circle cx="${mx.toFixed(0)}" cy="${my.toFixed(0)}" r="${mr.toFixed(0)}" fill="${P[1]}"/>`;
+  for(let k=0;k<5;k++){const x=24+r()*350,y=24+r()*230,rr=7+r()*9;s+=`<polygon points="${starPts(x,y,rr,rr*.45)}" fill="${P[2+k%2]===P[0]?P[1]:P[2+k%2]}"/>`}
+  const lx=70+r()*210,sc=1.35+r()*.5,kind=KINDS[i%KINDS.length];
+  s+=`<g transform="translate(${lx.toFixed(0)},${(30+r()*40).toFixed(0)}) scale(${sc.toFixed(2)})">${lanternInner(kind,[P[2]===P[0]?P[1]:P[2],P[3]===P[0]?P[1]:P[3],P[1]===P[0]?CRM:P[1]])}</g>`;
+  for(let j=0;j<4;j++){const w=130+r()*90,x=-30+j*105+r()*18,h=80+r()*80,col=[P[1],P[2],P[3],P[2]][j];s+=`<polygon points="${x.toFixed(0)},500 ${(x+w/2).toFixed(0)},${(500-h).toFixed(0)} ${(x+w).toFixed(0)},500" fill="${col===P[0]?NAVY:col}" stroke="${NAVY}" stroke-width="2.5" stroke-linejoin="round"/>`}
+  s+=`<rect y="486" width="400" height="14" fill="${NAVY}"/></svg>`;return s;
+}
+function roofRow(){
+  const cols=[RED,BLUE,YEL,GRN,RED,YEL,BLUE,GRN],bg=[BLUE,GRN,RED,YEL,BLUE,RED,GRN,YEL];let s='<svg viewBox="0 0 1200 190" preserveAspectRatio="none" aria-hidden="true">';
+  const hs=[130,95,150,110,140,100,155,115];
+  cols.forEach((c,i)=>{const x=i*150,h=hs[i];s+=`<polygon points="${x},190 ${x+75},${190-h} ${x+150},190" fill="${c}" stroke="${NAVY}" stroke-width="3" stroke-linejoin="round"/><rect x="${x+58}" y="${190-h*.42}" width="34" height="${h*.42}" fill="${CRM}" stroke="${NAVY}" stroke-width="3"/>`});
+  return s+'</svg>';
+}
+const LOGO=`<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="24" cy="15" r="10" fill="${YEL}"/><polygon points="3,26 20,8 37,26" fill="${RED}" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/><polygon points="${starPts(20,28,9,4)}" fill="${BLUE}" stroke="${NAVY}" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const IC={
+  home:'<path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-6h6v6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/>',cart:'<path d="M3 4h3l2.4 11h10.2L21 7H7"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17.5" cy="19.5" r="1.5"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',star:'<path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/>',menu:'<path d="M3 6h18M3 12h18M3 18h18"/>',filter:'<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',close:'<path d="M6 6l12 12M18 6 6 18"/>',check:'<path d="m5 12 5 5 9-10"/>',copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>',ext:'<path d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',swap:'<path d="M4 8h14l-4-4M20 16H6l4 4"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'
+};
+const ico=(n,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]||''}</svg>`;
+
+/* ===== Art 2: graphic kit grown from the logo (roof, moon, star lantern, joined blocks) ===== */
+const phImg=k=>`<img data-ph src="photos/${k}.jpg" alt="" loading="lazy">`;
+/* small shape set into running text, like a word-sized picture */
+function inl(shape,key,kind,c,bg){return `<span class="inl ${shape==='moon'?'mn':shape} noimg" style="--c:${bg}" aria-hidden="true">${lanternSvg(kind,c,'')}${phImg(key)}</span>`}
+/* photo frame cut as house / moon / arch / star; art shows until a real photo exists at photos/<key>.jpg */
+function frame(shape,key,kind,c,bg,cap,ar='4/5'){return `<figure class="frm ${shape==='moon'?'mn':shape} noimg"><div class="frm-in" style="--c:${bg};--ar:${ar}">${lanternSvg(kind,c,cap)}${phImg(key)}</div><figcaption><span class="ph-tag">Chờ ảnh thật</span><span>${cap}</span></figcaption></figure>`}
+function wirePhotos(){$$('img[data-ph]').forEach(i=>{const box=i.closest('.noimg');const ok=()=>{i.classList.add('ok');box&&box.classList.remove('noimg')},bad=()=>i.remove();if(i.complete){i.naturalWidth?ok():bad()}else{i.addEventListener('load',ok);i.addEventListener('error',bad)}})}
+/* a row of houses: back layer in silhouette, front layer in the four brand colours with lit windows */
+function skyline(seed=3){
+  const r=rng(seed),H=240;let back='',front='';
+  for(let x=-40;x<1240;){const w=90+r()*90,h=60+r()*80,rh=30+r()*40;back+=`<polygon points="${x.toFixed(0)},${H} ${x.toFixed(0)},${(H-h).toFixed(0)} ${(x+w/2).toFixed(0)},${(H-h-rh).toFixed(0)} ${(x+w).toFixed(0)},${(H-h).toFixed(0)} ${(x+w).toFixed(0)},${H}" fill="#1B2E63"/>`;x+=w+4+r()*18}
+  const cols=[RED,BLUE,YEL,GRN];let i=0;
+  for(let x=-24;x<1224;){const w=112+r()*64,h=44+r()*60,rh=44+r()*36,c=cols[i++%4],top=H-h,lit=c===YEL?CRM:YEL;
+    front+=`<g><polygon points="${(x-7).toFixed(0)},${top.toFixed(0)} ${(x+w/2).toFixed(0)},${(top-rh).toFixed(0)} ${(x+w+7).toFixed(0)},${top.toFixed(0)}" fill="${c}" stroke="${NAVY}" stroke-width="3" stroke-linejoin="round"/><rect x="${x.toFixed(0)}" y="${top.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="${c}" stroke="${NAVY}" stroke-width="3"/><rect class="win" style="animation-delay:${(r()*4).toFixed(1)}s" x="${(x+w*.16).toFixed(0)}" y="${(top+h*.2).toFixed(0)}" width="${(w*.24).toFixed(0)}" height="${(h*.34).toFixed(0)}" fill="${lit}" stroke="${NAVY}" stroke-width="2"/><rect x="${(x+w*.6).toFixed(0)}" y="${(top+h*.3).toFixed(0)}" width="${(w*.22).toFixed(0)}" height="${(h*.7).toFixed(0)}" fill="${NAVY}"/></g>`;x+=w+10+r()*24}
+  return `<svg viewBox="0 0 1200 ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${back}${front}<rect y="${H-6}" width="1200" height="6" fill="${NAVY}"/></svg>`;
+}
+/* string of lanterns hanging between two posts */
+function garland(seed=1){
+  const r=rng(seed),cols=[RED,YEL,BLUE,GRN,RED,CRM];let s=`<path d="M0 10 Q150 88 300 10 T600 10 T900 10 T1200 10" fill="none" stroke="${CRM}" stroke-width="2.5"/>`,k=0;
+  for(let seg=0;seg<4;seg++)[.17,.34,.5,.66,.83].forEach(t=>{const x=seg*300+300*t,y=(1-t)**2*10+2*(1-t)*t*88+t*t*10,c=cols[k++%cols.length],d=(r()*4).toFixed(1);
+    s+=`<g class="bulb" style="animation-delay:${d}s"><circle cx="${x.toFixed(0)}" cy="${(y+26).toFixed(0)}" r="24" fill="url(#litg)"/><line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${x.toFixed(0)}" y2="${(y+11).toFixed(0)}" stroke="${CRM}" stroke-width="2"/><ellipse cx="${x.toFixed(0)}" cy="${(y+26).toFixed(0)}" rx="10" ry="14" fill="${c}" stroke="${NAVY}" stroke-width="2"/><rect x="${(x-5).toFixed(0)}" y="${(y+9).toFixed(0)}" width="10" height="4" fill="${NAVY}"/></g>`});
+  return `<div class="garl-w"><svg class="garl" viewBox="0 0 1200 128" aria-hidden="true">${s}</svg></div>`;
+}
+/* scalloped cloud edge: bumps rise from the bottom, filled with the next section's colour */
+function cloudEdge(fill,flip){
+  const n=12,w=1200/n;let d='M0 60 V44';for(let i=0;i<n;i++){const ht=i%2?30:46;d+=` Q${(i*w+w/2).toFixed(0)} ${44-ht} ${((i+1)*w).toFixed(0)} 44`}d+=' V60Z';
+  return `<svg class="cloud" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" ${flip?'style="transform:scaleY(-1)"':''}><path d="${d}" fill="${fill}"/></svg>`;
+}
+const shutter=label=>`<div class="shut" role="presentation"><span>${label}</span></div>`;
+/* four crafting steps drawn with the logo's own shapes */
+function procIcon(i){const o=`stroke="${NAVY}" stroke-width="3" stroke-linejoin="round"`;
+  return [`<svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="8" width="10" height="40" fill="${YEL}" ${o}/><rect x="23" y="8" width="10" height="40" fill="${RED}" ${o}/><rect x="40" y="8" width="10" height="40" fill="${BLUE}" ${o}/></svg>`,
+  `<svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="21" fill="${YEL}" ${o}/><ellipse cx="28" cy="28" rx="9" ry="21" fill="none" ${o}/></svg>`,
+  `<svg viewBox="0 0 56 56" aria-hidden="true"><polygon points="4,48 28,8 52,48" fill="${RED}" ${o}/><rect x="20" y="30" width="16" height="18" fill="${CRM}" ${o}/></svg>`,
+  `<svg viewBox="0 0 56 56" aria-hidden="true"><polygon points="${starPts(28,29,25,11)}" fill="${YEL}" ${o}/><circle cx="28" cy="29" r="5" fill="${RED}" ${o}/></svg>`][i];}
+
+/* ===== Sample data (Vietnamese). Everything here is replaceable configuration. ===== */
+const CFG={
+  bank:{ten:'Ngân hàng mẫu (cấu hình sau)',chu:'CÔNG TY MẪU PHỐ TÙNG DINH',stk:'0000 0000 0000'},
+  ship:{carrier:'',fee:null},          // chưa cấu hình đơn vị vận chuyển và phí
+  holdHours:24,
+  event:{date:'2027-09-15T19:00:00+07:00',name:'Đêm hội Trung thu 2027',note:'Rằm tháng Tám · ngày mẫu, Ban tổ chức cấu hình'},
+  maxChanges:3,
+  fanpage:'https://www.facebook.com/',  // liên kết mẫu tới Fanpage chính thức
+  social:[['Facebook','https://www.facebook.com/'],['Instagram','https://www.instagram.com/'],['TikTok','https://www.tiktok.com/']]
+};
+const KIEU=['Hình sao','Hình con vật','Hình hoa','Hình khối'];
+const LANTERNS=[
+ {id:'ong-sao',ten:'Đèn ông sao',kieu:'Hình sao',chude:'Truyền thống',chatlieu:'Tre, giấy bóng kính',kythuat:'Chẻ tre, uốn khung năm cánh, dán giấy màu, đặt nến hoặc bóng đèn nhỏ bên trong.',nguon:'Phổ biến ở nhiều vùng miền Việt Nam',dacdiem:'Khung năm cánh nhọn, thân sáng đỏ vàng, có tua rua phía dưới.',chuyen:'Rước đèn ông sao là hình ảnh quen thuộc của trẻ em trong đêm rằm tháng Tám. Năm cánh sao thường được hiểu là biểu tượng của ánh sáng và niềm vui đoàn viên.',art:['sao',[RED,YEL,BLUE]],bg:'#FFE68A',sp:'p1'},
+ {id:'keo-quan',ten:'Đèn kéo quân',kieu:'Hình khối',chude:'Truyền thống',chatlieu:'Giấy, tre, hình cắt giấy',kythuat:'Làm khung tròn nhiều mặt, gắn chong chóng bên trong, dán các hình người và vật cắt từ giấy.',nguon:'Gắn với khu phố Hàng Mã, Hà Nội',dacdiem:'Đèn quay nhờ luồng khí nóng của ngọn nến, hình bóng chạy vòng trên mặt đèn.',chuyen:'Đèn kéo quân kể một vòng chuyển động không dứt của các hình bóng. Người xem thường đứng lặng nhìn đèn xoay mà không chán.',art:['vuong',[BLUE,YEL,RED]],bg:'#D5ECFC',sp:'p4'},
+ {id:'ca-chep',ten:'Đèn cá chép',kieu:'Hình con vật',chude:'Dân gian',chatlieu:'Tre, giấy dó hoặc giấy màu',kythuat:'Uốn khung thân cá, ghép vảy bằng giấy cắt, gắn đuôi và vây cử động nhẹ.',nguon:'Phổ biến ở nhiều tỉnh phía Bắc và miền Trung',dacdiem:'Thân dài, vảy nhiều lớp, đuôi xòe, thường có bánh xe nhỏ để kéo đi.',chuyen:'Hình ảnh cá chép gợi đến điển tích cá chép vượt vũ môn hóa rồng, mang ý nghĩa vươn lên và học hành thuận lợi.',art:['ca',[RED,YEL,BLUE]],bg:'#FFD9D2',sp:'p2'},
+ {id:'hoi-an',ten:'Đèn lồng Hội An',kieu:'Hình khối',chude:'Thủ công đô thị',chatlieu:'Khung tre, vải lụa',kythuat:'Uốn khung tre theo từng múi, căng vải lụa rồi cố định, có thể gấp gọn khi không dùng.',nguon:'Hội An, Quảng Nam',dacdiem:'Hình dáng múi cau hoặc tròn dẹt, màu sắc rực, treo thành dãy dọc phố.',chuyen:'Những dãy đèn lụa giăng trên phố cổ tạo nên khung cảnh đặc trưng của Hội An vào các đêm rằm.',art:['tron',[RED,YEL,GRN]],bg:'#D0EEDD',sp:'p3'},
+ {id:'hoa-sen',ten:'Đèn hoa sen',kieu:'Hình hoa',chude:'Dân gian',chatlieu:'Giấy màu, tre, kẽm nhỏ',kythuat:'Cắt cánh sen từ giấy, xếp lớp từ ngoài vào trong, cố định trên đế tre.',nguon:'Phổ biến ở nhiều vùng',dacdiem:'Nhiều lớp cánh chồng lên nhau, màu hồng hoặc đỏ, nhụy vàng ở giữa.',chuyen:'Hoa sen là hình ảnh gần gũi trong đời sống Việt. Đèn hoa sen thường được dùng trong các lễ hội đèn trên mặt nước.',art:['sen',[RED,YEL,BLUE]],bg:'#FFB1A5',sp:'p5'},
+ {id:'con-tho',ten:'Đèn con thỏ',kieu:'Hình con vật',chude:'Dân gian',chatlieu:'Giấy trắng, tre',kythuat:'Làm khung đầu và thân thỏ riêng, ghép lại, dán giấy và vẽ mắt mũi.',nguon:'Gắn với truyện chú Cuội và thỏ ngọc',dacdiem:'Hình tròn mềm, tai dài, màu trắng với điểm nhấn màu hồng hoặc vàng.',chuyen:'Thỏ ngọc trên cung trăng là hình ảnh trẻ em Việt nghe kể từ nhỏ, nên đèn thỏ luôn được nhiều bé yêu thích.',art:['tho',[WW,RED,YEL]],bg:'#ACD9F5',sp:'p6'},
+ {id:'trong-com',ten:'Đèn trống',kieu:'Hình khối',chude:'Truyền thống',chatlieu:'Giấy, tre, que gỗ',kythuat:'Quấn thân trống bằng tre, dán giấy hai mặt, vẽ họa tiết và gắn tay cầm.',nguon:'Phổ biến trong sinh hoạt rước đèn và múa lân',dacdiem:'Thân tròn như trống, hai mặt phẳng, có dây đeo hoặc cán cầm.',chuyen:'Tiếng trống là âm thanh không thể thiếu của đêm hội. Đèn trống nhỏ cho các em nhỏ vừa cầm vừa gõ theo nhịp rước.',art:['tron',[YEL,RED,BLUE]],bg:'#FFF0B5',sp:null},
+ {id:'giay-do',ten:'Đèn lồng giấy dó',kieu:'Hình khối',chude:'Thủ công đô thị',chatlieu:'Giấy dó, tre',kythuat:'Căng giấy dó lên khung tre, phết hồ, vẽ tay hoặc in họa tiết.',nguon:'Gắn với nghề làm giấy dó truyền thống',dacdiem:'Thân đèn dịu sáng, vân giấy hiện rõ khi thắp, tông màu nhã.',chuyen:'Giấy dó mang vân sợi đặc trưng. Ánh sáng xuyên qua giấy tạo cảm giác ấm và hoài niệm.',art:['vuong',[GRN,YEL,RED]],bg:'#A6DDBD',sp:null}
+];
+const PCAT=['Đèn truyền thống','Đèn cho bé','Phụ kiện và tự làm'];
+const PRODUCTS=[
+ {id:'p1',ten:'Đèn ông sao tre 30cm',gia:85000,cat:'Đèn truyền thống',cl:'Tre, giấy bóng kính',kt:'Cao 30cm, rộng 28cm',ban:'Cơ sở thủ công mẫu 1',vung:'Hà Nội',mt:'Đèn ông sao làm tay, khung tre chẻ mịn, giấy bóng kính đỏ vàng. Kèm đế nến điện an toàn.',tk:12,art:['sao',[RED,YEL,BLUE]],bg:'#FFE68A',le:'ong-sao',tc:true},
+ {id:'p2',ten:'Đèn cá chép giấy 40cm',gia:120000,cat:'Đèn cho bé',cl:'Tre, giấy màu',kt:'Dài 40cm',ban:'Cơ sở thủ công mẫu 2',vung:'Nam Định',mt:'Đèn cá chép có bánh xe kéo, vảy giấy nhiều lớp. Phù hợp bé từ 3 tuổi.',tk:8,art:['ca',[RED,YEL,BLUE]],bg:'#FFD9D2',le:'ca-chep',tc:true},
+ {id:'p3',ten:'Đèn lồng Hội An lụa, bộ 3 chiếc',gia:195000,cat:'Đèn truyền thống',cl:'Khung tre, vải lụa',kt:'Đường kính 20cm, 25cm, 30cm',ban:'Xưởng lụa mẫu',vung:'Quảng Nam',mt:'Bộ ba đèn lụa nhiều màu, gấp gọn được, treo trang trí hoặc cầm tay.',tk:20,art:['tron',[RED,YEL,GRN]],bg:'#D0EEDD',le:'hoi-an',tc:true},
+ {id:'p4',ten:'Đèn kéo quân mini',gia:250000,cat:'Đèn truyền thống',cl:'Giấy, tre, hình cắt giấy',kt:'Cao 28cm, đường kính 16cm',ban:'Xưởng Hàng Mã mẫu',vung:'Hà Nội',mt:'Đèn kéo quân thu nhỏ, quay bằng hơi nóng của nến. Có hướng dẫn sử dụng an toàn.',tk:5,art:['vuong',[BLUE,YEL,RED]],bg:'#D5ECFC',le:'keo-quan',tc:true},
+ {id:'p5',ten:'Đèn hoa sen giấy',gia:150000,cat:'Đèn truyền thống',cl:'Giấy màu, tre',kt:'Rộng 32cm',ban:'Cơ sở thủ công mẫu 3',vung:'Huế',mt:'Đèn hoa sen nhiều lớp cánh, dùng cho trang trí hoặc thả hồ.',tk:6,art:['sen',[RED,YEL,BLUE]],bg:'#FFB1A5',le:'hoa-sen',tc:true},
+ {id:'p6',ten:'Đèn thỏ ngọc cho bé',gia:95000,cat:'Đèn cho bé',cl:'Giấy, tre',kt:'Cao 25cm',ban:'Cơ sở thủ công mẫu 2',vung:'Nam Định',mt:'Đèn thỏ nhẹ, có cán cầm chắc tay, đèn LED nhỏ bên trong.',tk:0,art:['tho',[WW,RED,YEL]],bg:'#ACD9F5',le:'con-tho',tc:true},
+ {id:'p7',ten:'Bộ tự làm đèn ông sao',gia:110000,cat:'Phụ kiện và tự làm',cl:'Tre chẻ sẵn, giấy màu, keo',kt:'Hộp 25x25cm',ban:'Xưởng làm mẫu',vung:'Hà Nội',mt:'Bộ dụng cụ cho một chiếc đèn ông sao, có hướng dẫn từng bước. Phù hợp làm cùng con.',tk:30,art:['kit',[RED,YEL,BLUE]],bg:'#FFF0B5',le:null,tc:false},
+ {id:'p8',ten:'Nến điện cho đèn lồng, set 10',gia:45000,cat:'Phụ kiện và tự làm',cl:'Nhựa, pin cúc áo',kt:'Cao 6cm',ban:'Xưởng làm mẫu',vung:'Hà Nội',mt:'Nến điện LED ánh vàng ấm, thay thế nến thật để an toàn hơn cho trẻ nhỏ.',tk:60,art:['nen',[RED,YEL,BLUE]],bg:'#EAF8F0',le:null,tc:false}
+];
+const PHASES={sap:['Sắp diễn ra','p-blue'],dang:['Đang bình chọn','p-grn'],vua:['Đang tổng kết','p-yel'],kq:['Đã có kết quả','p-red']};
+const SEASONS={
+ '2027':{y:'2027',phase:'sap',period:'Dự kiến tháng 9/2027 (thời gian dự kiến)',intro:'Mùa Trung thu 2027 sẽ mở đợt nhận tác phẩm trước, sau đó là bình chọn. Thông tin chính thức do Ban tổ chức công bố.',ms:[]},
+ '2026':{y:'2026',period:'01/09 – 25/09/2026 (ngày mẫu)',intro:'Các tác phẩm dưới đây đã được Ban tổ chức duyệt. Mỗi tài khoản bình chọn cho nhiều tác phẩm, mỗi tác phẩm một phiếu.',ms:[
+   {at:100,ok:false,tx:'01 lồng đèn trị giá 500.000 VNĐ'},{at:200,ok:false,tx:'01 lồng đèn trị giá 1.000.000 VNĐ'},{at:300,ok:false,tx:'01 lồng đèn trị giá 1.000.000 VNĐ và 1.000.000 VNĐ tiền mặt'},{at:500,ok:true,tx:'01 lồng đèn trị giá 1.000.000 VNĐ và 1.000.000 VNĐ tiền mặt'}]},
+ '2025':{y:'2025',phase:'kq',period:'01/09 – 25/09/2025 (ngày mẫu)',intro:'Kết quả chính thức của mùa Trung thu trước, lưu trữ để xem lại.',ms:[{at:500,ok:true,tx:'01 lồng đèn trị giá 1.000.000 VNĐ và 1.000.000 VNĐ tiền mặt'}]}
+};
+const ARTCATS=['Minh họa','Đồ họa','Thủ công'];
+const ARTWORKS=[
+ {id:'a1',s:'2026',ten:'Phố Đèn Về Đêm',tg:'Phạm Thảo Vy',loai:'Minh họa',mota:'Một dãy phố nhỏ sáng đèn dưới trăng rằm.',y:'Tác giả vẽ lại con phố quen thuộc trong ký ức tuổi thơ, nơi mỗi mái nhà treo một chiếc đèn.',cl:'Vẽ số trên máy tính bảng',chuyen:'Bức tranh bắt đầu từ một buổi tối đi dạo phố cổ. Tác giả nhớ lại tiếng trống, mùi bánh nướng và dãy đèn ông sao trước cửa nhà ngoại.',ngay:'2026-08-20',votes:85,i:0},
+ {id:'a2',s:'2026',ten:'Ông Sao Và Mái Ngói',tg:'Đặng Quốc Huy',loai:'Đồ họa',mota:'Hình học hóa chiếc đèn ông sao trên nền mái ngói.',y:'Bố cục dựng từ tam giác và hình tròn, lấy cảm hứng từ cách xếp mái nhà trên phố cũ.',cl:'Illustrator, bảng màu bốn màu',chuyen:'Tác phẩm thử nghiệm giản lược chiếc đèn ông sao còn vài hình khối tối thiểu mà vẫn nhận ra.',ngay:'2026-08-22',votes:487,i:1},
+ {id:'a3',s:'2026',ten:'Cá Chép Hóa Rồng Giấy',tg:'Vũ Hải Yến',loai:'Thủ công',mota:'Đèn cá chép cắt dán từ giấy màu tái chế.',y:'Mỗi chiếc vảy là một mảnh giấy từ bao bì cũ, ghép thành thân cá đang vươn mình.',cl:'Giấy tái chế, tre, keo',chuyen:'Tác giả làm cùng học sinh lớp mình. Mỗi em tự cắt một nhóm vảy rồi ghép chung thành một con cá lớn.',ngay:'2026-08-24',votes:212,i:2},
+ {id:'a4',s:'2026',ten:'Chú Cuội Trên Mạng',tg:'Bùi Minh Khôi',loai:'Đồ họa',mota:'Chú Cuội ngồi dưới gốc đa, tay cầm điện thoại.',y:'Hình ảnh cổ tích được đặt vào đời sống hiện đại, nửa vui nửa hoài niệm.',cl:'Procreate',chuyen:'Câu hỏi của tác phẩm: nếu chú Cuội ở trên cung trăng hôm nay, chú sẽ kể chuyện cho ai nghe?',ngay:'2026-08-25',votes:340,i:3},
+ {id:'a5',s:'2026',ten:'Trăng Rằm Hình Học',tg:'Ngô Lan Chi',loai:'Minh họa',mota:'Mặt trăng ghép từ các hình khối đơn giản.',y:'Bộ ba màu đỏ xanh vàng trên nền tối, mỗi mảng màu là một phần của vầng trăng.',cl:'Gouache, giấy canson',chuyen:'Tác giả muốn vẽ trăng rằm mà không dùng đường cong nào ngoài hình tròn đầy.',ngay:'2026-08-27',votes:33,i:4},
+ {id:'a6',s:'2026',ten:'Hàng Mã Bốn Mùa',tg:'Trịnh Gia Bảo',loai:'Minh họa',mota:'Phố Hàng Mã qua bốn mùa, đông nhất vào rằm tháng Tám.',y:'Bốn khung tranh nhỏ cho thấy một con phố thay đổi theo mùa, riêng mùa thu rực rỡ nhất.',cl:'Màu nước và bút mực',chuyen:'Tác giả ghi hình phố nhiều năm liền trước khi vẽ lại, giữ nguyên nhịp sinh hoạt của người bán đèn.',ngay:'2026-08-28',votes:128,i:5},
+ {id:'a7',s:'2026',ten:'Đèn Kéo Quân Neon',tg:'Hoàng Mai Anh',loai:'Đồ họa',mota:'Đèn kéo quân với bảng màu neon, chuyển động lặp.',y:'Các hình bóng quen thuộc được vẽ lại bằng nét neon, tạo cảm giác một đêm hội ở thành phố.',cl:'After Effects, Illustrator',chuyen:'Bản gốc là ảnh động vòng lặp. Trên website, bản tĩnh được giới thiệu cùng đường dẫn xem video ở Fanpage.',ngay:'2026-08-29',votes:504,i:6},
+ {id:'a8',s:'2026',ten:'Thỏ Ngọc Ghép Giấy',tg:'Lý Tuấn Kiệt',loai:'Thủ công',mota:'Chú thỏ ghép từ nhiều tờ giấy gấp.',y:'Thân thỏ gấp theo kiểu origami, ghép thành chiếc đèn nhỏ cầm tay.',cl:'Giấy gấp, nến điện',chuyen:'Tác giả học gấp giấy từ ông. Mỗi năm Trung thu hai ông cháu cùng làm một con thỏ mới.',ngay:'2026-08-30',votes:66,i:7},
+ {id:'b1',s:'2025',ten:'Đêm Rước Đèn',tg:'Trần Nhật Linh',loai:'Minh họa',mota:'Đoàn rước đèn băng qua cây cầu nhỏ.',y:'Một đoàn trẻ nhỏ cầm đèn đi qua cầu, mặt trăng soi xuống dòng nước.',cl:'Vẽ số',chuyen:'Tác phẩm dựa trên một bức ảnh gia đình chụp ở quê.',ngay:'2025-08-21',votes:612,i:8},
+ {id:'b2',s:'2025',ten:'Mâm Cỗ Trông Trăng',tg:'Đỗ Khánh Hòa',loai:'Đồ họa',mota:'Mâm cỗ Trung thu nhìn từ trên cao.',y:'Bánh, hoa quả và đèn sắp xếp thành bố cục đối xứng.',cl:'Illustrator',chuyen:'Bố cục lấy cảm hứng từ cách bày mâm cỗ của gia đình tác giả.',ngay:'2025-08-23',votes:540,i:9},
+ {id:'b3',s:'2025',ten:'Sao Năm Cánh',tg:'Nguyễn Hà My',loai:'Thủ công',mota:'Đèn ông sao ghép từ nan tre.',y:'Chiếc đèn lớn làm hoàn toàn từ nan tre và giấy dó.',cl:'Tre, giấy dó',chuyen:'Mất ba ngày để uốn xong khung, một ngày để dán giấy.',ngay:'2025-08-26',votes:301,i:10},
+ {id:'b4',s:'2025',ten:'Gió Đưa Đèn',tg:'Phan Anh Tú',loai:'Minh họa',mota:'Dãy đèn đung đưa trong gió chiều.',y:'Bức tranh nhỏ về khoảnh khắc trước khi đèn được thắp.',cl:'Màu nước',chuyen:'Tác giả vẽ ngay tại chợ đèn, sáng sớm trước giờ mở cửa.',ngay:'2025-08-28',votes:150,i:11}
+];
+const NEWS=[
+ {id:'n1',s:'2026',loai:'Chiến dịch',ten:'Bình chọn Trung thu 2026 chính thức mở',ngay:'2026-09-01',tom:'Các tác phẩm đã được duyệt đã lên Bảng tin. Đăng nhập bằng số điện thoại để bình chọn.',nd:['Đợt bình chọn Trung thu 2026 đã mở. Mỗi tài khoản bình chọn cho nhiều tác phẩm, mỗi tác phẩm một phiếu.','Trong thời gian bình chọn, website chỉ hiển thị số lượt bình chọn của từng tác phẩm. Bảng xếp hạng được công bố sau khi chiến dịch kết thúc.','Mỗi tài khoản có tối đa 3 lần hủy hoặc chuyển phiếu trong chiến dịch. Hết 3 lần vẫn bình chọn được tác phẩm mới.']},
+ {id:'n2',s:'2026',loai:'Sự kiện',ten:'Phố hội đèn lồng cuối tuần',ngay:'2026-09-12',tom:'Lịch hoạt động cuối tuần tại điểm hẹn của Ban tổ chức (nội dung mẫu).',nd:['Đây là bài đăng mẫu cho mục lịch hoạt động. Ban tổ chức cập nhật thời gian và địa điểm thật khi có.','Các sự kiện được đăng trong tab Tin tức của từng mùa Trung thu.']},
+ {id:'n3',s:'2026',loai:'Thông báo',ten:'Cập nhật thể lệ bình chọn',ngay:'2026-09-05',tom:'Thể lệ đầy đủ đặt tại Fanpage chính thức của Ban tổ chức.',nd:['Website chỉ hiển thị phần giới thiệu ngắn. Thể lệ chi tiết, điều kiện và thời gian được công bố tại Fanpage chính thức.','Phần thưởng theo mốc do Ban tổ chức thiết lập cho từng chiến dịch và từng tác phẩm.'],link:['Đọc thể lệ đầy đủ tại Fanpage',CFG.fanpage]},
+ {id:'n4',s:'2026',loai:'Kết quả',ten:'Công bố kết quả Trung thu 2026',ngay:'2026-09-28',tom:'Bảng xếp hạng và phần thưởng chính thức đã được công bố.',nd:['Ban tổ chức đã tổng kết số phiếu cuối cùng. Bảng xếp hạng nằm ở tab Kết quả của mùa Trung thu 2026.','Phần thưởng được trao theo mốc mà từng tác phẩm đạt được.'],needKq:true},
+ {id:'n5',s:'2027',loai:'Mở nhận tác phẩm',ten:'Chương trình sáng tạo lồng đèn Trung thu 2027 mở đăng ký',ngay:'2027-06-01',tom:'Ban tổ chức nhận tác phẩm qua nền tảng bên ngoài, không gửi trực tiếp trên website.',nd:['Chương trình sáng tạo lồng đèn Trung thu 2027 chính thức mở đăng ký.','Tác phẩm được gửi qua đường dẫn bên dưới. Ban tổ chức kiểm tra, tuyển chọn và chỉ đăng những tác phẩm đã được duyệt lên Bảng tin khu phố.'],link:['Xem thông tin và tham gia',CFG.fanpage],ext:true},
+ {id:'n6',s:'2027',loai:'Thông báo',ten:'Giới thiệu mùa Trung thu 2027',ngay:'2027-05-20',tom:'Chủ đề, mốc thời gian dự kiến và các hoạt động của mùa sắp tới.',nd:['Đây là bài giới thiệu mẫu cho mùa sắp tới. Thông tin chính thức do Ban tổ chức cung cấp.']},
+ {id:'n7',s:'2025',loai:'Kết quả',ten:'Kết quả Trung thu 2025',ngay:'2025-09-28',tom:'Tổng kết số phiếu và phần thưởng của mùa Trung thu 2025.',nd:['Mùa Trung thu 2025 kết thúc với hơn 1.600 lượt bình chọn cho bốn tác phẩm được tuyển chọn (số liệu mẫu).']}
+];
+const POLICY={
+ 'lien-he':['Liên hệ',['Email: lienhe@photungdinh.example','Điện thoại: 0000 000 000','Đây là thông tin mẫu. Ban tổ chức cập nhật thông tin liên hệ thật.']],
+ 'chinh-sach-bao-mat':['Chính sách bảo mật',['Nội dung mẫu. Website chỉ thu số điện thoại để đăng nhập, cùng họ tên và địa chỉ khi bạn đặt hàng.','Ban tổ chức thay bằng chính sách chính thức trước khi vận hành.']],
+ 'dieu-khoan':['Điều khoản sử dụng',['Nội dung mẫu. Mỗi tài khoản bình chọn theo quy định của từng chiến dịch. Website không nhận tác phẩm trực tiếp.','Ban tổ chức thay bằng điều khoản chính thức trước khi vận hành.']],
+ 'chinh-sach-mua-hang':['Chính sách mua hàng và giao hàng',['Nội dung mẫu. Thanh toán bằng chuyển khoản ngân hàng, đơn chờ thanh toán trong 24 giờ.','Đơn vị vận chuyển và phí giao hàng sẽ được công bố khi cấu hình xong.']]
+};
+
+/* ===== Core: state, helpers, router, shell ===== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vnd=n=>Number(n).toLocaleString('vi-VN')+' ₫';
+const dmy=d=>{const x=new Date(d);return String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')+'/'+x.getFullYear()};
+const store={get(k,d){try{const v=localStorage.getItem('ptd:'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('ptd:'+k,JSON.stringify(v))}catch(e){}}};
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+const S={
+  cart:store.get('cart',[]),
+  user:store.get('user',null),
+  votes:store.get('votes',{}),       // phone -> year -> {set:[], used:n}
+  orders:store.get('orders',[]),
+  co:store.get('co',{step:1,form:{},save:true}),
+  after:null,
+  phase:{'2026':store.get('phase26','dang')},
+  bank:store.get('bank','none'),     // mô phỏng kết quả đối soát: none | ok | mismatch
+  priceUp:store.get('priceUp',false),
+  out:store.get('out',false),
+  f:{},                              // bộ lọc hiện tại của trang danh sách
+  accAddr:null,
+  sim:false
+};
+const save=()=>{if(S.user){const ac=store.get('accounts',{});ac[S.user.phone]=S.user;store.set('accounts',ac)}store.set('cart',S.cart);store.set('user',S.user);store.set('votes',S.votes);store.set('orders',S.orders);store.set('co',S.co);store.set('phase26',S.phase['2026']);store.set('bank',S.bank);store.set('priceUp',S.priceUp);store.set('out',S.out)};
+const phaseOf=y=>y==='2026'?S.phase['2026']:SEASONS[y].phase;
+const prod=id=>{const p=PRODUCTS.find(x=>x.id===id);if(!p)return null;const q={...p};if(S.priceUp&&id==='p1')q.gia=p.gia+15000;if(S.out&&id==='p2')q.tk=0;return q};
+const lan=id=>LANTERNS.find(x=>x.id===id);
+const art=id=>ARTWORKS.find(x=>x.id===id);
+const cartCount=()=>S.cart.reduce((a,c)=>a+c.q,0);
+function toast(msg,kind=''){const el=document.createElement('div');el.className='toast '+kind;el.setAttribute('role','status');el.textContent=msg;$('#toasts').append(el);setTimeout(()=>el.remove(),3800)}
+const uv=y=>{const u=S.user;if(!u)return{set:[],used:0};S.votes[u.phone]=S.votes[u.phone]||{};return S.votes[u.phone][y]=S.votes[u.phone][y]||{set:[],used:0}};
+const tally=a=>a.votes+(S.user&&uv(a.s).set.includes(a.id)?1:0);
+/* ---- router ---- */
+const ROUTES=[
+ [/^trang-chu$|^$/,()=>({k:'home'})],[/^goc-trung-bay$/,()=>({k:'archive'})],[/^den-(.+)$/,m=>({k:'lantern',id:m[1]})],
+ [/^quay-hang$/,()=>({k:'shop'})],[/^san-pham-(.+)$/,m=>({k:'product',id:m[1]})],[/^gio-hang$/,()=>({k:'cart'})],[/^thanh-toan$/,()=>({k:'checkout'})],[/^don-(\d+)$/,m=>({k:'order',id:m[1]})],
+ [/^bang-tin$/,()=>({k:'board',y:'2026',tab:'tac-pham'})],[/^bang-tin-(\d{4})-(tac-pham|ket-qua|tin-tuc)$/,m=>({k:'board',y:m[1],tab:m[2]})],[/^tac-pham-(.+)$/,m=>({k:'artwork',id:m[1]})],[/^tin-(.+)$/,m=>({k:'news',id:m[1]})],
+ [/^dang-nhap$/,()=>({k:'login'})],[/^tai-khoan$/,()=>({k:'acc',sub:'thong-tin'})],[/^tai-khoan-(thong-tin|dia-chi|don-hang|binh-chon)$/,m=>({k:'acc',sub:m[1]})],
+ [/^(lien-he|chinh-sach-bao-mat|dieu-khoan|chinh-sach-mua-hang)$/,m=>({k:'policy',id:m[1]})]
+];
+const cur=()=>{const h=(location.hash||'').replace(/^#/,'');for(const[re,f]of ROUTES){const m=h.match(re);if(m)return{h,...f(m)}}return{h,k:'nf'}};
+const go=h=>{if(location.hash==='#'+h)render();else location.hash=h};
+const LOGIN_REQ=new Set(['checkout','order','acc']);
+const NAVS=[['trang-chu','Trang chủ','home'],['goc-trung-bay','Góc trưng bày','archive'],['quay-hang','Quầy hàng','shop'],['bang-tin','Bảng tin khu phố','board']];
+const SECT={home:'home',archive:'archive',lantern:'archive',shop:'shop',product:'shop',cart:'shop',checkout:'shop',order:'shop',board:'board',artwork:'board',news:'board'};
+function render(){
+  const r=cur();S.f={};
+  if(LOGIN_REQ.has(r.k)&&!S.user){S.after=r.h;go('dang-nhap');return}
+  closeOv();
+  $('#hdi').innerHTML=hdr(r);
+  const fn=PAGES[r.k]||PAGES.nf;
+  $('#view').innerHTML=fn(r);
+  $('#ftr').innerHTML=ftr();
+  $('#simb').innerHTML=simBtn();
+  document.title=(PTITLE[r.k]?PTITLE[r.k](r)+' | ':'')+'Phố Tùng Dinh';
+  window.scrollTo(0,0);
+  document.body.classList.toggle('night',NIGHT.has(r.k));wirePhotos();startCd();
+  if(AFTER[r.k])AFTER[r.k](r);
+  initSimPanel();
+}
+const PAGES={},PTITLE={},AFTER={};
+function hdr(r){
+  const sec=SECT[r.k]||(r.k==='acc'||r.k==='login'?'acc':'');
+  const n=cartCount();
+  return `<a class="logo" href="#trang-chu" aria-label="Phố Tùng Dinh, về trang chủ">${LOGO}<span>PHỐ TÙNG DINH</span></a>
+  <nav class="nav" aria-label="Điều hướng chính">${NAVS.map(([h,t,k])=>`<a href="#${h}" ${sec===k?'aria-current="page"':''}>${t}</a>`).join('')}</nav>
+  <div class="hd-r">
+    <button class="ib" data-a="search" aria-label="Tìm kiếm">${ico('search')}</button>
+    <a class="ib" href="#gio-hang" aria-label="Giỏ hàng, ${n} sản phẩm">${ico('cart')}${n?`<span class="bdg">${n}</span>`:''}</a>
+    <a class="ib" href="#${S.user?'tai-khoan':'dang-nhap'}" aria-label="Tài khoản" ${sec==='acc'?'style="background:var(--yel);color:#172A50"':''}>${ico('user')}</a>
+    <button class="ib mbtn" data-a="menu" aria-label="Mở menu">${ico('menu')}</button>
+  </div>`;
+}
+function ftr(){
+  return `<div class="in"><div class="ft-big"><div class="lab" style="color:var(--yel)">Hết một vòng phố</div><h2>hẹn gặp<br>ở <em>phố</em>.</h2><p style="max-width:46ch;opacity:.9">Một khu phố Trung thu Việt Nam trên không gian số: lưu giữ lồng đèn, bày bán đồ thủ công và đăng tác phẩm của cộng đồng.</p></div></div>
+  <div class="in ft"><div><div class="logo" style="color:#FFF2D9">${LOGO}<span>PHỐ TÙNG DINH</span></div></div>
+  <div><h4>Khu phố</h4><ul>${NAVS.map(([h,t])=>`<li><a href="#${h}">${t}</a></li>`).join('')}<li><a href="#${S.user?'tai-khoan':'dang-nhap'}">Tài khoản</a></li></ul></div>
+  <div><h4>Thông tin</h4><ul><li><a href="#lien-he">Liên hệ</a></li><li><a href="#chinh-sach-bao-mat">Chính sách bảo mật</a></li><li><a href="#dieu-khoan">Điều khoản sử dụng</a></li><li><a href="#chinh-sach-mua-hang">Chính sách mua hàng và giao hàng</a></li></ul></div>
+  <div><h4>Theo dõi</h4><ul>${CFG.social.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></div></div>
+  <div class="in ft-b">Bản prototype với dữ liệu mẫu. Chưa kết nối SMS, ngân hàng hay vận chuyển thật.</div>`;
+}
+/* ---- overlays ---- */
+function closeOv(){$('#ov').innerHTML='';document.body.style.overflow=''}
+function openModal(html,{wide}={}){$('#ov').innerHTML=`<div class="scrim" data-a="scrim"><div class="mod" role="dialog" aria-modal="true" ${wide?'style="max-width:640px"':''}><button class="ib x" data-a="close" aria-label="Đóng">${ico('close')}</button>${html}</div></div>`;document.body.style.overflow='hidden';const f=$('#ov .mod .inp,#ov .mod .btn');f&&f.focus()}
+function confirmM({title,body,ok='Xác nhận',danger=true,fn}){window.__cf=fn;openModal(`<h3>${title}</h3><p class="mu">${body}</p><div class="acts"><button class="btn btn-o" data-a="close">Quay lại</button><button class="btn ${danger?'':'btn-blue'}" data-a="cfok">${ok}</button></div>`)}
+function openMenu(){$('#ov').innerHTML=`<div class="drawer"><div class="in top"><div class="logo">${LOGO}<span>PHỐ TÙNG DINH</span></div><button class="ib" data-a="close" aria-label="Đóng menu">${ico('close')}</button></div><div class="in"><nav aria-label="Menu">${NAVS.map(([h,t])=>`<a href="#${h}">${t}${ico('arrow')}</a>`).join('')}<a href="#${S.user?'tai-khoan':'dang-nhap'}">${S.user?'Tài khoản':'Đăng nhập / Đăng ký'}${ico('arrow')}</a></nav></div></div>`;document.body.style.overflow='hidden'}
+/* ---- global search ---- */
+function searchIdx(q){
+  const n=norm(q).trim();if(!n)return null;
+  const hit=(...a)=>a.some(x=>norm(x).includes(n));
+  return{
+    'Góc trưng bày':LANTERNS.filter(l=>hit(l.ten,l.kieu,l.chude,l.chatlieu)).map(l=>({t:l.ten,s:l.kieu+' · '+l.chatlieu,h:'den-'+l.id})),
+    'Quầy hàng':PRODUCTS.filter(p=>hit(p.ten,p.cat,p.cl,p.ban)).map(p=>({t:p.ten,s:vnd(prod(p.id).gia),h:'san-pham-'+p.id})),
+    'Tác phẩm':ARTWORKS.filter(a=>hit(a.ten,a.tg,a.loai)).map(a=>({t:a.ten,s:a.tg+' · Trung thu '+a.s,h:'tac-pham-'+a.id})),
+    'Bài viết và thông báo':NEWS.filter(x=>hit(x.ten,x.tom,x.loai)).map(x=>({t:x.ten,s:x.loai+' · '+dmy(x.ngay),h:'tin-'+x.id}))
+  };
+}
+function searchRes(q){
+  const idx=searchIdx(q);if(!idx)return `<p class="mu" style="padding:12px 0">Nhập tên lồng đèn, sản phẩm, tác phẩm hoặc bài viết.</p>`;
+  const tot=Object.values(idx).reduce((a,b)=>a+b.length,0);
+  if(!tot)return `<div class="empty" style="padding:28px 8px">${lanternSvg('sao',null,'Không có kết quả')}<h3 class="t-h4">Không tìm thấy “${esc(q)}”</h3><p class="mu">Thử từ khóa ngắn hơn, như “sao”, “cá chép” hoặc “Hội An”.</p></div>`;
+  return Object.entries(idx).filter(([,v])=>v.length).map(([g,v])=>`<h4 class="eyebrow mu" style="margin:16px 0 4px">${g} (${v.length})</h4>${v.slice(0,5).map(x=>`<a class="copy" style="text-decoration:none" href="#${x.h}"><span><b>${esc(x.t)}</b><br><span class="hint">${esc(x.s)}</span></span>${ico('arrow',18)}</a>`).join('')}`).join('');
+}
+function openSearch(){$('#ov').innerHTML=`<div class="scrim srch" data-a="scrim"><div class="mod"><button class="ib x" data-a="close" aria-label="Đóng tìm kiếm">${ico('close')}</button><h3>Tìm trong khu phố</h3><div class="sbox">${ico('search',20)}<input class="inp" id="gq" type="search" placeholder="Tìm lồng đèn, sản phẩm, tác phẩm, bài viết" autocomplete="off" aria-label="Từ khóa tìm kiếm"></div><div id="gres">${searchRes('')}</div></div></div>`;document.body.style.overflow='hidden';$('#gq').focus()}
+/* ---- actions (event delegation) ---- */
+const A={
+  close(){closeOv()},scrim(t,e){if(e.target===t)closeOv()},menu(){openMenu()},search(){openSearch()},cfok(){closeOv();window.__cf&&window.__cf()},
+  copy(t){const v=t.dataset.v;const done=()=>toast('Đã sao chép','ok');(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(done,()=>{const i=document.createElement('input');i.value=v;document.body.append(i);i.select();try{document.execCommand('copy');done()}catch(e){toast('Hãy chọn và sao chép thủ công')}i.remove()})}
+};
+document.addEventListener('click',e=>{
+  const l=e.target.closest('a[href^="#"]');if(l&&$('#ov .drawer'))closeOv();
+  const t=e.target.closest('[data-a]');if(!t)return;const f=A[t.dataset.a];if(f){if(t.tagName==='A')return f(t,e);f(t,e)}
+});
+document.addEventListener('input',e=>{if(e.target.id==='gq'){$('#gres').innerHTML=searchRes(e.target.value)}else if(e.target.dataset&&e.target.dataset.f){S.f[e.target.dataset.f]=e.target.type==='checkbox'?e.target.checked:e.target.value;refreshList()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#ov').innerHTML)closeOv()});
+function refreshList(){const el=$('#list');if(el&&S.listFn)el.innerHTML=S.listFn()}
+window.addEventListener('hashchange',render);
+
+/* ---- redesign v2 helpers: night zone, countdown, scroll, lantern index ---- */
+const NIGHT=new Set(['home','archive','lantern','board','artwork','news','nf']);
+S.evt='def';S.evtAt=0;
+const evAt=()=>S.evt==='def'?new Date(CFG.event.date).getTime():S.evtAt;
+const cdHTML=()=>`<div class="cd" data-cd role="timer" aria-label="Đếm ngược tới ${CFG.event.name}">${[['d','ngày'],['h','giờ'],['m','phút'],['s','giây']].map(([u,l])=>`<div><b data-u="${u}">--</b><span>${l}</span></div>`).join('')}</div>`;
+let cdT=0;
+function tickCd(){const els=$$('[data-cd]');if(!els.length){clearInterval(cdT);cdT=0;return}const d=evAt()-Date.now();
+  els.forEach(el=>{if(d<=0){el.outerHTML='<p class="cd-msg">Đêm hội đã khép lại. Hẹn bạn mùa sau.</p>';return}
+    const s=Math.floor(d/1000),v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};
+    $$('[data-u]',el).forEach(b=>{b.textContent=String(v[b.dataset.u]).padStart(b.dataset.u==='d'?3:2,'0')})})}
+function startCd(){clearInterval(cdT);cdT=0;if($$('[data-cd]').length){tickCd();cdT=setInterval(tickCd,1000)}}
+A.scroll=t=>{const el=document.getElementById(t.dataset.t);el&&el.scrollIntoView({behavior:'smooth',block:'start'})};
+const idxHover=e=>{const r=e.target.closest&&e.target.closest('.idx-row[data-l]');if(!r)return;const l=lan(r.dataset.l),pl=$('#idxplate');if(!l||!pl||pl.dataset.cur===l.id)return;pl.dataset.cur=l.id;pl.innerHTML=lanternSvg(...l.art,l.ten);$$('.idx-row').forEach(x=>x.classList.toggle('on',x===r))};
+document.addEventListener('mouseover',idxHover);document.addEventListener('focusin',idxHover);
+
+/* ===== Pages A: home, archive, shop, cart, checkout, order ===== */
+const pill=(t,c)=>`<span class="pill ${c}">${t}</span>`;
+function pageHead(bg,fg,eyebrow,title,lead,deco){
+  return `<section class="page-h" style="background:${bg};color:${fg}"><div class="in"><div class="eyebrow">${eyebrow}</div><h1 class="t-h1" style="margin:10px 0 12px">${title}</h1><p class="lead">${lead}</p></div>${deco?`<div class="deco">${deco}</div>`:''}</section>`;
+}
+function crumb(...a){return `<nav class="crumb" aria-label="Đường dẫn">${a.map(([h,t])=>h?`<a href="#${h}">${t}</a>`:`<span aria-current="page">${t}</span>`).join('<span aria-hidden="true">/</span>')}</nav>`}
+function empty(kind,t,p,btn){return `<div class="empty">${lanternSvg(kind,null,t)}<h3 class="t-h3">${t}</h3><p class="mu" style="max-width:44ch">${p}</p>${btn||''}</div>`}
+const lanCard=l=>`<a class="card" href="#den-${l.id}"><div class="tile" style="background:${l.bg}">${lanternSvg(...l.art,l.ten)}<span class="no">${l.kieu}</span></div><div class="card-b"><h3>${l.ten}</h3><p class="hint">${l.chatlieu}</p></div></a>`;
+function prodCard(p0){const p=prod(p0.id);return `<article class="card"><a href="#san-pham-${p.id}" style="text-decoration:none"><div class="tile" style="background:${p.bg}">${lanternSvg(...p.art,p.ten)}${p.tk<=0?'<span class="no" style="background:var(--navy);color:#FFF2D9">Hết hàng</span>':''}</div></a><div class="card-b"><a href="#san-pham-${p.id}" style="text-decoration:none"><h3>${p.ten}</h3></a><div class="row"><span class="price">${vnd(p.gia)}</span>${pill(p.cat,'p-gry')}</div><p class="hint">${p.ban}, ${p.vung}</p><button class="btn btn-o sm" data-a="add" data-id="${p.id}" ${p.tk<=0?'disabled':''} style="margin-top:6px">${ico('cart',16)} Thêm vào giỏ</button></div></article>`}
+function artCard(a){
+  const ph=phaseOf(a.s),show=ph==='dang'||ph==='vua';
+  const v=ph==='kq'?`${tally(a).toLocaleString('vi-VN')} phiếu cuối`:`${tally(a).toLocaleString('vi-VN')} lượt bình chọn`;
+  const ar=['4/5','1/1','5/6','3/4'][a.i%4];
+  return `<a class="ac" href="#tac-pham-${a.id}"><div class="ac-img" style="--ar:${ar}">${scene(a.i,a.ten)}<div class="ac-rv"><b style="font:800 18px var(--f-d)">${a.ten}</b><span style="font-size:13px">${a.mota}</span><span class="pill p-yel" style="justify-self:start">Xem tác phẩm</span></div></div><div class="ac-meta"><h3>${a.ten}</h3><span class="hint">${a.tg} · ${a.loai}</span><span style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:4px">${pill(v,ph==='kq'?'p-red':'p-yel')}${ph==='sap'?pill('Chưa mở bình chọn','p-blue'):''}</span></div></a>`;
+}
+const activeSeason=()=>['2026','2027'].find(y=>{const p=phaseOf(y);return p==='dang'||p==='vua'})||null;
+const lastKq=()=>['2027','2026','2025'].find(y=>phaseOf(y)==='kq');
+const rankOf=y=>ARTWORKS.filter(a=>a.s===y).map(a=>({a,v:tally(a)})).sort((x,y2)=>y2.v-x.v);
+function nextMs(a){const ms=SEASONS[a.s].ms,v=tally(a);const n=ms.find(m=>m.at>v);return n?{n,left:n.at-v}:null}
+/* ---------- HOME: một buổi tối đi hội Trung thu ---------- */
+function editHead(label,title,lead,deco,extra=''){return `<section class="eh"><div class="in"><div><div class="lab" style="color:var(--yel);margin-bottom:14px">${label}</div><h1 class="xl2 lc">${title}</h1>${extra}</div><p class="lead">${lead}</p></div>${deco?`<div class="deco" aria-hidden="true">${deco}</div>`:''}</section>`}
+const cloudSvg=(top,left,w,d)=>`<svg class="h-cloud" style="top:${top};left:${left};width:${w}px;animation-delay:${d}s" viewBox="0 0 200 70" aria-hidden="true"><g fill="#223A74"><circle cx="50" cy="46" r="24"/><circle cx="86" cy="32" r="30"/><circle cx="126" cy="40" r="26"/><circle cx="156" cy="48" r="20"/><rect x="40" y="44" width="130" height="24" rx="12"/></g></svg>`;
+PAGES.home=()=>{
+  const act=activeSeason(),lk=lastKq();
+  const hl=(l,w,k,c,d,cls='')=>`<div class="hl ${cls}" style="left:${l};width:${w}px;animation-delay:${d}s;animation-duration:${3.6+d}s">${lanternSvg(k,c,'Đèn treo')}</div>`;
+  const anc=[['chuyen','Chuyện Trung thu'],['cac-gian','Các gian'],['kho-den','Kho đèn'],['nguoi-lam-den','Người làm đèn'],['quay','Quầy hàng'],['binh-chon','Bình chọn'],['tin','Tin tức']];
+  const hero=`<section class="h-hero"><div class="h-moon par" aria-hidden="true"></div>${cloudSvg('12%','28%',200,0)}${cloudSvg('46%','4%',150,6)}${cloudSvg('30%','66%',170,3)}
+  ${hl('46%',66,'sao',[RED,YEL,BLUE],0,'h-opt')}${hl('57%',54,'tron',[YEL,RED,BLUE],.7,'h-opt')}${hl('68%',62,'ca',[BLUE,YEL,RED],.35,'h-opt')}${hl('86%',70,'sen',[RED,YEL,GRN],.9)}
+  <div class="in h-in"><div class="h-top lab"><span>Khu phố Trung thu Việt Nam trên không gian số</span></div>
+  <div class="h-grid"><h1 class="h-title xl" aria-label="Phố Tùng Dinh"><span class="r">PHỐ ${inl('moon','hero-1','sao',[RED,YEL,BLUE],'#2588CF')}</span><span class="r r2"><em>TÙNG</em> ${inl('roof','hero-2','vuong',[BLUE,YEL,RED],'#E7473D')}</span><span class="r r3">DINH ${inl('star','hero-3','ca',[RED,YEL,BLUE],'#299B65')}</span></h1>
+  <div class="h-aside"><p style="font-size:17px;max-width:34ch">Đi dạo qua bốn gian: xem kho lồng đèn xưa, chọn một chiếc đèn mang về, đọc bảng tin và bình chọn cho tác phẩm bạn thích.</p><div class="cta" style="margin:0"><a class="btn btn-y" href="#goc-trung-bay">Vào khu phố ${ico('arrow',18)}</a><a class="btn btn-ol" href="#quay-hang">Ghé quầy hàng</a></div>
+  </div></div>
+  <div class="h-cdrow"><div class="lab" style="color:var(--yel)">${CFG.event.name}<br>còn</div>${cdHTML()}<p class="hint" style="color:#B8C2DC;max-width:24ch;margin:0">${CFG.event.note}</p></div>
+  <nav class="h-anc lab" aria-label="Các mục trên trang chủ">${anc.map(([id,t])=>`<button type="button" data-a="scroll" data-t="${id}">${t}</button>`).join('')}</nav></div>
+  <div class="h-sky">${skyline(5)}</div></section>`;
+  const story=`<section class="sec" id="chuyen"><div class="in"><div class="g12"><div class="s-l side sticky-l"><div class="lab">Chuyện Trung thu</div><p class="mu" style="margin-top:10px;max-width:22ch">Vì sao có một khu phố như thế này.</p></div>
+  <div class="s-r"><p class="stmt">Rằm tháng Tám, trăng tròn nhất năm. ${inl('moon','chuyen-1','tho',[WW,RED,YEL],'#2588CF')} Chiều xuống, trẻ con rủ nhau ra ngõ với chiếc ${inl('star','chuyen-2','sao',[RED,YEL,BLUE],'#E7473D')} đèn ông sao trong tay, nến lung linh sau lớp giấy kính. Đầu phố tiếng trống múa lân vang lên, ${inl('roof','chuyen-3','vuong',[BLUE,YEL,RED],'#299B65')} đèn kéo quân quay chậm mãi không dứt.</p>
+  <div class="story-cols" style="margin-top:36px"><p>Phố Tùng Dinh muốn giữ lại không khí ấy. Bạn dạo qua kho đèn xưa để biết mỗi chiếc đèn làm bằng gì, từ đâu mà có, rồi ghé quầy chọn một chiếc do người làm thật làm ra.</p><p>Quanh phố còn có bảng tin của Ban tổ chức: tác phẩm sáng tạo đã được duyệt, tin tức và kết quả bình chọn của từng mùa Trung thu.</p></div>
+  <p class="pull" style="margin-top:clamp(28px,4vw,56px)">thắp một chiếc đèn,<br>giữ một mùa trăng.</p></div></div>
+  <div class="collage" style="margin-top:clamp(44px,7vw,100px)">${frame('roof','den-1','sao',[RED,YEL,BLUE],'#E7473D','Đèn ông sao tre, giấy kính · Ảnh: [tên cơ sở]')}${frame('moon','den-2','vuong',[BLUE,YEL,RED],'#2588CF','Đèn kéo quân · Ảnh: [tên cơ sở]','1/1')}${frame('arch','den-3','ca',[RED,YEL,CRM],'#299B65','Đèn cá chép · Ảnh: [tên cơ sở]')}${frame('blk','den-4','tho',[WW,RED,YEL],'#F7C928','Đèn con thỏ · Ảnh: [tên cơ sở]','1/1')}</div></div></section>`;
+  const stalls=`${cloudEdge('#101C40')}<section class="sec alt" id="cac-gian" style="padding-top:clamp(28px,4vw,56px)"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Dạo phố</div><h2 class="xl2 lc" style="margin-top:12px">các gian trong phố</h2></div><p class="mu" style="max-width:34ch">Mỗi gian một việc: gian nào để xem, gian nào để mua, đều rõ ràng.</p></div>
+  <div class="stalls"><a class="stall st-1" style="--c:#2588CF" href="#goc-trung-bay"><span class="lab">Xem và tra cứu, không bán</span><h3>góc<br>trưng bày</h3><p>Kho lưu trữ các mẫu lồng đèn: hình dáng, chất liệu, kỹ thuật, câu chuyện.</p><span class="go">Vào kho lưu trữ ${ico('arrow',18)}</span><div class="deco glow">${lanternSvg('sao',[RED,YEL,CRM],'')}</div></a>
+  <a class="stall st-2" style="--c:#E7473D" href="#quay-hang"><span class="lab">Chọn và mua</span><h3>quầy<br>hàng</h3><p>Đèn thủ công và đồ làm đèn, thanh toán bằng chuyển khoản.</p><span class="go">Ghé quầy ${ico('arrow',18)}</span><div class="deco glow">${lanternSvg('ca',[BLUE,YEL,CRM],'')}</div></a>
+  <a class="stall st-3" style="--c:#F7C928;--k:#172A50" href="#bang-tin"><span class="lab">Tác phẩm, tin tức, bình chọn</span><h3>bảng tin<br>khu phố</h3><div style="display:flex;gap:10px;flex-wrap:wrap">${NEWS.filter(n=>n.s!=='2025').sort((a,b)=>b.ngay.localeCompare(a.ngay)).slice(0,2).map((n,i)=>`<span class="pin" style="--r:${i?2.2:-2.4}deg">${n.ten}</span>`).join('')}</div><span class="go">Đọc bảng tin ${ico('arrow',18)}</span></a>
+  <a class="stall st-4" style="--c:#299B65" href="#${S.user?'tai-khoan':'dang-nhap'}"><span class="lab">Của riêng bạn</span><h3>tài khoản</h3><p>Đăng nhập bằng số điện thoại. Đơn hàng, nơi nhận hàng và lịch sử bình chọn.</p><span class="go">${S.user?'Vào tài khoản':'Đăng nhập'} ${ico('arrow',18)}</span><div class="deco glow">${lanternSvg('tho',[WW,RED,YEL],'')}</div></a></div></div></section>`;
+  const idx=`<section class="sec" id="kho-den"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Từ Góc trưng bày</div><h2 class="xl2 lc" style="margin-top:12px">kho đèn,<br>tra cứu từng mẫu</h2></div><a class="btn btn-o" href="#goc-trung-bay">Xem cả kho ${ico('arrow',18)}</a></div>
+  <div class="idx"><div>${LANTERNS.slice(0,6).map((l,i)=>`<a class="idx-row ${i?'':'on'}" data-l="${l.id}" href="#den-${l.id}"><h3>${l.ten}</h3><span class="lab mu">${l.kieu}</span><span class="m">${l.nguon} · ${l.chatlieu}</span></a>`).join('')}</div><div class="idx-plate" id="idxplate" data-cur="${LANTERNS[0].id}" aria-hidden="true">${lanternSvg(...LANTERNS[0].art,LANTERNS[0].ten)}</div></div></div></section>`;
+  const mks=[...new Set(PRODUCTS.map(p=>p.ban))].slice(0,3).map(b=>{const ps=PRODUCTS.filter(p=>p.ban===b);return{b,vung:ps[0].vung,ps}});
+  const makers=`${cloudEdge('#101C40')}<section class="sec alt" id="nguoi-lam-den" style="padding-top:clamp(28px,4vw,56px)"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Tin tưởng khi mua</div><h2 class="xl2 lc" style="margin-top:12px">người làm đèn</h2></div><p class="mu" style="max-width:36ch">Mỗi chiếc đèn ở Quầy hàng đều ghi tên cơ sở và nơi làm ra nó. Thông tin in nghiêng gạch chân là chỗ chờ Ban tổ chức điền.</p></div>
+  ${mks.map((m,i)=>`<div class="mk"><div class="rg">${m.vung}</div><div><h3>${m.b}</h3><p class="mu" style="max-width:48ch">Làm ${m.ps.slice(0,2).map(p=>p.ten).join(', ')}${m.ps.length>2?' và '+(m.ps.length-2)+' sản phẩm khác':''}.</p><dl><dt>Nghệ nhân</dt><dd class="fill">[tên nghệ nhân]</dd><dt>Làm nghề</dt><dd class="fill">[số năm]</dd><dt>Tại Quầy hàng</dt><dd>${m.ps.length} sản phẩm</dd></dl><a class="btn btn-o sm" style="margin-top:16px" href="#san-pham-${m.ps[0].id}">Xem sản phẩm của cơ sở</a></div><div>${frame('arch','nguoi-'+(i+1),m.ps[0].art[0],m.ps[0].art[1],['#2588CF','#E7473D','#299B65'][i],'Ảnh người làm đèn · [tên]')}</div></div>`).join('')}
+  <div style="margin-top:clamp(40px,6vw,88px)"><h3 class="xl2 lc" style="margin-bottom:28px">từ tre đến ánh đèn</h3><div class="steps4">${[['chẻ tre','Chẻ tre thành nan mỏng, đều tay.'],['uốn khung','Uốn nan thành khung theo dáng đèn.'],['dán giấy','Dán giấy hoặc lụa lên khung.'],['thắp đèn','Đặt nến điện hoặc đèn LED, treo lên.']].map(([t,d],i)=>`<div>${procIcon(i)}<h4>${t}</h4><p class="mu" style="font-size:14px">${d}</p></div>`).join('')}</div><p class="hint" style="margin-top:14px">Quy trình mẫu, sẽ thay bằng quy trình thật của từng cơ sở.</p></div></div></section>`;
+  const shop=`${shutter('quầy hàng · mở cửa')}<section class="stall-day zone-day" id="quay"><div class="in"><div class="sec-h"><div><div class="eyebrow mu">Từ Quầy hàng</div><h2 style="margin-top:10px">mang một chiếc<br>đèn về nhà</h2></div><a class="btn btn-o" href="#quay-hang">Vào quầy hàng ${ico('arrow',18)}</a></div><div class="grid g4">${PRODUCTS.slice(0,4).map(prodCard).join('')}</div></div></section>`;
+  let vote;
+  if(act){const y=act,ph=phaseOf(y),list=ARTWORKS.filter(a=>a.s===y).slice(0,4);
+    vote=`<section class="sec" id="binh-chon"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Bảng tin khu phố · Trung thu ${y}</div><h2 class="xl2 lc" style="margin-top:12px">${ph==='dang'?'đang bình chọn':'đang tổng kết'}</h2></div><a class="btn btn-y" href="#bang-tin-${y}-tac-pham">${ph==='dang'?'Xem và bình chọn':'Xem tác phẩm'} ${ico('arrow',18)}</a></div><p class="lead" style="margin-bottom:clamp(28px,4vw,56px)">${ph==='dang'?'Trong thời gian bình chọn, website chỉ hiển thị số lượt bình chọn, chưa có thứ hạng.':'Bình chọn đã khóa. Bảng xếp hạng sẽ được công bố khi có kết quả chính thức.'}</p><div class="vgrid">${list.map(a=>`<a class="vcard" href="#tac-pham-${a.id}"><div class="im">${scene(a.i,a.ten)}</div><h3>${a.ten}</h3><span class="hint">${a.tg}</span><span>${pill(tally(a).toLocaleString('vi-VN')+' lượt bình chọn','p-yel')}</span></a>`).join('')}</div></div></section>`;
+  }else{const y=lk,top=rankOf(y).slice(0,3);
+    vote=`<section class="sec" id="binh-chon"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Ngoài mùa Trung thu</div><h2 class="xl2 lc" style="margin-top:12px">mùa trước vừa khép,<br>mùa sau đã hẹn</h2></div><a class="btn btn-y" href="#bang-tin-${y}-ket-qua">Xem kết quả Trung thu ${y}</a></div><div class="vgrid">${top.map(({a,v},i)=>`<a class="vcard" href="#tac-pham-${a.id}"><div class="im">${scene(a.i,a.ten)}</div><h3>${a.ten}</h3><span class="hint">${a.tg} · hạng ${i+1}</span><span>${pill(v.toLocaleString('vi-VN')+' phiếu cuối','p-red')}</span></a>`).join('')}<div class="box" style="display:grid;gap:10px;align-content:start"><div class="lab" style="color:var(--yel)">Mùa sắp tới</div><h3 class="t-h3">Trung thu 2027</h3><p>${SEASONS['2027'].intro}</p><a class="btn btn-o" href="#bang-tin-2027-tin-tuc">Xem thông báo</a></div></div></div></section>`;}
+  const news=`<section class="sec" id="tin" style="padding-top:0"><div class="in"><div class="sec-h"><div><div class="lab" style="color:var(--yel)">Tin tức và thông báo mới</div><h2 class="xl2 lc" style="margin-top:12px">từ ban tổ chức</h2></div></div><div>${NEWS.filter(n=>n.s!=='2025').sort((a,b)=>b.ngay.localeCompare(a.ngay)).slice(0,3).map(newsRow).join('')}</div></div></section>`;
+  return hero+story+stalls+idx+makers+shop+`<div style="padding-top:16px">${garland(2)}</div>`+vote+news;
+};
+
+function newsRow(n){const d=new Date(n.ngay);return `<a class="news" href="#tin-${n.id}"><div class="dt">${String(d.getMonth()+1).padStart(2,'0')}/${d.getFullYear()}<b>${String(d.getDate()).padStart(2,'0')}</b></div><div style="display:grid;gap:6px;align-content:start"><span>${pill(n.loai,n.loai==='Kết quả'?'p-red':n.loai==='Sự kiện'?'p-grn':n.loai==='Chiến dịch'?'p-yel':'p-blue')} <span class="hint">Trung thu ${n.s}</span></span><h3 class="t-h4">${n.ten}</h3><p class="mu">${n.tom}</p></div></a>`}
+/* ---------- ARCHIVE ---------- */
+PAGES.archive=()=>{
+  S.f={q:'',kieu:'',chude:''};
+  S.listFn=()=>{const n=norm(S.f.q);const L=LANTERNS.filter(l=>(!S.f.kieu||l.kieu===S.f.kieu)&&(!S.f.chude||l.chude===S.f.chude)&&(!n||norm(l.ten+l.chatlieu+l.nguon+l.kieu).includes(n)));
+    return `<p class="hint" style="margin-bottom:14px" aria-live="polite">${L.length} mẫu trong kho</p>`+(L.length?`<div class="grid g4">${L.map(lanCard).join('')}</div>`:empty('sao','Không có mẫu đèn phù hợp','Thử bỏ bớt bộ lọc hoặc đổi từ khóa.',`<button class="btn btn-o" data-a="reset">Xóa bộ lọc</button>`))};
+  return editHead('Góc trưng bày · Kho lưu trữ','kho lồng đèn<br>Trung thu','Tra cứu hình dáng, chất liệu, kỹ thuật chế tác và câu chuyện của từng mẫu đèn. Đây là nơi để xem và tìm hiểu.',lanternSvg('sao',[RED,YEL,BLUE],''))+
+  `<div class="in"><div class="bar"><div class="sbox">${ico('search',20)}<input class="inp" data-f="q" id="fq" type="search" placeholder="Tìm mẫu đèn, chất liệu, nguồn gốc" aria-label="Tìm mẫu đèn"></div><button class="btn btn-o fbtn" data-a="fp">${ico('filter',18)} Bộ lọc</button>
+  <div class="fpanel closed" id="fp"><div class="chips" role="group" aria-label="Kiểu dáng"><button class="chip" aria-pressed="true" data-a="kieu" data-v="">Tất cả</button>${KIEU.map(k=>`<button class="chip" aria-pressed="false" data-a="kieu" data-v="${k}">${k}</button>`).join('')}</div><label class="sr" for="fc">Chủ đề</label><select class="sel" id="fc" data-f="chude"><option value="">Mọi chủ đề</option>${[...new Set(LANTERNS.map(l=>l.chude))].map(c=>`<option>${c}</option>`).join('')}</select></div></div><div id="list" style="padding-bottom:64px">${S.listFn()}</div></div>`;
+};
+PTITLE.archive=()=>'Góc trưng bày';
+A.fp=()=>$('#fp').classList.toggle('closed');
+A.kieu=t=>{S.f.kieu=t.dataset.v;$$('[data-a="kieu"]').forEach(b=>b.setAttribute('aria-pressed',b===t));refreshList()};
+A.reset=()=>{S.f={};$$('[data-f]').forEach(i=>{i.value=''});$$('[data-a="kieu"]').forEach((b,i)=>b.setAttribute('aria-pressed',i===0));S.f={q:'',kieu:'',chude:'',cat:'',sort:'',stock:false};refreshList()};
+PAGES.lantern=r=>{
+  const l=lan(r.id);if(!l)return PAGES.nf();
+  const p=l.sp&&prod(l.sp),rel=LANTERNS.filter(x=>x.id!==l.id&&(x.kieu===l.kieu||x.chude===l.chude)).slice(0,4);
+  return `<div class="in"><div style="padding-top:20px">${crumb(['goc-trung-bay','Góc trưng bày'],[null,l.ten])}</div><div class="split"><div class="stick"><div class="plate" style="background:${l.bg}">${lanternSvg(...l.art,l.ten)}</div></div><div><div class="eyebrow mu">${l.kieu} · ${l.chude}</div><h1 class="t-h1" style="margin:8px 0 16px">${l.ten}</h1><p class="lead">${l.chuyen}</p>
+  <dl class="spec"><dt>Đặc điểm</dt><dd>${l.dacdiem}</dd><dt>Chất liệu</dt><dd>${l.chatlieu}</dd><dt>Kỹ thuật chế tác</dt><dd>${l.kythuat}</dd><dt>Nguồn gốc</dt><dd>${l.nguon}</dd></dl>
+  ${p?`<div class="box c-cream" style="margin-top:24px;display:grid;gap:10px"><div class="eyebrow mu">Có bán tại Quầy hàng</div><h2 class="t-h4">${p.ten}</h2><span class="price">${vnd(p.gia)}</span><div><a class="btn" href="#san-pham-${p.id}">Xem sản phẩm ${ico('arrow',18)}</a></div></div>`:''}
+  </div></div>${rel.length?`<div style="padding-bottom:64px"><h2 class="t-h2" style="margin-bottom:20px">Mẫu đèn liên quan</h2><div class="grid g4">${rel.map(lanCard).join('')}</div></div>`:''}</div>`;
+};
+PTITLE.lantern=r=>(lan(r.id)||{}).ten||'';
+/* ---------- SHOP ---------- */
+PAGES.shop=()=>{
+  S.f={q:'',cat:'',sort:'',stock:false};
+  S.listFn=()=>{const n=norm(S.f.q);let L=PRODUCTS.filter(p=>(!S.f.cat||p.cat===S.f.cat)&&(!S.f.stock||prod(p.id).tk>0)&&(!n||norm(p.ten+p.cl+p.ban+p.cat).includes(n)));
+    if(S.f.sort==='asc')L=[...L].sort((a,b)=>prod(a.id).gia-prod(b.id).gia);if(S.f.sort==='desc')L=[...L].sort((a,b)=>prod(b.id).gia-prod(a.id).gia);
+    return `<p class="hint" style="margin-bottom:14px" aria-live="polite">${L.length} sản phẩm</p>`+(L.length?`<div class="grid g4">${L.map(prodCard).join('')}</div>`:empty('tho','Chưa có sản phẩm phù hợp','Thử đổi danh mục hoặc bỏ bộ lọc.',`<button class="btn btn-o" data-a="reset">Xóa bộ lọc</button>`))};
+  return pageHead('var(--blue)','#fff','Quầy hàng','Chọn một chiếc đèn mang về','Đèn thủ công và đồ làm đèn từ các cơ sở sản xuất. Thanh toán bằng chuyển khoản ngân hàng.',lanternSvg('ca',[RED,YEL,CRM],''))+
+  `<div class="in"><div class="bar"><div class="sbox">${ico('search',20)}<input class="inp" data-f="q" type="search" placeholder="Tìm sản phẩm, chất liệu, cơ sở" aria-label="Tìm sản phẩm"></div><button class="btn btn-o fbtn" data-a="fp">${ico('filter',18)} Bộ lọc</button>
+  <div class="fpanel closed" id="fp"><div class="chips" role="group" aria-label="Danh mục"><button class="chip" aria-pressed="true" data-a="cat" data-v="">Tất cả</button>${PCAT.map(k=>`<button class="chip" aria-pressed="false" data-a="cat" data-v="${k}">${k}</button>`).join('')}</div><label class="sr" for="so">Sắp xếp</label><select class="sel" id="so" data-f="sort"><option value="">Mặc định</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option></select><label class="chk"><input type="checkbox" data-f="stock"> Chỉ hàng còn</label></div></div><div id="list" style="padding-bottom:64px">${S.listFn()}</div></div>`;
+};
+PTITLE.shop=()=>'Quầy hàng';
+A.cat=t=>{S.f.cat=t.dataset.v;$$('[data-a="cat"]').forEach(b=>b.setAttribute('aria-pressed',b===t));refreshList()};
+PAGES.product=r=>{
+  const p=prod(r.id);if(!p)return PAGES.nf();const l=p.le&&lan(p.le);
+  return `<div class="in"><div style="padding-top:20px">${crumb(['quay-hang','Quầy hàng'],[null,p.ten])}</div><div class="split"><div class="stick"><div class="plate" style="background:${p.bg}">${lanternSvg(...p.art,p.ten)}</div></div><div>
+  <div class="eyebrow mu">${p.cat}</div><h1 class="t-h1" style="margin:8px 0 12px">${p.ten}</h1><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span class="price" style="font-size:32px">${vnd(p.gia)}</span>${p.tk<=0?pill('Hết hàng','p-red'):p.tk<=8?pill('Còn '+p.tk+' sản phẩm','p-yel'):pill('Còn hàng','p-grn')}</div>
+  <p class="lead" style="margin-top:16px">${p.mt}</p>
+  <dl class="spec"><dt>Chất liệu</dt><dd>${p.cl}</dd><dt>Kích thước</dt><dd>${p.kt}</dd><dt>Người làm / đơn vị bán</dt><dd>${p.ban}, ${p.vung}</dd></dl>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center"><div class="qty" role="group" aria-label="Số lượng"><button data-a="pq" data-d="-1" aria-label="Giảm">−</button><output id="pq">1</output><button data-a="pq" data-d="1" aria-label="Tăng">+</button></div><button class="btn" data-a="add" data-id="${p.id}" data-q="pq" ${p.tk<=0?'disabled':''}>${ico('cart',18)} Thêm vào giỏ</button><a class="btn btn-o" href="#gio-hang">Xem giỏ hàng</a></div>
+  <p class="hint" style="margin-top:12px">Giỏ hàng lưu trên thiết bị này. Bạn chỉ cần đăng nhập khi thanh toán.</p>
+  ${l?`<div class="box c-cream" style="margin-top:28px;display:grid;gap:8px"><div class="eyebrow mu">Tìm hiểu thêm</div><h2 class="t-h4">Mẫu đèn: ${l.ten}</h2><p class="mu">${l.nguon}. Xem câu chuyện và kỹ thuật chế tác trong kho lưu trữ.</p><div><a class="btn btn-o sm" href="#den-${l.id}">Mở ở Góc trưng bày</a></div></div>`:''}
+  </div></div></div>`;
+};
+PTITLE.product=r=>(prod(r.id)||{}).ten||'';
+A.pq=t=>{const o=$('#pq');o.textContent=Math.min(20,Math.max(1,+o.textContent+ +t.dataset.d))};
+function addCart(id,q=1){const p=prod(id);if(!p||p.tk<=0){toast('Sản phẩm đã hết hàng','er');return}
+  const c=S.cart.find(x=>x.id===id);if(c){c.q=Math.min(p.tk,c.q+q);c.gia=p.gia}else S.cart.push({id,q:Math.min(p.tk,q),gia:p.gia});save();$('#hdi').innerHTML=hdr(cur());toast('Đã thêm vào giỏ hàng','ok')}
+A.add=t=>{const q=t.dataset.q?+$('#'+t.dataset.q).textContent:1;addCart(t.dataset.id,q)};
+/* ---------- CART ---------- */
+function cartIssues(){const o=[];S.cart.forEach(c=>{const p=prod(c.id);if(!p)return;if(p.tk<=0)o.push({id:c.id,t:'out'});else{if(p.gia!==c.gia)o.push({id:c.id,t:'price',old:c.gia,now:p.gia});if(c.q>p.tk)o.push({id:c.id,t:'qty',tk:p.tk})}});return o}
+const cartSub=()=>S.cart.reduce((a,c)=>{const p=prod(c.id);return a+(p&&p.tk>0?p.gia*c.q:0)},0);
+function sumBox(){const sub=cartSub();return `<div class="box"><h2 class="t-h4" style="margin-bottom:12px">Tóm tắt đơn hàng</h2><div class="copy"><span>Tạm tính</span><b>${vnd(sub)}</b></div><div class="copy"><span>Phí giao hàng</span><span class="mu">Chưa cấu hình, sẽ thông báo</span></div><div class="copy" style="border:0"><b>Tổng cộng</b><b class="price">${vnd(sub)}</b></div></div>`}
+PAGES.cart=()=>{
+  if(!S.cart.length)return `<div class="in" style="padding-block:40px">${crumb(['quay-hang','Quầy hàng'],[null,'Giỏ hàng'])}${empty('sao','Giỏ hàng đang trống','Chọn một chiếc đèn ở Quầy hàng, giỏ hàng sẽ được giữ lại trên thiết bị của bạn.',`<a class="btn" href="#quay-hang">Đi tới Quầy hàng</a>`)}</div>`;
+  const is=cartIssues(),out=is.some(i=>i.t==='out'),pr=is.filter(i=>i.t==='price');
+  return `<div class="in"><div style="padding-top:20px">${crumb(['quay-hang','Quầy hàng'],[null,'Giỏ hàng'])}</div><h1 class="t-h1">Giỏ hàng</h1><div class="lay2"><div>
+  ${pr.length?`<div class="note n-yel" role="alert" style="margin-bottom:14px"><div><b>Giá một số sản phẩm đã thay đổi.</b> Kiểm tra lại rồi xác nhận giá mới để tiếp tục.<br><button class="btn btn-y sm" style="margin-top:8px" data-a="okprice">Xác nhận giá mới</button></div></div>`:''}
+  ${out?`<div class="note n-red" role="alert" style="margin-bottom:14px"><div><b>Có sản phẩm đã hết hàng.</b> Hãy xóa sản phẩm đó khỏi giỏ để thanh toán.</div></div>`:''}
+  ${S.cart.map(c=>{const p=prod(c.id),is2=is.filter(i=>i.id===c.id);return `<div class="rowl"><a class="th2" href="#san-pham-${p.id}" style="background:${p.bg}">${lanternSvg(...p.art,p.ten)}</a><div style="min-width:0"><a href="#san-pham-${p.id}" style="text-decoration:none"><b>${p.ten}</b></a><div class="hint">${p.ban}</div>${is2.map(i=>i.t==='out'?pill('Hết hàng','p-red'):i.t==='price'?pill(`Giá ${vnd(i.old)} → ${vnd(i.now)}`,'p-yel'):pill('Chỉ còn '+i.tk,'p-yel')).join(' ')}<div style="margin-top:8px"><div class="qty" role="group" aria-label="Số lượng ${p.ten}"><button data-a="cq" data-id="${c.id}" data-d="-1" aria-label="Giảm">−</button><output>${c.q}</output><button data-a="cq" data-id="${c.id}" data-d="1" aria-label="Tăng">+</button></div></div></div><div style="text-align:right;display:grid;gap:6px;justify-items:end"><b class="price">${p.tk>0?vnd(p.gia*c.q):'—'}</b><button class="btn btn-o sm" data-a="crm" data-id="${c.id}">${ico('trash',16)} Xóa</button></div></div>`}).join('')}
+  </div><aside style="display:grid;gap:14px">${sumBox()}<a class="btn full ${is.length?'':''}" href="#thanh-toan" ${is.length?'aria-disabled="true" tabindex="-1"':''}>Tiến hành thanh toán</a>${S.user?'':`<p class="hint">Bạn sẽ đăng nhập bằng số điện thoại ở bước thanh toán. Giỏ hàng được giữ nguyên.</p>`}<a class="btn btn-o full" href="#quay-hang">Tiếp tục mua sắm</a></aside></div></div>`;
+};
+PTITLE.cart=()=>'Giỏ hàng';
+A.cq=t=>{const c=S.cart.find(x=>x.id===t.dataset.id),p=prod(c.id);c.q=Math.max(1,Math.min(p.tk||c.q,c.q+ +t.dataset.d));save();render()};
+A.crm=t=>{S.cart=S.cart.filter(x=>x.id!==t.dataset.id);save();render();toast('Đã xóa khỏi giỏ hàng')};
+A.okprice=()=>{S.cart.forEach(c=>{const p=prod(c.id);if(p&&p.tk>0){c.gia=p.gia;c.q=Math.min(c.q,p.tk)}});save();render();toast('Đã cập nhật giá mới','ok')};
+
+/* ===== Pages B: checkout, order ===== */
+const ST={cho:['Chờ thanh toán','p-yel'],xn:['Đã xác nhận thanh toán','p-grn'],chuan:['Đang chuẩn bị hàng','p-blue'],giao:['Đang giao','p-blue'],da:['Đã giao','p-grn'],huy:['Đã hủy','p-red']};
+const FLOW=['cho','xn','chuan','giao','da'];
+const myOrders=()=>S.orders.filter(o=>S.user&&o.uphone===S.user.phone);
+function tick(o){if(o.status==='cho'&&Date.now()-o.at>=CFG.holdHours*3600000){o.status='huy';o.reason='Quá '+CFG.holdHours+' giờ chưa ghi nhận thanh toán nên đơn tự động hủy.';save()}return o}
+const repaint=()=>{const r=cur();$('#hdi').innerHTML=hdr(r);const y=scrollY;$('#view').innerHTML=(PAGES[r.k]||PAGES.nf)(r);if(AFTER[r.k])AFTER[r.k](r);wirePhotos();startCd();window.scrollTo(0,y)};
+const phoneOk=v=>/^(0|\+84)\d{9}$/.test(String(v).replace(/[\s.]/g,''));
+function fld(id,label,val,{type='text',ph='',req=true,ac='',err='',attr=''}={}){return `<div class="fld"><label for="${id}">${label}${req?'':' <span class="hint">(không bắt buộc)</span>'}</label>${type==='area'?`<textarea class="inp ${err?'bad':''}" id="${id}" data-co="${id.replace('co_','')}" ${ac?`autocomplete="${ac}"`:''} placeholder="${ph}" aria-invalid="${!!err}">${esc(val)}</textarea>`:`<input class="inp ${err?'bad':''}" id="${id}" data-co="${id.replace('co_','')}" type="${type}" value="${esc(val)}" placeholder="${ph}" ${ac?`autocomplete="${ac}"`:''} ${attr} aria-invalid="${!!err}">`}${err?`<span class="err" role="alert">${err}</span>`:''}</div>`}
+PAGES.checkout=()=>{
+  if(!S.cart.length)return `<div class="in" style="padding-block:40px">${empty('sao','Chưa có gì để thanh toán','Giỏ hàng đang trống. Hãy chọn sản phẩm ở Quầy hàng.',`<a class="btn" href="#quay-hang">Đi tới Quầy hàng</a>`)}</div>`;
+  const is=cartIssues();
+  if(is.length)return `<div class="in" style="padding-block:40px"><div class="note n-yel" role="alert" style="max-width:640px;margin-inline:auto"><div><b>Giỏ hàng cần kiểm tra lại trước khi thanh toán.</b> Giá hoặc tồn kho một số sản phẩm đã thay đổi.<br><a class="btn btn-y sm" style="margin-top:8px" href="#gio-hang">Quay lại giỏ hàng</a></div></div></div>`;
+  const u=S.user,f=S.co.form;
+  if(f.ten===undefined){f.ten=u.name||'';f.phone=u.addr&&u.addr.phone||u.phone;f.email=u.email||'';f.dc=u.addr&&u.addr.dc||''}
+  const er=S.co.err||{},st=S.co.step;
+  const stp=['Thông tin nhận hàng','Thanh toán','Xác nhận'].map((t,i)=>`<div class="stp ${st===i+1?'on':''} ${st>i+1?'done':''}"><b>${st>i+1?'✓':i+1}</b>${t}</div>`).join('');
+  let body;
+  if(st===1)body=`<h2 class="t-h3" style="margin-bottom:16px">Thông tin nhận hàng</h2>${fld('co_ten','Họ tên người nhận',f.ten,{ac:'name',err:er.ten})}${fld('co_phone','Số điện thoại người nhận',f.phone,{type:'tel',ac:'tel',err:er.phone,ph:'09xx xxx xxx'})}${fld('co_email','Email',f.email,{type:'email',req:false,ac:'email'})}${fld('co_dc','Địa chỉ giao hàng',f.dc,{type:'area',ac:'street-address',err:er.dc,ph:'Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành'})}<label class="chk" style="margin-bottom:20px"><input type="checkbox" id="co_save" ${S.co.save?'checked':''}> Lưu thông tin này vào tài khoản</label><div><button class="btn" data-a="conext">Tiếp tục ${ico('arrow',18)}</button></div>`;
+  else if(st===2)body=`<h2 class="t-h3" style="margin-bottom:16px">Phương thức thanh toán</h2><label class="box" style="display:flex;gap:14px;align-items:start;cursor:pointer;border-color:var(--blue)"><input type="radio" checked name="pm" style="margin-top:5px;accent-color:var(--red)"><span><b>Chuyển khoản ngân hàng (Banking)</b><br><span class="mu">Sau khi xác nhận đặt hàng, bạn nhận thông tin tài khoản và nội dung chuyển khoản. Hệ thống đối soát giao dịch, đơn chuyển sang “Đã xác nhận thanh toán” khi nhận đủ và khớp thông tin.</span></span></label><p class="hint" style="margin-top:10px">Hiện chỉ hỗ trợ phương thức này.</p><div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><button class="btn btn-o" data-a="coback">Quay lại</button><button class="btn" data-a="conext">Tiếp tục ${ico('arrow',18)}</button></div>`;
+  else body=`<h2 class="t-h3" style="margin-bottom:16px">Xác nhận đặt hàng</h2><div class="box c-cream" style="display:grid;gap:4px"><b>${esc(f.ten)}</b><span>${esc(f.phone)}${f.email?' · '+esc(f.email):''}</span><span class="mu">${esc(f.dc)}</span><div><button class="btn btn-o sm" style="margin-top:8px" data-a="costep" data-s="1">Sửa</button></div></div><div class="box" style="margin-top:14px"><b>Thanh toán:</b> Chuyển khoản ngân hàng <button class="btn btn-o sm" style="margin-left:8px" data-a="costep" data-s="2">Sửa</button></div><div class="note n-blue" style="margin-top:14px"><div>Đơn hàng sẽ ở trạng thái <b>Chờ thanh toán</b> trong ${CFG.holdHours} giờ. Quá hạn mà chưa ghi nhận thanh toán, đơn tự động hủy.</div></div><div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><button class="btn btn-o" data-a="coback">Quay lại</button><button class="btn" data-a="coplace">Xác nhận đặt hàng</button></div>`;
+  const items=S.cart.map(c=>{const p=prod(c.id);return `<div class="copy"><span>${p.ten} × ${c.q}</span><b>${vnd(p.gia*c.q)}</b></div>`}).join('');
+  return `<div class="in"><div style="padding-top:20px">${crumb(['gio-hang','Giỏ hàng'],[null,'Thanh toán'])}</div><h1 class="t-h1" style="margin-bottom:20px">Thanh toán</h1><div class="steps" aria-label="Các bước">${stp}</div><div class="lay2"><div class="box">${body}</div><aside><div class="box"><h2 class="t-h4" style="margin-bottom:8px">Đơn hàng</h2>${items}<div class="copy"><span>Phí giao hàng</span><span class="mu">Chưa cấu hình</span></div><div class="copy" style="border:0"><b>Tổng cộng</b><b class="price">${vnd(cartSub())}</b></div></div></aside></div></div>`;
+};
+PTITLE.checkout=()=>'Thanh toán';
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.co;if(k){S.co.form[k]=e.target.value;if(S.co.err)delete S.co.err[k]}if(e.target.id==='co_save')S.co.save=e.target.checked});
+document.addEventListener('change',e=>{if(e.target.id==='co_save'){S.co.save=e.target.checked;save()}});
+A.conext=()=>{
+  const f=S.co.form;
+  if(S.co.step===1){const er={};if(!String(f.ten||'').trim())er.ten='Nhập họ tên người nhận.';if(!phoneOk(f.phone))er.phone='Nhập số điện thoại hợp lệ, ví dụ 0912345678.';if(!String(f.dc||'').trim())er.dc='Nhập địa chỉ giao hàng.';S.co.err=er;if(Object.keys(er).length){repaint();const b=$('.inp.bad');b&&b.focus();return}}
+  S.co.step=Math.min(3,S.co.step+1);S.co.err=null;save();repaint()};
+A.coback=()=>{S.co.step=Math.max(1,S.co.step-1);save();repaint()};
+A.costep=t=>{S.co.step=+t.dataset.s;save();repaint()};
+A.coplace=()=>{
+  if(cartIssues().length){go('gio-hang');return}
+  const f=S.co.form,no=1001+S.orders.length;
+  const o={id:String(no),uphone:S.user.phone,at:Date.now(),items:S.cart.map(c=>{const p=prod(c.id);return{id:p.id,ten:p.ten,gia:p.gia,q:c.q}}),total:cartSub(),ship:{ten:f.ten.trim(),phone:f.phone,email:f.email,dc:f.dc.trim()},status:'cho',mismatch:false};
+  S.orders.unshift(o);
+  if(S.co.save){S.user.name=S.user.name||f.ten.trim();S.user.email=S.user.email||f.email;S.user.addr={ten:f.ten.trim(),phone:f.phone,dc:f.dc.trim()}}
+  S.cart=[];S.co={step:1,form:{},save:S.co.save};save();go('don-'+no);toast('Đã tạo đơn hàng. Hãy chuyển khoản để hoàn tất.','ok')};
+/* ---------- ORDER ---------- */
+PAGES.order=r=>{
+  const o=S.orders.find(x=>x.id===r.id&&S.user&&x.uphone===S.user.phone);if(!o)return PAGES.nf();tick(o);
+  const [lab,cls]=ST[o.status],tc='PTD'+o.id,left=Math.max(0,o.at+CFG.holdHours*3600000-Date.now());
+  const h=Math.floor(left/3600000),m=Math.floor(left%3600000/60000);
+  const tl=o.status==='huy'?`<ol class="tl"><li class="done"><i></i>Đặt hàng · ${dmy(o.at)}</li><li class="bad now"><i></i>Đã hủy<br><span class="mu" style="font-weight:400">${esc(o.reason||'Đơn đã bị hủy.')}</span></li></ol>`:`<ol class="tl">${FLOW.map((s,i)=>{const k=FLOW.indexOf(o.status);return `<li class="${i<k?'done':i===k?'now':''}"><i></i>${ST[s][0]}</li>`}).join('')}</ol>`;
+  const pay=o.status==='cho'?`<div class="box" style="border-color:var(--blue)"><h2 class="t-h4" style="margin-bottom:6px">Chuyển khoản để hoàn tất</h2><p class="mu" style="margin-bottom:10px">Chuyển đúng số tiền và nhập đúng nội dung để hệ thống đối soát.</p>
+  ${[['Ngân hàng',CFG.bank.ten],['Chủ tài khoản',CFG.bank.chu],['Số tài khoản',CFG.bank.stk],['Số tiền',String(o.total)],['Nội dung chuyển khoản',tc]].map(([k,v])=>`<div class="copy"><span class="mu">${k}</span><span style="display:flex;gap:8px;align-items:center"><span class="v">${k==='Số tiền'?vnd(v):v}</span><button class="ib" style="width:36px;height:36px" data-a="copy" data-v="${v}" aria-label="Sao chép ${k}">${ico('copy',18)}</button></span></div>`).join('')}
+  <div class="note n-yel" style="margin-top:14px"><div>Còn <b>${h} giờ ${m} phút</b> để thanh toán. Quá hạn, đơn tự động hủy.</div></div>
+  ${o.mismatch?`<div class="note n-red" role="alert" style="margin-top:10px"><div><b>Chưa xác nhận thanh toán.</b> Có giao dịch nhưng chưa khớp thông tin đơn. Kiểm tra lại số tiền và nội dung chuyển khoản “${tc}”, hoặc chuyển khoản lại đúng thông tin.</div></div>`:o.checked?`<div class="note n-red" role="alert" style="margin-top:10px"><div><b>Chưa nhận được thanh toán.</b> Nếu bạn đã chuyển khoản, đợi vài phút rồi kiểm tra lại. Nếu chưa, hãy chuyển theo thông tin trên.</div></div>`:''}
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center"><button class="btn" data-a="recheck" data-id="${o.id}">Kiểm tra thanh toán</button><span class="hint"><span class="spin" aria-hidden="true"></span> Hệ thống đối soát giao dịch tự động (mô phỏng)</span></div></div>`:'';
+  const ok=o.status==='xn'||o.status==='chuan'||o.status==='giao'||o.status==='da';
+  return `<div class="in"><div style="padding-top:20px">${crumb(['tai-khoan-don-hang','Đơn hàng của tôi'],[null,'Đơn #'+o.id])}</div><div class="sec-h"><div><div class="eyebrow mu">Đặt ngày ${dmy(o.at)}</div><h1 class="t-h1">Đơn hàng #${o.id}</h1></div>${pill(lab,cls)}</div>
+  <div class="lay2"><div style="display:grid;gap:18px">${ok?`<div class="note n-grn"><div><b>Đã ghi nhận thanh toán.</b> Cảm ơn bạn đã mua sắm tại Phố Tùng Dinh.</div></div>`:''}${pay}
+  <div class="box"><h2 class="t-h4" style="margin-bottom:8px">Sản phẩm</h2>${o.items.map(i=>`<div class="copy"><span>${esc(i.ten)} × ${i.q}</span><b>${vnd(i.gia*i.q)}</b></div>`).join('')}<div class="copy"><span>Phí giao hàng</span><span class="mu">Chưa cấu hình</span></div><div class="copy" style="border:0"><b>Tổng cộng</b><b class="price">${vnd(o.total)}</b></div></div></div>
+  <aside style="display:grid;gap:18px"><div class="box"><h2 class="t-h4" style="margin-bottom:12px">Trạng thái</h2>${tl}${o.status==='giao'?`<p class="hint">Đơn vị vận chuyển: ${CFG.ship.carrier||'chưa cấu hình'}.</p>`:''}</div><div class="box c-cream"><h2 class="t-h4" style="margin-bottom:6px">Giao tới</h2><b>${esc(o.ship.ten)}</b><br>${esc(o.ship.phone)}<br><span class="mu">${esc(o.ship.dc)}</span></div><a class="btn btn-o" href="#tai-khoan-don-hang">Tất cả đơn hàng</a></aside></div></div>`;
+};
+PTITLE.order=r=>'Đơn #'+r.id;
+A.recheck=t=>{const o=S.orders.find(x=>x.id===t.dataset.id);tick(o);o.checked=true;
+  if(o.status==='cho'){if(S.bank==='ok'){o.status='xn';o.mismatch=false;toast('Đã xác nhận thanh toán','ok')}else if(S.bank==='mismatch'){o.mismatch=true;toast('Giao dịch chưa khớp thông tin đơn','er')}else{o.mismatch=false;toast('Chưa nhận được thanh toán','er')}}save();repaint()};
+
+/* ===== Pages C: Bảng tin khu phố (3 tab), tác phẩm, bình chọn, bài viết ===== */
+const defYear=()=>activeSeason()||lastKq()||'2026';
+const TABS=[['tac-pham','Tác phẩm'],['ket-qua','Kết quả'],['tin-tuc','Tin tức']];
+const PHASE_NOTE={
+  sap:'Chưa mở bình chọn. Thông tin và thời gian dự kiến sẽ được Ban tổ chức cập nhật.',
+  dang:'Đang bình chọn. Trang chỉ hiển thị số lượt bình chọn của từng tác phẩm, chưa có thứ hạng.',
+  vua:'Bình chọn đã kết thúc. Ban tổ chức đang tổng kết.',
+  kq:'Chiến dịch đã có kết quả chính thức.'
+};
+const prizeFor=(y,v)=>{const g=SEASONS[y].ms.filter(m=>m.at<=v).pop();return g||null};
+PAGES.board=r=>{
+  const y=r.h==='bang-tin'?defYear():r.y,tab=r.h==='bang-tin'?'tac-pham':r.tab,Sx=SEASONS[y],ph=phaseOf(y);
+  if(!Sx)return PAGES.nf();
+  const yrs=['2027','2026'];
+  const head=`<section class="eh"><div class="in" style="display:block"><div class="lab" style="color:var(--yel);margin-bottom:14px">Bảng tin khu phố</div><h1 class="xl2 lc" style="margin:0 0 22px">trung thu ${y}</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span class="eyebrow">Mùa:</span>${yrs.map(k=>`<a class="chip" style="text-decoration:none;display:inline-flex;align-items:center;border-color:var(--yel);${k===y?'background:var(--yel);color:#172A50':'color:var(--fg)'}" href="#bang-tin-${k}-${tab}" ${k===y?'aria-current="true"':''}>Trung thu ${k}</a>`).join('')}<label class="sr" for="arch">Lưu trữ các năm trước</label><select class="sel" id="arch" data-a="arch" style="border-color:var(--yel);background:transparent;color:var(--fg)"><option value="">Lưu trữ</option><option value="2025" ${y==='2025'?'selected':''}>Trung thu 2025</option></select></div>
+  <p class="lead">${Sx.intro}</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center">${pill(PHASES[ph][0],PHASES[ph][1])}<span class="mu" style="font-size:14px">${Sx.period}</span><a href="${CFG.fanpage}" target="_blank" rel="noopener" style="font-weight:700;font-size:14px;display:inline-flex;gap:6px;align-items:center">Đọc thể lệ đầy đủ tại Fanpage ${ico('ext',16)}</a></div>${ph==='sap'?`<div style="margin-top:22px"><div class="lab" style="color:var(--yel);margin-bottom:8px">${CFG.event.name} còn</div>${cdHTML()}</div>`:''}</div><div class="deco">${lanternSvg('vuong',[RED,CRM,BLUE],'')}</div></section>
+  <div class="in"><div class="tabs big" role="tablist" aria-label="Nội dung mùa Trung thu ${y}" style="margin-top:24px">${TABS.map(([k,t])=>`<a class="tab" role="tab" style="text-decoration:none" href="#bang-tin-${y}-${k}" aria-selected="${k===tab}">${t}</a>`).join('')}</div><div style="padding-block:28px 64px">`;
+  let body='';
+  if(tab==='tac-pham'){
+    S.f={q:'',loai:'',sort:'new'};
+    S.listFn=()=>{const n=norm(S.f.q);let L=ARTWORKS.filter(a=>a.s===y&&(!S.f.loai||a.loai===S.f.loai)&&(!n||norm(a.ten+a.tg+a.mota).includes(n)));
+      L=[...L].sort(S.f.sort==='az'?(a,b)=>a.ten.localeCompare(b.ten,'vi'):(a,b)=>b.ngay.localeCompare(a.ngay));
+      return L.length?`<div class="masonry">${L.map(artCard).join('')}</div>`:empty('vuong',ARTWORKS.some(a=>a.s===y)?'Không có tác phẩm phù hợp':'Chưa có tác phẩm','Ban tổ chức đăng tác phẩm lên đây sau khi duyệt. Website không nhận tác phẩm trực tiếp.',ARTWORKS.some(a=>a.s===y)?`<button class="btn btn-o" data-a="reset2">Xóa bộ lọc</button>`:`<a class="btn btn-o" href="#bang-tin-${y}-tin-tuc">Xem tin tức của mùa</a>`)};
+    const has=ARTWORKS.some(a=>a.s===y);
+    body=`<div class="note ${ph==='dang'?'n-yel':'n-blue'}" style="margin-bottom:20px"><div>${PHASE_NOTE[ph]}</div></div>${Sx.ms.length?msBox(y):''}${has?`<div class="bar" style="padding-top:20px"><div class="sbox">${ico('search',20)}<input class="inp" data-f="q" type="search" placeholder="Tìm tên tác phẩm hoặc tác giả" aria-label="Tìm tác phẩm"></div><button class="btn btn-o fbtn" data-a="fp">${ico('filter',18)} Bộ lọc</button><div class="fpanel closed" id="fp"><div class="chips" role="group" aria-label="Loại tác phẩm"><button class="chip" aria-pressed="true" data-a="loai" data-v="">Tất cả</button>${ARTCATS.map(k=>`<button class="chip" aria-pressed="false" data-a="loai" data-v="${k}">${k}</button>`).join('')}</div><label class="sr" for="so2">Sắp xếp</label><select class="sel" id="so2" data-f="sort"><option value="new">Mới đăng</option><option value="az">Tên A đến Z</option></select></div></div>`:''}<div id="list">${S.listFn()}</div>`;
+  }else if(tab==='ket-qua'){
+    if(ph==='kq'){
+      const rk=rankOf(y);
+      body=`<div class="note n-grn" style="margin-bottom:20px"><div>${PHASE_NOTE.kq} Phần thưởng được trao theo mốc mà từng tác phẩm đạt được, theo thể lệ của Ban tổ chức.</div></div><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Hạng</th><th>Tác phẩm</th><th>Tác giả</th><th>Số phiếu cuối</th><th>Phần thưởng</th></tr></thead><tbody>${rk.map(({a,v},i)=>{const g=prizeFor(y,v);return `<tr><td><span class="rank ${i===0?'r1':''}">${i+1}</span></td><td><a href="#tac-pham-${a.id}"><b>${a.ten}</b></a></td><td>${a.tg}</td><td><b>${v.toLocaleString('vi-VN')}</b></td><td>${g?`${g.tx}${g.ok?'':' <span class="hint">(mốc chờ xác nhận)</span>'}`:'<span class="mu">Chưa đạt mốc</span>'}</td></tr>`}).join('')}</tbody></table></div>`;
+    }else if(ph==='vua'){
+      body=`<div class="empty">${lanternSvg('kit',[RED,YEL,BLUE],'Đang tổng kết')}<h2 class="t-h3">Đang tổng kết</h2><p class="mu" style="max-width:48ch">Bình chọn đã kết thúc. Bảng xếp hạng và kết quả chính thức sẽ hiện ở đây sau khi Ban tổ chức công bố.</p></div>`;
+    }else if(ph==='dang'){
+      body=`<div class="empty">${lanternSvg('sao',[RED,YEL,BLUE],'Chưa công bố')}<h2 class="t-h3">Bảng xếp hạng chưa công bố</h2><p class="mu" style="max-width:48ch">Trong thời gian bình chọn, website chỉ hiển thị số lượt bình chọn của từng tác phẩm. Thứ hạng chỉ được công bố sau khi kết thúc.</p><a class="btn" href="#bang-tin-${y}-tac-pham">Xem các tác phẩm</a></div>`;
+    }else{
+      body=`<div class="empty">${lanternSvg('tron',[BLUE,YEL,RED],'Sắp diễn ra')}<h2 class="t-h3">Chiến dịch chưa bắt đầu</h2><p class="mu" style="max-width:48ch">${Sx.period}. Kết quả sẽ có sau khi bình chọn kết thúc.</p></div>`;
+    }
+  }else{
+    const L=NEWS.filter(n=>n.s===y).sort((a,b)=>b.ngay.localeCompare(a.ngay));
+    body=L.length?L.map(newsRow).join(''):empty('sen','Chưa có bài viết','Tin tức và thông báo của mùa này sẽ được đăng ở đây.');
+  }
+  return head+body+`</div></div>`;
+};
+PTITLE.board=()=>'Bảng tin khu phố';
+A.loai=t=>{S.f.loai=t.dataset.v;$$('[data-a="loai"]').forEach(b=>b.setAttribute('aria-pressed',b===t));refreshList()};
+A.reset2=()=>{S.f={q:'',loai:'',sort:'new'};$$('[data-f]').forEach(i=>{if(i.type!=='checkbox')i.value=i.tagName==='SELECT'?'new':''});$$('[data-a="loai"]').forEach((b,i)=>b.setAttribute('aria-pressed',i===0));refreshList()};
+document.addEventListener('change',e=>{if(e.target.id==='arch'&&e.target.value)go('bang-tin-'+e.target.value+'-ket-qua')});
+function msBox(y,a){
+  const ms=SEASONS[y].ms;
+  return `<div class="box c-cream" style="margin-bottom:8px"><div class="eyebrow mu" style="margin-bottom:8px">Phần thưởng theo mốc bình chọn, trao cho tác giả của tác phẩm đạt mốc</div><div style="display:grid;gap:8px">${ms.map(m=>{const got=a&&tally(a)>=m.at;return `<div style="display:flex;gap:12px;align-items:start"><span class="pill ${got?'p-grn':'p-yel'}" style="flex:none;min-width:76px;justify-content:center">${got?'✓ ':''}${m.at} lượt</span><span>${m.tx}${m.ok?'':' <span class="hint">(mốc đề xuất, chờ Ban tổ chức xác nhận)</span>'}</span></div>`}).join('')}</div><p class="hint" style="margin-top:8px">Các mốc không mặc định cộng dồn. Phần thưởng do Ban tổ chức thiết lập theo từng chiến dịch.</p></div>`;
+}
+/* ---------- bình chọn ---------- */
+function afterChange(){repaint()}
+A.vote=t=>{
+  const a=art(t.dataset.id);if(!S.user){S.after='tac-pham-'+a.id;go('dang-nhap');return}
+  if(phaseOf(a.s)!=='dang'){toast('Bình chọn hiện không mở','er');return}
+  const v=uv(a.s);if(v.set.includes(a.id))return;v.set.push(a.id);save();afterChange();toast(`Đã bình chọn cho “${a.ten}”`,'ok')};
+A.cancel=t=>{
+  const a=art(t.dataset.id),v=uv(a.s);if(v.used>=CFG.maxChanges)return;
+  confirmM({title:'Hủy bình chọn?',body:`Bạn sắp hủy phiếu cho “${a.ten}”. Thao tác này tính 1 trong ${CFG.maxChanges} lần hủy hoặc đổi của bạn trong Trung thu ${a.s}. Sau khi hủy, bạn còn ${CFG.maxChanges-v.used-1} lần.`,ok:'Hủy bình chọn',fn:()=>{v.set=v.set.filter(x=>x!==a.id);v.used++;save();afterChange();toast('Đã hủy bình chọn. Còn '+(CFG.maxChanges-v.used)+' lần thay đổi.')}})};
+A.swap=t=>{
+  const a=art(t.dataset.id),v=uv(a.s);if(v.used>=CFG.maxChanges)return;
+  const opts=ARTWORKS.filter(x=>x.s===a.s&&x.id!==a.id&&!v.set.includes(x.id));
+  window.__swp=a.id;
+  openModal(`<h3>Đổi phiếu sang tác phẩm khác</h3><p class="mu" style="margin-bottom:14px">Phiếu hiện tại: <b>${a.ten}</b>. Chọn tác phẩm đích để chuyển phiếu. Thao tác tính 1 trong ${CFG.maxChanges} lần, bạn còn ${CFG.maxChanges-v.used} lần.</p>${opts.length?`<div class="fld"><label for="swt">Tác phẩm đích</label><select class="inp" id="swt">${opts.map(x=>`<option value="${x.id}">${x.ten} · ${x.tg}</option>`).join('')}</select></div><div class="acts"><button class="btn btn-o" data-a="close">Quay lại</button><button class="btn" data-a="swapok">Chuyển phiếu</button></div>`:`<p class="note n-yel">Bạn đã bình chọn cho mọi tác phẩm còn lại nên không có tác phẩm đích.</p><div class="acts"><button class="btn btn-o" data-a="close">Đóng</button></div>`}`)};
+A.swapok=()=>{
+  const a=art(window.__swp),to=art($('#swt').value),v=uv(a.s);
+  v.set=v.set.filter(x=>x!==a.id);v.set.push(to.id);v.used++;save();closeOv();afterChange();toast(`Đã chuyển phiếu sang “${to.ten}”. Còn ${CFG.maxChanges-v.used} lần.`,'ok')};
+/* ---------- chi tiết tác phẩm ---------- */
+PAGES.artwork=r=>{
+  const a=art(r.id);if(!a)return PAGES.nf();
+  const y=a.s,ph=phaseOf(y),v=S.user?uv(y):null,voted=!!(v&&v.set.includes(a.id)),left=v?CFG.maxChanges-v.used:CFG.maxChanges,tot=tally(a),nm=nextMs(a);
+  let panel='';
+  if(ph==='dang'){
+    const num=`<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span style="font:800 56px/1 var(--f-d)">${tot.toLocaleString('vi-VN')}</span><span class="mu">lượt bình chọn hiện tại</span></div>`;
+    const mn=nm?`<p>Còn <b>${nm.left}</b> lượt để đạt mốc ${nm.n.at}${nm.n.ok?'':' <span class="hint">(mốc dự kiến)</span>'}.</p><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="${nm.n.at}" aria-valuenow="${tot}"><i style="width:${Math.min(100,tot/nm.n.at*100)}%"></i></div>`:`<p class="mu">Tác phẩm đã đạt mốc cao nhất đang thiết lập.</p>`;
+    let act;
+    if(!S.user)act=`<button class="btn btn-y full" data-a="vote" data-id="${a.id}">${ico('star',18)} Đăng nhập để bình chọn</button><p class="hint">Bạn xem tự do, chỉ cần đăng nhập bằng số điện thoại khi bình chọn.</p>`;
+    else if(!voted)act=`<button class="btn btn-y full" data-a="vote" data-id="${a.id}">${ico('star',18)} Bình chọn cho tác phẩm này</button>${left<=0?`<div class="note n-yel"><div>Bạn đã hết lượt thay đổi nên không thể hủy hoặc đổi phiếu đã có. Bạn vẫn bình chọn được tác phẩm mới.</div></div>`:''}`;
+    else act=`<div class="note n-grn"><div>${ico('check',18)}</div><div><b>Bạn đã bình chọn cho tác phẩm này.</b></div></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-o" data-a="swap" data-id="${a.id}" ${left<=0?'disabled':''}>${ico('swap',18)} Đổi phiếu</button><button class="btn btn-o" data-a="cancel" data-id="${a.id}" ${left<=0?'disabled':''}>Hủy bình chọn</button></div>${left<=0?`<div class="note n-yel"><div><b>Đã hết lượt thay đổi.</b> Bạn không thể hủy hoặc đổi phiếu này, nhưng vẫn bình chọn được tác phẩm mới.</div></div>`:''}`;
+    panel=`<div class="box" style="border-color:var(--navy);display:grid;gap:14px">${num}${mn}<div class="eyebrow mu">Không hiển thị thứ hạng trong thời gian bình chọn</div>${act}${S.user?`<p class="hint">Số lần hủy hoặc đổi còn lại trong Trung thu ${y}: <b>${left}/${CFG.maxChanges}</b></p>`:''}</div>`;
+  }else if(ph==='sap'){
+    panel=`<div class="box" style="display:grid;gap:10px"><h2 class="t-h4">Chưa mở bình chọn</h2><p class="mu">${SEASONS[y].period}</p><button class="btn" disabled>Bình chọn chưa mở</button></div>`;
+  }else if(ph==='vua'){
+    panel=`<div class="box" style="display:grid;gap:12px"><div style="font:800 48px/1 var(--f-d)">${tot.toLocaleString('vi-VN')}</div><span class="mu">lượt bình chọn cuối cùng</span><div class="note n-yel"><div><b>Bình chọn đã kết thúc.</b> Đang tổng kết, bảng xếp hạng sẽ có sau khi công bố kết quả.</div></div>${voted?`<span>${pill('Bạn đã bình chọn tác phẩm này','p-grn')}</span>`:''}<button class="btn" disabled>Đã khóa bình chọn</button></div>`;
+  }else{
+    const rk=rankOf(y),pos=rk.findIndex(x=>x.a.id===a.id)+1,g=prizeFor(y,tot);
+    panel=`<div class="box" style="border-color:var(--navy);display:grid;gap:12px"><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><span class="rank r1" style="width:64px;height:64px;font-size:32px">${pos}</span><div><div class="eyebrow mu">Thứ hạng chính thức</div><div style="font:800 32px/1.1 var(--f-d)">${tot.toLocaleString('vi-VN')} phiếu cuối</div></div></div><p>${g?`Phần thưởng: ${g.tx}.`:'Tác phẩm chưa đạt mốc thưởng.'}</p><button class="btn btn-o" disabled>Đã khóa bình chọn</button><a class="btn" href="#bang-tin-${y}-ket-qua">Xem bảng xếp hạng ${ico('arrow',18)}</a></div>`;
+  }
+  const sib=ARTWORKS.filter(x=>x.s===y),i=sib.findIndex(x=>x.id===a.id),pv=sib[(i+sib.length-1)%sib.length],nx=sib[(i+1)%sib.length];
+  return `<div class="in"><div style="padding-top:20px">${crumb(['bang-tin','Bảng tin khu phố'],['bang-tin-'+y+'-tac-pham','Trung thu '+y],[null,a.ten])}</div><div class="split"><div class="stick"><div class="plate" style="aspect-ratio:4/5;background:var(--cream)">${scene(a.i,a.ten)}</div></div><div style="display:grid;gap:20px;align-content:start"><div><div class="eyebrow mu">${a.loai} · đăng ${dmy(a.ngay)}</div><h1 class="t-h1" style="margin:8px 0 6px">${a.ten}</h1><p class="t-h4" style="font-family:var(--f-b);font-weight:400">Tác giả: <b>${a.tg}</b></p><div style="margin-top:10px">${pill(PHASES[ph][0],PHASES[ph][1])} ${pill('Trung thu '+y,'p-gry')}</div></div>${panel}
+  <dl class="spec" style="margin:0"><dt>Ý tưởng</dt><dd>${a.y}</dd><dt>Chất liệu, quá trình</dt><dd>${a.cl}</dd><dt>Câu chuyện</dt><dd>${a.chuyen}</dd></dl>${SEASONS[y].ms.length&&ph==='dang'?msBox(y,a):''}
+  <div class="note n-blue"><div>Tác phẩm được Ban tổ chức duyệt từ quy trình ngoài website. Thể lệ đầy đủ tại <a href="${CFG.fanpage}" target="_blank" rel="noopener" style="font-weight:700">Fanpage chính thức</a>.</div></div>
+  <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><a class="btn btn-o sm" href="#tac-pham-${pv.id}">← ${pv.ten}</a><a class="btn btn-o sm" href="#tac-pham-${nx.id}">${nx.ten} →</a></div></div></div></div>`;
+};
+PTITLE.artwork=r=>(art(r.id)||{}).ten||'';
+/* ---------- chi tiết bài viết ---------- */
+PAGES.news=r=>{
+  const n=NEWS.find(x=>x.id===r.id);if(!n)return PAGES.nf();
+  return `<div class="in" style="max-width:820px"><div style="padding-top:20px">${crumb(['bang-tin','Bảng tin khu phố'],['bang-tin-'+n.s+'-tin-tuc','Trung thu '+n.s],[null,'Bài viết'])}</div><article style="padding-block:12px 64px;display:grid;gap:18px"><div>${pill(n.loai,'p-blue')} <span class="hint">${dmy(n.ngay)} · Trung thu ${n.s}</span></div><h1 class="t-h1">${n.ten}</h1>${n.nd.map(p=>`<p class="lead">${p}</p>`).join('')}
+  ${n.link?`<div class="box c-cream" style="display:grid;gap:10px"><a class="btn" style="justify-self:start" href="${n.link[1]}" target="_blank" rel="noopener">${n.link[0]} ${ico('ext',18)}</a><span class="hint">${n.ext?'Đây là đường dẫn bên ngoài do Ban tổ chức đăng. Website Phố Tùng Dinh không nhận tác phẩm trực tiếp.':'Mở ở trang bên ngoài.'}</span></div>`:''}
+  ${n.needKq?`<a class="btn" style="justify-self:start" href="#bang-tin-${n.s}-ket-qua">Xem bảng xếp hạng ${ico('arrow',18)}</a>`:''}
+  <a class="btn btn-o" style="justify-self:start" href="#bang-tin-${n.s}-tin-tuc">← Tất cả tin của mùa</a></article></div>`;
+};
+PTITLE.news=r=>(NEWS.find(x=>x.id===r.id)||{}).ten||'';
+
+/* ===== Pages D: đăng nhập OTP (mô phỏng), tài khoản, trang chính sách, 404, bảng mô phỏng, khởi động ===== */
+const OTP_DEMO='123456';
+S.lg={step:'phone',phone:'',err:'',sent:0,exp:0};
+const mask=p=>p.slice(0,3)+' *** '+p.slice(-3);
+PAGES.login=()=>{
+  if(S.user)return '';
+  const g=S.lg,a=S.after||'';
+  const ctx=a.startsWith('thanh-toan')||a.startsWith('don-')?'Đăng nhập để tiếp tục thanh toán. Giỏ hàng của bạn được giữ nguyên.':a.startsWith('tac-pham-')?'Đăng nhập để bình chọn. Sau khi xác minh, bạn quay lại đúng tác phẩm vừa xem.':'';
+  const form=g.step==='phone'?
+  `<form data-sub="otpsend" novalidate><h1 class="t-h2" style="margin-bottom:8px">Đăng nhập hoặc đăng ký</h1><p class="mu" style="margin-bottom:18px">Chỉ cần số điện thoại và mã OTP gửi qua SMS. Chưa có tài khoản thì hệ thống tạo mới.</p>${ctx?`<div class="note n-yel" style="margin-bottom:14px"><div>${ctx}</div></div>`:''}<div class="fld"><label for="lg_phone">Số điện thoại</label><input class="inp ${g.err?'bad':''}" id="lg_phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" value="${esc(g.phone)}" aria-invalid="${!!g.err}">${g.err?`<span class="err" role="alert">${g.err}</span>`:''}</div><button class="btn full" type="submit">Gửi mã OTP</button></form>`:
+  `<form data-sub="otpverify" novalidate><h1 class="t-h2" style="margin-bottom:8px">Nhập mã OTP</h1><p class="mu" style="margin-bottom:18px">Mã 6 số được gửi tới ${mask(g.phone)}. Mã có hiệu lực 2 phút.</p><div class="fld"><label for="lg_otp">Mã OTP</label><input class="inp otp ${g.err?'bad':''}" id="lg_otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" aria-invalid="${!!g.err}">${g.err?`<span class="err" role="alert">${g.err}</span>`:''}</div><button class="btn full" type="submit">Xác nhận</button><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn btn-o sm" type="button" data-a="otpresend">Gửi lại mã</button><button class="btn btn-o sm" type="button" data-a="otpback">Đổi số điện thoại</button></div></form>`;
+  return `<div class="in" style="padding-block:40px 72px"><div class="lay2" style="grid-template-columns:1fr;max-width:980px;margin-inline:auto;gap:0"><div style="display:grid;border:2px solid var(--fg);border-radius:16px;overflow:hidden;background:var(--surface)" class="lgrid"><div class="lgl" style="background:var(--navy);color:#FFF2D9;padding:28px;display:grid;gap:14px;align-content:center;justify-items:start;position:relative;overflow:hidden"><div style="position:absolute;right:-50px;top:-50px;width:180px;height:180px;border-radius:50%;background:var(--yel)"></div><div style="width:84px;position:relative">${lanternSvg('sao',[RED,YEL,BLUE],'Đèn sao')}</div><h2 class="t-h3" style="position:relative">Một số điện thoại, mở cả khu phố</h2><p style="position:relative;opacity:.9">Mua đèn, theo dõi đơn hàng và bình chọn cho tác phẩm bạn thích.</p></div><div style="padding:28px">${form}<div class="note n-blue" style="margin-top:18px"><div><b>Mô phỏng:</b> prototype chưa gửi SMS thật. Mã OTP thử là <b>${OTP_DEMO}</b>.</div></div></div></div></div></div><style>.lgrid{grid-template-columns:1fr}@media(min-width:760px){.lgrid{grid-template-columns:5fr 6fr}}@media(max-width:759px){.lgl{padding:20px!important}}</style>`;
+};
+PTITLE.login=()=>'Đăng nhập';
+AFTER.login=()=>{if(S.user)go(S.after||'tai-khoan')};
+const repLogin=()=>{$('#view').innerHTML=PAGES.login();const f=$('#lg_phone,#lg_otp');f&&f.focus()};
+A.otpsend=()=>{const v=($('#lg_phone').value||'').replace(/[\s.]/g,'');S.lg.phone=v;if(!phoneOk(v)){S.lg.err='Nhập số điện thoại hợp lệ, ví dụ 0912345678.';repLogin();return}S.lg={step:'otp',phone:v,err:'',sent:Date.now(),exp:Date.now()+120000};repLogin();toast('Đã gửi mã OTP (mô phỏng)','ok')};
+A.otpverify=()=>{
+  const c=($('#lg_otp').value||'').trim();
+  if(Date.now()>S.lg.exp){S.lg.err='Mã đã hết hạn. Hãy gửi lại mã mới.';repLogin();return}
+  if(c!==OTP_DEMO){S.lg.err='Mã chưa đúng. Kiểm tra lại hoặc gửi lại mã.';repLogin();return}
+  const ac=store.get('accounts',{}),isNew=!ac[S.lg.phone];
+  S.user=ac[S.lg.phone]||{phone:S.lg.phone,name:'',email:'',addr:null};S.lg={step:'phone',phone:'',err:'',sent:0,exp:0};save();
+  const to=S.after||'tai-khoan';S.after=null;go(to);
+  toast(isNew?'Đã tạo tài khoản và đăng nhập':'Chào mừng bạn quay lại','ok');
+  if(to.startsWith('tac-pham-'))setTimeout(()=>toast('Bạn đã quay lại tác phẩm. Bấm Bình chọn để xác nhận.'),600)};
+A.otpresend=()=>{const w=30000-(Date.now()-S.lg.sent);if(w>0){toast('Vui lòng đợi '+Math.ceil(w/1000)+' giây để gửi lại mã','er');return}S.lg.sent=Date.now();S.lg.exp=Date.now()+120000;S.lg.err='';repLogin();toast('Đã gửi lại mã OTP (mô phỏng)','ok')};
+A.otpback=()=>{S.lg={step:'phone',phone:S.lg.phone,err:'',sent:0,exp:0};repLogin()};
+A.logout=()=>{S.user=null;save();go('trang-chu');toast('Đã đăng xuất')};
+document.addEventListener('submit',e=>{e.preventDefault();const f=A[e.target.dataset.sub];f&&f()});
+/* ---------- ACCOUNT ---------- */
+const ACC=[['thong-tin','Thông tin cá nhân'],['dia-chi','Thông tin nhận hàng'],['don-hang','Lịch sử đơn hàng'],['binh-chon','Lịch sử bình chọn']];
+PAGES.acc=r=>{
+  const u=S.user,sub=r.sub;let body='';
+  if(sub==='thong-tin')body=`<form data-sub="saveinfo" novalidate><h2 class="t-h3" style="margin-bottom:16px">Thông tin cá nhân</h2><div class="fld"><label for="acc_phone">Số điện thoại đăng nhập</label><input class="inp" id="acc_phone" value="${esc(u.phone)}" readonly aria-readonly="true"><span class="hint">Số điện thoại dùng để đăng nhập, không đổi được ở prototype.</span></div><div class="fld"><label for="acc_name">Họ tên</label><input class="inp" id="acc_name" value="${esc(u.name)}" autocomplete="name" placeholder="Bổ sung khi thanh toán hoặc nhập tại đây"></div><div class="fld"><label for="acc_email">Email <span class="hint">(không bắt buộc)</span></label><input class="inp" id="acc_email" type="email" value="${esc(u.email)}" autocomplete="email"><span class="err" id="acc_err" role="alert"></span></div><button class="btn" type="submit">Lưu thay đổi</button></form>`;
+  if(sub==='dia-chi'){const a=u.addr||{};body=`<form data-sub="saveaddr" novalidate><h2 class="t-h3" style="margin-bottom:16px">Thông tin nhận hàng</h2><p class="mu" style="margin-bottom:14px">Thông tin này được điền sẵn khi bạn thanh toán.</p><div class="fld"><label for="ad_ten">Họ tên người nhận</label><input class="inp" id="ad_ten" value="${esc(a.ten||'')}"></div><div class="fld"><label for="ad_phone">Số điện thoại người nhận</label><input class="inp" id="ad_phone" type="tel" value="${esc(a.phone||u.phone)}"></div><div class="fld"><label for="ad_dc">Địa chỉ giao hàng</label><textarea class="inp" id="ad_dc">${esc(a.dc||'')}</textarea><span class="err" id="ad_err" role="alert"></span></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Lưu địa chỉ</button>${u.addr?`<button class="btn btn-o" type="button" data-a="deladdr">Xóa địa chỉ</button>`:''}</div></form>`}
+  if(sub==='don-hang'){const L=myOrders().map(tick);body=`<h2 class="t-h3" style="margin-bottom:8px">Lịch sử đơn hàng</h2>`+(L.length?L.map(o=>`<a class="news" style="grid-template-columns:1fr auto;align-items:center" href="#don-${o.id}"><div style="display:grid;gap:4px"><b>Đơn #${o.id}</b><span class="hint">${dmy(o.at)} · ${o.items.reduce((a,i)=>a+i.q,0)} sản phẩm</span><span>${o.items.map(i=>esc(i.ten)).join(', ')}</span></div><div style="display:grid;gap:6px;justify-items:end"><b class="price">${vnd(o.total)}</b>${pill(ST[o.status][0],ST[o.status][1])}</div></a>`).join(''):empty('sao','Chưa có đơn hàng','Đơn hàng của bạn sẽ hiện ở đây sau khi đặt.',`<a class="btn" href="#quay-hang">Đi tới Quầy hàng</a>`))}
+  if(sub==='binh-chon'){
+    const yrs=Object.keys(SEASONS).filter(y=>uv(y).set.length||phaseOf(y)==='dang');
+    body=`<h2 class="t-h3" style="margin-bottom:8px">Lịch sử bình chọn</h2>`+(yrs.length?yrs.map(y=>{const v=uv(y),ph=phaseOf(y),left=CFG.maxChanges-v.used,live=ph==='dang';return `<div class="box" style="margin-top:16px"><div class="sec-h" style="margin-bottom:12px"><div><h3 class="t-h4">Trung thu ${y}</h3>${pill(PHASES[ph][0],PHASES[ph][1])}</div><div style="text-align:right"><div class="hint">Lượt hủy hoặc đổi còn lại</div><b class="price">${left}/${CFG.maxChanges}</b></div></div>${v.set.length?v.set.map(id=>{const a=art(id);return `<div class="rowl"><a class="th2" href="#tac-pham-${a.id}">${scene(a.i,a.ten)}</a><div style="min-width:0"><a href="#tac-pham-${a.id}" style="text-decoration:none"><b>${a.ten}</b></a><div class="hint">${a.tg} · ${tally(a).toLocaleString('vi-VN')} lượt</div></div><div style="display:flex;gap:8px;flex-wrap:wrap">${live?`<button class="btn btn-o sm" data-a="swap" data-id="${a.id}" ${left<=0?'disabled':''}>${ico('swap',16)} Đổi</button><button class="btn btn-o sm" data-a="cancel" data-id="${a.id}" ${left<=0?'disabled':''}>Hủy</button>`:pill('Đã khóa','p-gry')}</div></div>`}).join(''):`<p class="mu">Bạn chưa bình chọn tác phẩm nào trong mùa này.</p><a class="btn btn-o sm" style="margin-top:10px" href="#bang-tin-${y}-tac-pham">Xem tác phẩm</a>`}${live&&left<=0?`<div class="note n-yel" style="margin-top:12px"><div><b>Đã hết lượt thay đổi.</b> Bạn không thể hủy hoặc đổi phiếu đã có, nhưng vẫn bình chọn được tác phẩm mới.</div></div>`:''}</div>`}).join(''):empty('vuong','Chưa có bình chọn','Khi bạn bình chọn, lịch sử và số lượt thay đổi còn lại sẽ hiện ở đây.',`<a class="btn" href="#bang-tin">Tới Bảng tin khu phố</a>`));
+  }
+  return `<div class="in"><div style="padding-top:20px">${crumb([null,'Tài khoản'])}</div><div class="sec-h"><div><div class="eyebrow mu">Tài khoản</div><h1 class="t-h1">${esc(u.name||'Xin chào')}</h1><p class="mu">${esc(u.phone)}</p></div><button class="btn btn-o" data-a="logout">Đăng xuất</button></div><div class="acc-l"><nav class="acc-nav" aria-label="Mục tài khoản">${ACC.map(([k,t])=>`<a href="#tai-khoan-${k}" ${k===sub?'aria-current="true"':''}>${t}</a>`).join('')}</nav><div>${body}</div></div></div>`;
+};
+PTITLE.acc=()=>'Tài khoản';
+A.saveinfo=()=>{const m=$('#acc_email').value.trim();if(m&&!/^\S+@\S+\.\S+$/.test(m)){$('#acc_err').textContent='Email chưa đúng định dạng.';return}S.user.name=$('#acc_name').value.trim();S.user.email=m;save();repaint();toast('Đã lưu thông tin','ok')};
+A.saveaddr=()=>{const t=$('#ad_ten').value.trim(),p=$('#ad_phone').value.trim(),d=$('#ad_dc').value.trim();if(!t||!phoneOk(p)||!d){$('#ad_err').textContent='Nhập đủ họ tên, số điện thoại hợp lệ và địa chỉ.';return}S.user.addr={ten:t,phone:p,dc:d};S.co.form={};save();repaint();toast('Đã lưu địa chỉ nhận hàng','ok')};
+A.deladdr=()=>{S.user.addr=null;S.co.form={};save();repaint();toast('Đã xóa địa chỉ')};
+/* ---------- policy + 404 ---------- */
+PAGES.policy=r=>{const[t,ps]=POLICY[r.id];return `<div class="in" style="max-width:820px"><div style="padding-top:20px">${crumb([null,t])}</div><article style="padding-block:12px 64px;display:grid;gap:16px"><h1 class="t-h1">${t}</h1>${ps.map(p=>`<p class="lead">${p}</p>`).join('')}</article></div>`};
+PTITLE.policy=r=>POLICY[r.id][0];
+PAGES.nf=()=>`<div class="in" style="padding-block:56px 80px"><div class="empty"><div style="font:800 clamp(80px,22vw,180px)/1 var(--f-d);color:var(--red)">404</div>${lanternSvg('sao',[RED,YEL,BLUE],'Lạc đường')}<h1 class="t-h2">Phố này chưa có địa chỉ đó</h1><p class="mu" style="max-width:44ch">Trang bạn tìm không tồn tại hoặc đã được chuyển đi. Thử quay về cổng khu phố hoặc dùng ô tìm kiếm.</p><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn" href="#trang-chu">Về trang chủ</a><button class="btn btn-o" data-a="search">Tìm kiếm</button></div></div></div>`;
+PTITLE.nf=()=>'Không tìm thấy trang';
+/* ---------- bảng mô phỏng ---------- */
+function simBtn(){
+  const o=myOrders()[0];
+  const panel=S.sim?`<div class="simp" role="dialog" aria-label="Bảng mô phỏng"><h4>Bảng mô phỏng</h4><p class="hint">Chỉ có trong prototype, dùng để thử các trạng thái cần backend thật.</p>
+  <div class="fld" style="margin:0"><label for="sm_ph">Giai đoạn bình chọn Trung thu 2026</label><select class="inp" id="sm_ph" data-sim="phase" style="min-height:40px"><option value="sap" ${S.phase['2026']==='sap'?'selected':''}>Sắp diễn ra</option><option value="dang" ${S.phase['2026']==='dang'?'selected':''}>Đang bình chọn</option><option value="vua" ${S.phase['2026']==='vua'?'selected':''}>Vừa kết thúc (đang tổng kết)</option><option value="kq" ${S.phase['2026']==='kq'?'selected':''}>Đã có kết quả</option></select><span class="hint">Chọn “Đã có kết quả” để xem Trang chủ ngoài mùa.</span></div>
+  <div class="fld" style="margin:0"><label for="sm_bk">Kết quả đối soát chuyển khoản</label><select class="inp" id="sm_bk" data-sim="bank" style="min-height:40px"><option value="none" ${S.bank==='none'?'selected':''}>Chưa nhận được tiền</option><option value="ok" ${S.bank==='ok'?'selected':''}>Nhận đủ, khớp đơn</option><option value="mismatch" ${S.bank==='mismatch'?'selected':''}>Có giao dịch nhưng không khớp</option></select><span class="hint">Áp dụng khi bấm “Kiểm tra thanh toán” ở trang đơn hàng.</span></div>
+  <div class="fld" style="margin:0"><label for="sm_ev">Ngày sự kiện (đếm ngược)</label><select class="inp" id="sm_ev" data-sim="evt" style="min-height:40px"><option value="def" ${S.evt==='def'?'selected':''}>Ngày mẫu 15/09/2027</option><option value="soon" ${S.evt==='soon'?'selected':''}>Còn khoảng 3 ngày</option><option value="past" ${S.evt==='past'?'selected':''}>Đã qua</option></select></div>
+  <label class="chk"><input type="checkbox" data-sim="priceUp" ${S.priceUp?'checked':''}> Đèn ông sao tăng giá thêm 15.000 ₫</label><label class="chk"><input type="checkbox" data-sim="out" ${S.out?'checked':''}> Đèn cá chép hết hàng</label>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-o sm" data-a="simage" ${o&&o.status==='cho'?'':'disabled'}>Tua nhanh 24 giờ</button><button class="btn btn-o sm" data-a="simnext" ${o&&['xn','chuan','giao'].includes(o.status)?'':'disabled'}>Đơn: bước kế tiếp</button></div><p class="hint">Hai nút trên áp dụng cho đơn gần nhất của tài khoản đang đăng nhập. OTP thử: ${OTP_DEMO}.</p>
+  <button class="btn btn-o sm" data-a="simreset">Xóa toàn bộ dữ liệu thử</button></div>`:'';
+  return panel+`<button class="btn btn-y sm" data-a="sim" aria-expanded="${S.sim}" style="box-shadow:var(--shadow);border-color:#172A50">${ico('gear',16)} Mô phỏng</button>`;
+}
+function initSimPanel(){}
+const refreshSim=()=>{$('#simb').innerHTML=simBtn()};
+A.sim=()=>{S.sim=!S.sim;refreshSim()};
+A.simage=()=>{const o=myOrders()[0];if(o&&o.status==='cho'){o.at-=CFG.holdHours*3600000;tick(o);save();repaint();refreshSim();toast('Đã tua 24 giờ. Đơn quá hạn tự động hủy.')}};
+A.simnext=()=>{const o=myOrders()[0];if(!o)return;const k=FLOW.indexOf(o.status);if(k>=1&&k<FLOW.length-1){o.status=FLOW[k+1];save();repaint();refreshSim();toast('Đơn chuyển sang: '+ST[o.status][0])}};
+A.simreset=()=>confirmM({title:'Xóa dữ liệu thử?',body:'Giỏ hàng, tài khoản, đơn hàng và bình chọn trên thiết bị này sẽ bị xóa.',ok:'Xóa',fn:()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('ptd:')).forEach(k=>localStorage.removeItem(k))}catch(e){}
+  Object.assign(S,{cart:[],user:null,votes:{},orders:[],co:{step:1,form:{},save:true},bank:'none',priceUp:false,out:false,after:null});S.phase['2026']='dang';S.sim=false;go('trang-chu');render();toast('Đã xóa dữ liệu thử')}});
+document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.sim;if(!k)return;
+  if(k==='phase')S.phase['2026']=e.target.value;if(k==='bank')S.bank=e.target.value;if(k==='evt'){S.evt=e.target.value;S.evtAt=S.evt==='soon'?Date.now()+3*864e5+5*36e5+23*6e4+10e3:S.evt==='past'?Date.now()-864e5:0}if(k==='priceUp')S.priceUp=e.target.checked;if(k==='out')S.out=e.target.checked;save();
+  const r=cur();if(r.k==='home'||r.k==='board'||r.k==='artwork'||r.k==='cart'||r.k==='shop'||r.k==='product')repaint();refreshSim()});
+/* ---------- boot ---------- */
+render();
+
+</script>
+
+</body></html>
