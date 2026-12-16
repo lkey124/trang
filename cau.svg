@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 340"><g stroke="#292037" stroke-width="5" stroke-linejoin="round">
+<path fill="#ffda14" d="M130 278Q-25 149 14 67Q118 84 130 278M130 278Q286 149 246 67Q145 84 130 278"/>
+<path fill="#80b9e6" d="M130 278Q19 90 130 7Q239 90 130 278"/>
+<path fill="none" d="M130 268V60M130 260L44 125M130 260L218 125M93 106L130 139 169 106M103 165L130 190 158 165"/>
+<rect x="92" y="218" width="76" height="53" rx="12" fill="#50b958"/><rect x="71" y="254" width="117" height="26" rx="13" fill="#ed2478"/><rect x="62" y="279" width="135" height="26" rx="13" fill="#ffda14"/><rect x="56" y="303" width="148" height="26" rx="13" fill="#ed2478"/></g></svg>

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 320 365" xmlns="http://www.w3.org/2000/svg"><g stroke="#292037" stroke-width="5" stroke-linejoin="round" fill="#ed2578">
+<path fill="#ffdb12" d="M152 60Q34 11 34 107L12 141 52 144 11 199 50 201 15 255 115 247Z"/>
+<path d="M65 280Q35 140 131 77L107 12Q157 17 173 55Q213 56 228 95L301 158Q313 177 287 206Q274 223 257 217L187 185Q171 237 230 282Z"/>
+<path fill="#fffce5" d="M239 118L301 158Q313 177 287 206Q274 223 257 217L195 189Z"/>
+<path fill="#80b9e6" d="M98 109L209 146 217 134 231 146 194 199 179 191 194 168 83 132Z"/>
+<circle cx="113" cy="129" r="22" fill="#ffdb12"/><circle cx="113" cy="129" r="8"/>
+<path d="M136 84Q173 100 213 69Q203 36 154 43Z" fill="#ffdb12"/>
+<ellipse cx="188" cy="111" rx="8" ry="11" fill="#292037"/><ellipse cx="277" cy="172" rx="5" ry="7" fill="#292037"/>
+<path d="M253 179Q246 197 267 198" fill="none" stroke-linecap="round"/>
+<path d="M60 257H229L253 316H38Z" fill="#80b9e6"/><rect x="21" y="303" width="252" height="41" rx="19" fill="#ffdb12"/><rect x="48" y="246" width="190" height="24" rx="12"/>
+<path d="M108 214l10-20 10 20 20 8-20 7-10 12-10-12-19-7Z" stroke="none" fill="#fffce5"/></g></svg>

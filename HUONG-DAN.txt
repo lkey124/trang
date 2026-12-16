@@ -1,0 +1,21 @@
+﻿HỒI ĐÓ — LỄ HỘI TRÒ CHƠI
+Mã nguồn website 11 trang • HTML, CSS và JavaScript thuần
+
+CÁCH XEM
+Giải nén toàn bộ thư mục, sau đó mở index.html bằng Chrome hoặc Edge.
+Để thử đầy đủ tính năng tích dấu giữa các trang, dùng Live Server trong VS Code hoặc mở terminal tại thư mục chứa index.html và chạy
+    python -m http.server 8000
+Trên Windows có thể dùng py -m http.server 8000
+Mở http://localhost:8000 trong trình duyệt. Nhấn Ctrl+C để tắt máy chủ.
+
+CHỈNH SỬA
+• index.html là trang chủ. Mười file HTML còn lại tương ứng với các trang trong Menu.
+• style.css và pho.css quy định màu, bố cục, kích thước, hiệu ứng và giao diện di động.
+• main.js xử lý các trạm chơi, lịch trình, dấu, hộp quà, âm thanh và vé PNG.
+• pho.js xử lý menu, phóng to ảnh, hiệu ứng cuộn và lưu dấu từ trang chi tiết.
+• Hình minh họa, ảnh và font nằm cùng cấp với index.html. Giữ nguyên tên và đường dẫn khi di chuyển.
+• Khi đổi các mục trong thanh điều hướng, cập nhật trên cả 11 trang HTML.
+
+ĐƯA LÊN WEB
+Đăng toàn bộ nội dung thư mục chứa index.html lên dịch vụ hosting web tĩnh. Không cần npm hay bước biên dịch.
+Đây là bản trải nghiệm phía trình duyệt. Dấu được lưu trong phiên của tab khi các trang cùng nguồn. Vé kỷ niệm được tạo trên thiết bị. Website không có máy chủ nhận đăng ký, gửi email hoặc cơ sở dữ liệu.
