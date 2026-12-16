@@ -1,0 +1,38 @@
+/* Hồi Đó — họa tiết sọc màu, hình 56 của bộ nhận diện */
+#hoi-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  overflow: hidden;
+  pointer-events: auto;
+  isolation: isolate;
+}
+#hoi-curtain[hidden] {display:none}
+#hoi-curtain i {
+  flex: 1;
+  margin-right: -1px;
+  background: linear-gradient(to right, #fbfae5 50%, var(--top) 50%) top / 100% 50.1% no-repeat,
+              linear-gradient(to right, var(--bottom) 50%, #fbfae5 50%) bottom / 100% 50.1% no-repeat;
+  animation: hoi-cover 310ms cubic-bezier(.65,0,.24,1) var(--delay) both;
+}
+#hoi-curtain b {
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:min(64vw,410px);
+  height:fit-content;
+  background:#ffdb12;
+  color:#282036;
+  font:clamp(54px,11vw,118px)/1 hd,Impact,sans-serif;
+  padding:.23em 0 .14em;
+  text-align:center;
+  white-space:nowrap;
+  animation: hoi-label 170ms cubic-bezier(.2,.85,.4,1.35) 245ms both;
+}
+#hoi-curtain.arrive i {animation:hoi-uncover 355ms cubic-bezier(.74,0,.25,1) calc(72ms + var(--delay)) both}
+#hoi-curtain.arrive b {animation:hoi-label 160ms ease-in reverse both}
+@keyframes hoi-cover {from{translate:0 102%}to{translate:0 0}}
+@keyframes hoi-uncover {from{translate:0 0}to{translate:0 -102%}}
+@keyframes hoi-label {from{scale:.65;opacity:0}to{scale:1;opacity:1}}
+@media(prefers-reduced-motion:reduce){#hoi-curtain{display:none}}
