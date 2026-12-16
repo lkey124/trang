@@ -5,7 +5,7 @@ const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)],co
 ['Ô Ăn Quan','Góc Phố Xưa','09:00 – 20:00',6,'Chọn một ô dân bên mình rồi rải lần lượt từng viên sỏi trên bàn mười ô dân, hai ô quan. Có người hướng dẫn tại trạm nếu bạn mới chơi lần đầu.']]
 const pic=i=>'<img alt="" src="i'+i+'.png">', d=$('dialog'), stamps=new Set(JSON.parse(sessionStorage.getItem('stamps')||'[]')),deck=$('#deck'),form=$('form')
 for(let k=0;k<2;k++)for(let j=0;j<11;j++){let t=(j+.5)/11,x=k?900:-30,a=k?-20:25,b=k?25:-20,y=a*(1-t)**2+676*t*(1-t)+b*t*t,angle=Math.atan2(2*((338-a)*(1-t)+(b-338)*t),530)*180/Math.PI;$('.wire').insertAdjacentHTML('beforeend','<path transform="translate('+(x+530*t)+' '+y+') rotate('+angle+')" d="M-22 0H22L0 56Z" stroke="#282036" stroke-width="2" fill="'+colors[(j+k)%5]+'"/>')}
-for(let i=0;i<46;i++){$('#bits').innerHTML+='<i style="left:'+((i*37)%100)+'%;top:'+((i*47)%100)+'%;color:'+colors[i%5]+';animation-delay:-'+i%4+'s;font-size:'+(16+i%4*6)+'px">'+['✦','●','✳','▪'][i%4]+'</i>'}
+{let s='';for(let i=0;i<46;i++)s+='<i style="left:'+((i*37)%100)+'%;top:'+((i*47)%100)+'%;color:'+colors[i%5]+';animation-delay:-'+i%4+'s;font-size:'+(16+i%4*6)+'px">'+['✦','●','✳','▪'][i%4]+'</i>';$('#bits').innerHTML=s}
 function show(html){$('#detail').innerHTML=html;d.showModal()}
 $('#close').onclick=()=>d.close()
 d.onclick=e=>{if(e.target===d&&e.clientX<d.getBoundingClientRect().left)d.close()}
