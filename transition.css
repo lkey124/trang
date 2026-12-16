@@ -1,4 +1,4 @@
-/* Hồi Đó — họa tiết sọc màu, hình 56 của bộ nhận diện */
+/* Hồi Đó — họa tiết sọc màu & chuyển cảnh thuần GPU 60fps */
 #hoi-curtain {
   position: fixed;
   inset: 0;
@@ -8,61 +8,118 @@
   pointer-events: auto;
   isolation: isolate;
 }
-#hoi-curtain[hidden] {display:none!important}
+#hoi-curtain[hidden] { display: none !important; }
+
+#hoi-curtain i,
+#hoi-curtain b {
+  will-change: transform, opacity;
+}
+
 #hoi-curtain.stripes i {
   flex: 1;
   margin-right: -1px;
   background: linear-gradient(to right, #fbfae5 50%, var(--top) 50%) top / 100% 50.1% no-repeat,
               linear-gradient(to right, var(--bottom) 50%, #fbfae5 50%) bottom / 100% 50.1% no-repeat;
-  animation: hoi-cover 310ms cubic-bezier(.65,0,.24,1) var(--delay) both;
+  animation: hoi-cover 320ms cubic-bezier(.22, 1, .36, 1) var(--delay) both;
 }
+
 #hoi-curtain b {
-  position:absolute;
-  inset:0;
-  margin:auto;
-  width:min(64vw,410px);
-  height:fit-content;
-  background:#ffdb12;
-  color:#282036;
-  font:clamp(54px,11vw,118px)/1 hd,Impact,sans-serif;
-  padding:.23em 0 .14em;
-  text-align:center;
-  white-space:nowrap;
-  animation: hoi-label 170ms cubic-bezier(.2,.85,.4,1.35) 245ms both;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  z-index: 2;
+  width: min(64vw, 410px);
+  height: fit-content;
+  background: #ffdb12;
+  color: #282036;
+  font: clamp(54px, 11vw, 118px)/1.15 hd, Impact, sans-serif;
+  padding: .23em 0 .14em;
+  text-align: center;
+  white-space: nowrap;
+  animation: hoi-label 190ms cubic-bezier(.22, 1, .36, 1) 180ms both;
 }
-#hoi-curtain.stripes.arrive i {animation:hoi-uncover 355ms cubic-bezier(.74,0,.25,1) calc(72ms + var(--delay)) both}
-#hoi-curtain.arrive b {animation:hoi-label 160ms ease-in reverse both}
-@keyframes hoi-cover {from{translate:0 102%}to{translate:0 0}}
-@keyframes hoi-uncover {from{translate:0 0}to{translate:0 -102%}}
-@keyframes hoi-label {from{scale:.65;opacity:0}to{scale:1;opacity:1}}
-@media(prefers-reduced-motion:reduce){#hoi-curtain{display:none}}
-/* Each piece retraces its own path when the destination appears. */
-#hoi-curtain:not(.stripes) i{
-  margin:-1px;
-  animation:var(--motion) 310ms cubic-bezier(.62,0,.24,1) var(--delay) both;
+
+#hoi-curtain.stripes.arrive i {
+  animation: hoi-uncover 350ms cubic-bezier(.22, 1, .36, 1) calc(30ms + var(--delay)) both;
 }
-#hoi-curtain.arrive:not(.stripes) i{
-  animation-direction:reverse;
-  animation-delay:calc(215ms - var(--delay));
+
+#hoi-curtain.arrive b {
+  animation: hoi-label 190ms cubic-bezier(.4, 0, 1, 1) reverse both;
 }
-#hoi-curtain b{z-index:2}
-#hoi-curtain b:has(img){width:auto;background:none;padding:0}
-#hoi-curtain b img{width:min(31vw,170px);display:block;margin:auto;filter:drop-shadow(0 5px #282036)}
-#hoi-curtain.tiles,#hoi-curtain.pinwheel{
-  display:grid;
-  grid-template:repeat(var(--rows,2),1fr) / repeat(var(--cols,2),1fr);
-  --motion:tile-in;
+
+@keyframes hoi-cover {
+  from { transform: translate3d(0, 102%, 0); }
+  to   { transform: translate3d(0, 0, 0); }
 }
-#hoi-curtain.ripples{--motion:ring-in;align-items:center;justify-content:center}
-#hoi-curtain.ripples i{position:absolute;border-radius:50%}
-#hoi-curtain.ribbons{flex-direction:column;--motion:ribbon-in}
-#hoi-curtain.ribbons i,#hoi-curtain.steps i{flex:1}
-#hoi-curtain.pinwheel{--motion:fan-in}
-#hoi-curtain.pinwheel b{rotate:-7deg}
-#hoi-curtain.steps{--motion:step-in}
-#hoi-curtain.steps b{background:var(--k);color:var(--y)}
-@keyframes tile-in{from{transform:scale(.001) rotate(-25deg);border-radius:50%}to{transform:scale(1);border-radius:0}}
-@keyframes ring-in{from{transform:scale(0)}to{transform:scale(1)}}
-@keyframes ribbon-in{from{transform:translateX(var(--side))}to{transform:none}}
-@keyframes fan-in{from{transform:scale(0) rotate(-90deg);border-radius:100%}to{transform:scale(1) rotate(0);border-radius:0}}
-@keyframes step-in{from{transform:translateY(-105%) skewY(-20deg)}to{transform:none}}
+
+@keyframes hoi-uncover {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(0, -102%, 0); }
+}
+
+@keyframes hoi-label {
+  from { transform: scale(.72); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hoi-curtain { display: none; }
+}
+
+/* Hiệu ứng 6 kiểu chuyển cảnh thuần transform (không repaint border-radius) */
+#hoi-curtain:not(.stripes) i {
+  margin: -1px;
+  animation: var(--motion) 320ms cubic-bezier(.22, 1, .36, 1) var(--delay) both;
+}
+
+#hoi-curtain.arrive:not(.stripes) i {
+  animation-direction: reverse;
+  animation-timing-function: cubic-bezier(.4, 0, .2, 1);
+  animation-delay: max(0ms, calc(140ms - var(--delay)));
+}
+
+#hoi-curtain b:has(img) { width: auto; background: none; padding: 0; }
+#hoi-curtain b img { width: min(31vw, 170px); display: block; margin: auto; filter: drop-shadow(0 5px #282036); }
+
+#hoi-curtain.tiles,
+#hoi-curtain.pinwheel {
+  display: grid;
+  grid-template: repeat(var(--rows, 2), 1fr) / repeat(var(--cols, 2), 1fr);
+  --motion: tile-in;
+}
+
+#hoi-curtain.ripples { --motion: ring-in; align-items: center; justify-content: center; }
+#hoi-curtain.ripples i { position: absolute; border-radius: 50%; }
+#hoi-curtain.ribbons { flex-direction: column; --motion: ribbon-in; }
+#hoi-curtain.ribbons i,
+#hoi-curtain.steps i { flex: 1; }
+#hoi-curtain.pinwheel { --motion: fan-in; }
+#hoi-curtain.pinwheel b { rotate: -7deg; }
+#hoi-curtain.steps { --motion: step-in; }
+#hoi-curtain.steps b { background: var(--k); color: var(--y); }
+
+@keyframes tile-in {
+  from { transform: scale3d(.001, .001, 1) rotate(-14deg); opacity: 0; }
+  to   { transform: scale3d(1, 1, 1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes ring-in {
+  from { transform: scale3d(0, 0, 1); }
+  to   { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes ribbon-in {
+  from { transform: translate3d(var(--side), 0, 0); }
+  to   { transform: translate3d(0, 0, 0); }
+}
+
+/* 4 ô màu mở/rút mượt từ 4 góc vào tâm, không méo cạnh */
+@keyframes fan-in {
+  from { transform: scale3d(.001, .001, 1); }
+  to   { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes step-in {
+  from { transform: translate3d(0, -105%, 0) skewY(-14deg); }
+  to   { transform: translate3d(0, 0, 0) skewY(0deg); }
+}

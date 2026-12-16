@@ -62,8 +62,8 @@
         add(n*18,n%3===1?stripe:colors[n%5]).style.setProperty('--side',n%2?'101%':'-101%');
       }
     } else if(type==='pinwheel'){
-      ['right bottom','left bottom','right top','left top'].forEach((origin,n)=>{
-        add([0,46,138,92][n],colors[[0,2,3,4][n]],{transformOrigin:origin});
+      ['left top','right top','left bottom','right bottom'].forEach((origin,n)=>{
+        add([0,45,135,90][n],colors[[0,2,3,4][n]],{transformOrigin:origin});
       });
     } else {
       for(let n=0;n<13;n++){
@@ -97,7 +97,7 @@
     } catch { return; }
     if (!styles.includes(next?.type) || Date.now()-next.time>12000 || reduced.matches) return;
     paint(next.type,true);
-    timer = setTimeout(reset,590);
+    timer = setTimeout(reset,500);
   }
   enter();
   window.addEventListener('pageshow',e=>{ if(e.persisted) enter(); });
@@ -115,11 +115,13 @@
     leaving = true;
     document.querySelectorAll('dialog[open]').forEach(d=>d.close());
     const type = choose();
-    paint(type,false);
-    timer = setTimeout(()=>{
-      try {sessionStorage.setItem(key,JSON.stringify({type,time:Date.now()}));} catch {}
-      location.assign(url.href);
-      timer = setTimeout(reset,4500);
-    },480);
+    requestAnimationFrame(() => {
+      paint(type,false);
+      timer = setTimeout(()=>{
+        try {sessionStorage.setItem(key,JSON.stringify({type,time:Date.now()}));} catch {}
+        location.assign(url.href);
+        timer = setTimeout(reset,4500);
+      },460);
+    });
   });
 })();
