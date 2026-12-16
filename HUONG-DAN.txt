@@ -22,3 +22,5 @@ CHỈNH SỬA
 
 CHUYỂN TRANG
 transition.css điều chỉnh tốc độ, chữ và hiệu ứng. transition.js điều khiển thứ tự màu, số sọc và chuyển hướng. Dùng Live Server để xem đủ hai pha. Hiệu ứng tự tắt khi hệ thống bật giảm chuyển động.
+
+Sáu hiệu ứng được xáo trộn theo vòng trong cùng tab. Mỗi vòng dùng đủ sáu kiểu. Chỉnh danh sách styles trong transition.js và hiệu ứng tương ứng trong transition.css.

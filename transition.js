@@ -8,18 +8,78 @@
   curtain.id = 'hoi-curtain';
   curtain.hidden = true;
   curtain.setAttribute('aria-hidden','true');
-  const cols = Math.min(38,Math.max(14,Math.round(innerWidth/44)));
-  for (let n=0; n<cols; n++) {
-    const strip = document.createElement('i');
-    strip.style.setProperty('--top',palette[n%palette.length]);
-    strip.style.setProperty('--bottom',palette[(n+4)%palette.length]);
-    strip.style.setProperty('--delay',Math.round(146*n/(cols-1))+'ms');
-    curtain.append(strip);
-  }
-  const name = document.createElement('b');
-  name.textContent = 'HỒI ĐÓ';
-  curtain.append(name);
   document.body.append(curtain);
+  const styles = ['stripes','tiles','ripples','ribbons','pinwheel','steps'];
+  const bagKey = 'hoi-do:motion-bag';
+  function choose() {
+    let state;
+    try { state = JSON.parse(sessionStorage.getItem(bagKey)); } catch {}
+    let bag = Array.isArray(state?.bag) ? state.bag.filter(s=>styles.includes(s)) : [];
+    if (!bag.length) bag = styles.slice();
+    const allowed = bag.filter(s=>s!==state?.last);
+    const pool = allowed.length ? allowed : bag;
+    const type = pool[Math.floor(Math.random()*pool.length)];
+    try {
+      sessionStorage.setItem(bagKey,JSON.stringify({bag:bag.filter(s=>s!==type),last:type}));
+    } catch {}
+    return type;
+  }
+  function paint(type,arrive) {
+    curtain.replaceChildren();
+    curtain.className = type + (arrive ? ' arrive' : '');
+    const add = (delay, background, style={}) => {
+      const piece = document.createElement('i');
+      piece.style.setProperty('--delay',Math.round(delay)+'ms');
+      Object.assign(piece.style,{background},style);
+      curtain.append(piece);
+      return piece;
+    };
+    const colors = ['#ed2478','#ffdb12','#4eb85e','#82bbe9','#e68bb9','#fffbe4'];
+    const stripe = 'repeating-linear-gradient(90deg,#fffbe4 0 15px,#ec2078 15px 30px,#fffbe4 30px 45px,#80b9e5 45px 60px,#fffbe4 60px 75px,#50b858 75px 90px,#fffbe4 90px 105px,#ffdb12 105px 120px)';
+    if(type==='stripes'){
+      const cols = Math.min(38,Math.max(14,Math.round(innerWidth/44)));
+      for(let n=0;n<cols;n++){
+        const piece=add(145*n/(cols-1),'');
+        piece.style.setProperty('--top',palette[n%10]);
+        piece.style.setProperty('--bottom',palette[(n+4)%10]);
+      }
+    } else if(type==='tiles'){
+      const cols=innerWidth<680?5:10;
+      const rows=Math.min(12,Math.max(4,Math.round(cols*innerHeight/innerWidth)));
+      curtain.style.setProperty('--cols',cols);
+      curtain.style.setProperty('--rows',rows);
+      for(let y=0;y<rows;y++) for(let x=0;x<cols;x++){
+        const dist=Math.hypot((2*x+1)/cols-1,(2*y+1)/rows-1);
+        add(106*dist,(x+y)%2?colors[(x+2*y)%5]:colors[5]);
+      }
+    } else if(type==='ripples'){
+      for(let n=0;n<6;n++){
+        const size=(152-n*25)+'vmax';
+        add(n*28,colors[n],{width:size,height:size});
+      }
+    } else if(type==='ribbons'){
+      for(let n=0;n<9;n++){
+        add(n*18,n%3===1?stripe:colors[n%5]).style.setProperty('--side',n%2?'101%':'-101%');
+      }
+    } else if(type==='pinwheel'){
+      ['right bottom','left bottom','right top','left top'].forEach((origin,n)=>{
+        add([0,46,138,92][n],colors[[0,2,3,4][n]],{transformOrigin:origin});
+      });
+    } else {
+      for(let n=0;n<13;n++){
+        add(n*12,n%4===1?stripe:colors[n%5]);
+      }
+    }
+    const label=document.createElement('b');
+    if (['tiles','ribbons','ripples'].includes(type)) {
+      const icon=document.createElement('img');
+      icon.src=({tiles:'i4.png',ribbons:'i7.png',ripples:'i1.png'})[type];
+      icon.alt='';
+      label.append(icon);
+    } else label.textContent='HỒI ĐÓ';
+    curtain.append(label);
+    curtain.hidden=false;
+  }
   let leaving = false, timer;
   const page = url => url.pathname.replace(/(?:index\.html)?\/?$/, '').replace(/\.html$/, '');
   function reset() {
@@ -30,14 +90,13 @@
   }
   function enter() {
     reset();
-    let time;
+    let next;
     try {
-      time = Number(sessionStorage.getItem(key));
+      next = JSON.parse(sessionStorage.getItem(key));
       sessionStorage.removeItem(key);
     } catch { return; }
-    if (!time || Date.now()-time>12000 || reduced.matches) return;
-    curtain.classList.add('arrive');
-    curtain.hidden = false;
+    if (!styles.includes(next?.type) || Date.now()-next.time>12000 || reduced.matches) return;
+    paint(next.type,true);
     timer = setTimeout(reset,590);
   }
   enter();
@@ -55,9 +114,10 @@
     reset();
     leaving = true;
     document.querySelectorAll('dialog[open]').forEach(d=>d.close());
-    curtain.hidden = false;
+    const type = choose();
+    paint(type,false);
     timer = setTimeout(()=>{
-      try {sessionStorage.setItem(key,String(Date.now()));} catch {}
+      try {sessionStorage.setItem(key,JSON.stringify({type,time:Date.now()}));} catch {}
       location.assign(url.href);
       timer = setTimeout(reset,4500);
     },480);
